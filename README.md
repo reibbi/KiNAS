@@ -18,73 +18,51 @@ Funktionsprüfung und Werkzeugkasten für die Konsole.
 > *Pre-release (release candidate 1) – not for production use. Not recommended for operational use before version 5.0.*
 <!-- BETA-END -->
 
-## Installation in 3 Schritten
+## Installation
 
-Du brauchst: einen Rechner oder eine VM mit frisch installiertem **Debian 13** (Netinstall genügt; bei der
-Softwareauswahl nur „SSH-Server“ und „Standard-Systemwerkzeuge“; eine Desktop-Umgebung geht auch, siehe unten), Internet und den
-Benutzer, den der Debian-Installer angelegt hat – er wird Administrator von KiNAS.
+Du brauchst einen Rechner oder eine VM mit **frisch installiertem Debian 13** (64 Bit, x86) und Internet. Netinstall genügt; bei der
+Softwareauswahl nur „SSH-Server“ und „Standard-Systemwerkzeuge“ wählen. Eine Desktop-Umgebung geht auch.
+
+**Am Debian-Rechner als root anmelden** (am Bildschirm oder per SSH) und diese Befehle eingeben:
+
+```bash
+su -                # oder: sudo -i
+apt install -y curl
+curl -fLO https://github.com/reibbi/KiNAS/raw/main/kinas-installer.deb
+apt install ./kinas-installer.deb
+kinas-install --folgen
+```
+
+| Befehl | Was er tut |
+|---|---|
+| `su -` oder `sudo -i` | wird root: `su -` mit dem root-Passwort aus dem Debian-Setup, `sudo -i` mit deinem eigenen Passwort (wenn beim Setup kein root-Passwort vergeben wurde) |
+| `apt install -y curl` | Download-Werkzeug installieren (falls noch nicht da) |
+| `curl -fLO …/kinas-installer.deb` | lädt den KiNAS-Installer (Debian-Paket, 32 KB) |
+| `apt install ./kinas-installer.deb` | installiert ihn – **das `./` ist wichtig**; die eigentliche Installation startet danach im Hintergrund (einige Minuten) |
+| `kinas-install --folgen` | zeigt den Fortschritt live und am Ende die Adresse |
+
+Danach im Browser **`https://<IP-des-Rechners>/`** öffnen und mit dem Benutzer anmelden, den der Debian-Installer angelegt hat
+(Linux-Passwort) – er wird Administrator von KiNAS. Das Zertifikat ist anfangs selbstsigniert, der Browser warnt deshalb einmalig.
+Die Adresse steht auch auf dem Anmeldebildschirm am Rechner. Beim ersten Anmelden bestätigst du den Haftungsausschluss.
+
+**Mit Desktop:** `kinas-installer.deb` herunterladen und per Doppelklick (Software-Installation) installieren – Admin wird der
+angemeldete Benutzer, am Ende erscheint eine Meldung, im Startmenü öffnet der Eintrag **KiNAS** die Weboberfläche.
 
 > **Wichtig: Debian frisch installieren.** KiNAS richtet Freigaben, Firewall, Webserver und Dienste selbst ein und ersetzt
 > dabei vorhandene Einstellungen. Der Installer prüft das vorher und bricht bei Konflikten ab (z.B. andere Server-Verwaltung,
-> anderer Webserver auf Port 80/443, bestehende Samba-/NFS-Freigaben, ufw/firewalld).
+> anderer Webserver auf Port 80/443, bestehende Samba-/NFS-Freigaben, ufw/firewalld). `kinas-install --folgen` zeigt dann den Grund;
+> bewusst trotzdem installieren: `kinas-install --force`.
 
-**Variante: als Debian-Paket** (auch für Debian mit Desktop – Doppelklick bzw. Software-Installation genügt):
-[`kinas-installer.deb`](kinas-installer.deb) herunterladen und installieren, z.B. `sudo apt install ./kinas-installer.deb`.
-Das Paket startet die Installation im Hintergrund (einige Minuten, Protokoll `/var/log/kinas/install.log`); im Startmenü
-öffnet der Eintrag **KiNAS** danach die Weboberfläche. Admin wird der angemeldete Benutzer.
-
-Installiert wird mit **einer einzigen Datei**: [`install_kinas.sh`](install_kinas.sh).
-
-**1. Am NAS als root anmelden** (am Bildschirm oder per SSH):
-
-```bash
-su -
-```
-
-(Hast du beim Debian-Setup kein root-Passwort vergeben, stattdessen `sudo -i`.)
-
-**2. `install_kinas.sh` holen:**
-
-```bash
-apt install -y curl
-curl -fsSL --proto '=https' -o install_kinas.sh https://raw.githubusercontent.com/reibbi/KiNAS/main/install_kinas.sh
-```
-
-> **Solange das Repo privat ist,** funktioniert der Download per Befehl nicht. Dann angemeldet auf GitHub
-> [`install_kinas.sh`](install_kinas.sh) öffnen → **Download raw file** (Pfeil-Symbol oben rechts) und die Datei auf das NAS kopieren,
-> z.B. vom PC aus: `scp install_kinas.sh BENUTZER@IP-DES-NAS:` und am NAS `cp ~BENUTZER/install_kinas.sh /root/`.
-> Diese `install_kinas.sh` nicht weitergeben – sie enthält den Lesezugang zum privaten Repo.
-
-**3. Installieren:**
-
-```bash
-bash install_kinas.sh
-```
-
-Das Skript weist auf den Beta-Status hin und fragt, ob du trotzdem installieren willst (`ja`). Danach fragt es,
-welcher Linux-Benutzer Admin der Weboberfläche wird (Vorschlag: der beim Debian-Setup angelegte),
-und installiert dann alles (einige Minuten). Am Ende steht die Adresse da: **`https://<IP-des-NAS>/`** –
-Anmeldung mit Benutzername und Linux-Passwort. Das Zertifikat ist anfangs selbstsigniert, der Browser warnt deshalb
-einmalig. Die Adresse steht auch auf dem Anmeldebildschirm am NAS.
-
-Optionen: `bash install_kinas.sh --admin max` (Admin direkt angeben), `--no-kvm`, `--no-docker`, `--no-samba` (Funktionen weglassen),
-`--yes` (Beta-Hinweis ohne Rückfrage bestätigen, für automatische Installationen).
-
-### Welche Datei?
-
-| Datei | Wofür |
-|---|---|
-| **`install_kinas.sh`** | **Die einzige Datei, die du brauchst.** Lädt KiNAS, prüft Signatur und Prüfsummen und startet dann die Installation. |
-| `kinas-installer.deb` | Dasselbe als Debian-Paket (z.B. Desktop-Debian: `sudo apt install ./kinas-installer.deb` oder Doppelklick). |
+Fehlgeschlagen (z.B. Internet weg)? Erneut versuchen: `kinas-install`. Anderer Admin: `kinas-install --admin NAME`.
 
 ### Warum das sicher ist
 
-- `install_kinas.sh` lädt **nur über HTTPS** von GitHub und installiert nur, was **mit dem KiNAS-Release-Schlüssel signiert** ist: Der öffentliche
-  Schlüssel steht fest im Skript, das heruntergeladene Archiv wird mit `ssh-keygen -Y verify` geprüft, danach die
+- Der Installer lädt **nur über HTTPS** von GitHub und installiert nur, was **mit dem KiNAS-Release-Schlüssel signiert** ist: Der öffentliche
+  Schlüssel steht fest im Installer, das heruntergeladene Paket wird mit `ssh-keygen -Y verify` geprüft, danach die
   **SHA-256-Prüfsumme jeder einzelnen Datei**. Zusätzliche, fehlende oder verlinkte Dateien → Abbruch, nichts wird installiert.
-- Ein abgebrochener Download richtet keinen Schaden an: Das Skript startet erst, wenn es vollständig geladen ist.
+- Ein abgebrochener Download richtet keinen Schaden an: apt installiert nur ein vollständiges Paket.
 - Werkzeuge kommen nur aus den offiziellen Debian-Paketquellen; ausgeführt wird ausschließlich der Inhalt des geprüften, signierten Pakets.
-- Wer vorher nachsehen will, was passiert: `less install_kinas.sh` – das Skript ist kurz und kommentiert.
+- Wer vorher nachsehen will, was passiert: `dpkg-deb -c kinas-installer.deb` zeigt den Inhalt, das Installationsskript liegt danach in `/usr/lib/kinas-installer/install_kinas.sh` (kurz und kommentiert).
 - Auch alle späteren **Updates** prüft KiNAS genauso (Signatur + Prüfsummen) – unsignierte Archive werden nie installiert.
 
 ### Danach
@@ -200,7 +178,7 @@ Die API-Dokumentation (OpenAPI) liegt unter `https://<nas>/api/docs`.
 ## Neuinstallation und Wiederherstellung
 
 1. Unter **Sicherung → Konfiguration herunterladen** ein Passwort vergeben und die `.7z`-Datei sichern (ohne Passwort keine Wiederherstellung).
-2. Neues System per `install_kinas.sh` einrichten. Die Datenplatten bleiben unangetastet.
+2. Neues System mit `kinas-installer.deb` einrichten (siehe [Installation](#installation)). Die Datenplatten bleiben unangetastet.
 3. Unter **Sicherung → Konfiguration wiederherstellen** die Datei hochladen und das Passwort eingeben (ältere unverschlüsselte `.tar.gz` gehen weiterhin).
 
 KiNAS legt dann Benutzer und Gruppen samt Passwörtern an, setzt die RAID-Verbünde zusammen, hängt die Dateisysteme ein und richtet Freigaben, Compose-Stacks, VM-Definitionen, Sicherungsjobs, geplante Aufgaben, Benachrichtigungen, USV, Firewall, DHCP & DNS und Router wieder ein.
@@ -218,7 +196,7 @@ verschlüsselt an die Entwicklung, nach dem Abgleich bestätigt KiNAS deine Spen
 KiNAS wird **ohne jede Gewährleistung** bereitgestellt. Es wird keine Garantie für Funktion, Fehlerfreiheit, Datensicherheit oder
 Eignung für einen bestimmten Zweck übernommen. Jede Nutzerin und jeder Nutzer ist für das eigene System und die eigenen Daten
 **selbst verantwortlich** – lege regelmäßig Sicherungen an. Eine **Haftung für Schäden, Datenverlust oder Fehler ist ausgeschlossen**,
-soweit gesetzlich zulässig. Der Installer und die Weboberfläche (beim ersten Start) lassen sich das bestätigen.
+soweit gesetzlich zulässig. Der Installer weist darauf hin, die Weboberfläche lässt ihn beim ersten Start bestätigen.
 
 *Disclaimer: KiNAS is provided "as is", without warranty of any kind. You are solely responsible for your systems and data.
 No liability is accepted for damage, data loss or errors, to the extent permitted by law.*

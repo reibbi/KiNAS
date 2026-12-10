@@ -1,20 +1,20 @@
 {
   "name": "KiNAS",
-  "version": "4.12.1",
+  "version": "4.12.2",
   "channel": "rc1",
-  "tag": "v4.12.1",
-  "date": 1796930759,
-  "notes": "### Geändert\n- Neue Lizenz: KiNAS ist Freeware. Kostenlose Nutzung für private und nicht-kommerzielle Zwecke, kommerzielle Nutzung nur mit Zustimmung, Verändern und Rückübersetzen nicht erlaubt. Der Haftungsausschluss bleibt gleich. Die Lizenz steht in der Datei LICENSE im Repo.",
+  "tag": "v4.12.2",
+  "date": 1796932491,
+  "notes": "### Geändert\n- Installiert wird nur noch mit dem Debian-Paket kinas-installer.deb. Die Befehle dafür stehen ganz oben in der Anleitung.\n  - kinas-install --folgen zeigt den Fortschritt live und am Ende die Adresse der Weboberfläche.\n  - Erneut versuchen oder reparieren: kinas-install. Anderer Admin: kinas-install --admin NAME.\n- Hinweise in der Weboberfläche nennen jetzt sudo kinas-install statt install_kinas.sh.",
   "debian": {},
   "debian2": {
-    "13": "4.12.1"
+    "13": "4.12.2"
   },
   "os_upgrade": {},
   "dist": {
     "13": {
-      "version": "4.12.1",
+      "version": "4.12.2",
       "assets": {
-        "py313-x86_64": "kinas-4.12.1-deb13-py313-x86_64.tar.gz"
+        "py313-x86_64": "kinas-4.12.2-deb13-py313-x86_64.tar.gz"
       }
     }
   }

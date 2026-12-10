@@ -3,6 +3,14 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 4.12.2 – 2026-12-10
+
+### Geändert
+- Installiert wird nur noch mit dem Debian-Paket `kinas-installer.deb`. Die Befehle dafür stehen ganz oben in der Anleitung.
+  - `kinas-install --folgen` zeigt den Fortschritt live und am Ende die Adresse der Weboberfläche.
+  - Erneut versuchen oder reparieren: `kinas-install`. Anderer Admin: `kinas-install --admin NAME`.
+- Hinweise in der Weboberfläche nennen jetzt `sudo kinas-install` statt install_kinas.sh.
+
 ## 4.12.1 – 2026-12-10
 
 ### Geändert
