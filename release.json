@@ -1,0 +1,21 @@
+{
+  "name": "KiNAS",
+  "version": "4.12.0",
+  "channel": "rc1",
+  "tag": "v4.12.0",
+  "date": 1796929343,
+  "notes": "### Neu\n- Einführung beim ersten Start: Beim ersten Anmelden erklärt KiNAS in vier Schritten die Bedienung (Menü, Leiste oben rechts, Mein Konto, erste Schritte, Hilfe). Für Admins und andere Benutzer gibt es eigene Inhalte. Die Einführung lässt sich jederzeit unter „Mein Konto“ erneut anzeigen.\n- Haftungsausschluss: KiNAS wird ohne Gewährleistung bereitgestellt, jeder ist für sein System und seine Daten selbst verantwortlich, eine Haftung für Schäden, Datenverlust oder Fehler ist ausgeschlossen. Der Ausschluss muss bestätigt werden:\n  - bei der Installation mit install_kinas.sh (--yes überspringt die Rückfrage),\n  - beim ersten Start in der Weboberfläche.\n  - Außerdem steht er im README.\n- Debian-Paket kinas-installer.deb: KiNAS lässt sich auch per apt install ./kinas-installer.deb oder per Doppelklick im Desktop installieren.\n  - Das Paket startet die Installation im Hintergrund und meldet das Ende auf dem Desktop.\n  - Im Startmenü gibt es danach den Eintrag „KiNAS“.\n  - Erneut versuchen: sudo kinas-install.\n- Prüfung „frisches Debian“ im Installer: Er weist immer darauf hin, dass KiNAS für ein frisch installiertes Debian gedacht ist.\n  - Bei Konflikten bricht er ab: andere Server-Verwaltung, anderer Webserver auf 80/443, vorhandene Samba-/NFS-Freigaben, ufw/firewalld. Bewusst trotzdem installieren: --force.\n  - Vorhandene Container, VMs oder RAIDs zeigt er nur als Hinweis.\n- Übersetzte Pakete: Installationen erhalten KiNAS als fertig übersetztes, signiertes Paket für ihre Debian- und Python-Version.\n  - Installer und Updater wählen das passende Paket selbst.\n  - Gibt es für eine Plattform kein Paket, melden sie das verständlich.\n  - Würde ein Debian-Update die Python-Version wechseln, hält die Update-Prüfung es an.\n  - Neue Funktionsprüfung kinas-build.\n- Debian mit Desktop (NetworkManager): Beim Anwenden einer Netzwerkkonfiguration gibt NetworkManager die betroffenen Schnittstellen sauber an KiNAS ab, die IP-Adresse bleibt dabei gleich. Die Rücknahme gibt sie ihm zurück. Neue Funktionsprüfung network-nm.\n- KiNAS unterstützen: Spendenknopf (PayPal, Betrag 10–50 € wählbar) unten in der Seitenleiste (für Admins) und in „Mein Konto“. Die Unterstützung ist freiwillig, ohne Anspruch auf eine Gegenleistung; KiNAS überträgt dabei keine Daten.\n- Spende melden: Nach einer Spende kannst du den PayPal-Transaktionscode im Spenden-Dialog eintragen (Konsole: kinas-cli spende --code …).\n  - Der Code geht verschlüsselt an die Entwicklung.\n  - Die Bestätigung kommt nach dem Abgleich automatisch zurück und bleibt gespeichert, auch über die Konfigurations-Sicherung.\n\n### Geändert\n- Firmenname entfernt: KiNAS erscheint ohne „by rr-soft e.U.“ (Seitenleiste, Konsole, Toolbox, Installer). Updates werden weiterhin mit dem KiNAS-Release-Schlüssel signiert und geprüft.\n- Das KiNAS-Repo auf GitHub ist öffentlich und enthält nur noch Installer, Debian-Paket und die signierten Pakete. Installation und Updates brauchen keinen Zugangsschlüssel mehr.",
+  "debian": {},
+  "debian2": {
+    "13": "4.12.0"
+  },
+  "os_upgrade": {},
+  "dist": {
+    "13": {
+      "version": "4.12.0",
+      "assets": {
+        "py313-x86_64": "kinas-4.12.0-deb13-py313-x86_64.tar.gz"
+      }
+    }
+  }
+}

@@ -1,0 +1,18 @@
+# KiNAS nimmt keine Beiträge an: Pull Requests werden mit Hinweis automatisch geschlossen.
+name: Pull Requests schließen
+on:
+  pull_request_target:
+    types: [opened, reopened]
+permissions:
+  pull-requests: write
+jobs:
+  close:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/github-script@v7
+        with:
+          script: |
+            const pr = context.payload.pull_request.number;
+            await github.rest.issues.createComment({ ...context.repo, issue_number: pr,
+              body: 'Danke! KiNAS nimmt keine Beiträge an (siehe CONTRIBUTING.md). / KiNAS does not accept contributions (see CONTRIBUTING.md).' });
+            await github.rest.pulls.update({ ...context.repo, pull_number: pr, state: 'closed' });

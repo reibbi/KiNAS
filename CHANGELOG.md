@@ -1,0 +1,975 @@
+# Änderungen an KiNAS
+
+Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
+Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
+
+## 4.12.0 – 2026-12-10
+
+### Neu
+- **Einführung beim ersten Start**: Beim ersten Anmelden erklärt KiNAS in vier Schritten die Bedienung (Menü, Leiste oben rechts, Mein Konto, erste Schritte, Hilfe). Für Admins und andere Benutzer gibt es eigene Inhalte. Die Einführung lässt sich jederzeit unter „Mein Konto“ erneut anzeigen.
+- **Haftungsausschluss**: KiNAS wird ohne Gewährleistung bereitgestellt, jeder ist für sein System und seine Daten selbst verantwortlich, eine Haftung für Schäden, Datenverlust oder Fehler ist ausgeschlossen. Der Ausschluss muss bestätigt werden:
+  - bei der Installation mit install_kinas.sh (`--yes` überspringt die Rückfrage),
+  - beim ersten Start in der Weboberfläche.
+  - Außerdem steht er im README.
+- **Debian-Paket `kinas-installer.deb`**: KiNAS lässt sich auch per `apt install ./kinas-installer.deb` oder per Doppelklick im Desktop installieren.
+  - Das Paket startet die Installation im Hintergrund und meldet das Ende auf dem Desktop.
+  - Im Startmenü gibt es danach den Eintrag „KiNAS“.
+  - Erneut versuchen: `sudo kinas-install`.
+- **Prüfung „frisches Debian“** im Installer: Er weist immer darauf hin, dass KiNAS für ein frisch installiertes Debian gedacht ist.
+  - Bei Konflikten bricht er ab: andere Server-Verwaltung, anderer Webserver auf 80/443, vorhandene Samba-/NFS-Freigaben, ufw/firewalld. Bewusst trotzdem installieren: `--force`.
+  - Vorhandene Container, VMs oder RAIDs zeigt er nur als Hinweis.
+- **Übersetzte Pakete**: Installationen erhalten KiNAS als fertig übersetztes, signiertes Paket für ihre Debian- und Python-Version.
+  - Installer und Updater wählen das passende Paket selbst.
+  - Gibt es für eine Plattform kein Paket, melden sie das verständlich.
+  - Würde ein Debian-Update die Python-Version wechseln, hält die Update-Prüfung es an.
+  - Neue Funktionsprüfung `kinas-build`.
+- **Debian mit Desktop (NetworkManager)**: Beim Anwenden einer Netzwerkkonfiguration gibt NetworkManager die betroffenen Schnittstellen sauber an KiNAS ab, die IP-Adresse bleibt dabei gleich. Die Rücknahme gibt sie ihm zurück. Neue Funktionsprüfung `network-nm`.
+- **KiNAS unterstützen**: Spendenknopf (PayPal, Betrag 10–50 € wählbar) unten in der Seitenleiste (für Admins) und in „Mein Konto“. Die Unterstützung ist freiwillig, ohne Anspruch auf eine Gegenleistung; KiNAS überträgt dabei keine Daten.
+- **Spende melden**: Nach einer Spende kannst du den PayPal-Transaktionscode im Spenden-Dialog eintragen (Konsole: `kinas-cli spende --code …`).
+  - Der Code geht verschlüsselt an die Entwicklung.
+  - Die Bestätigung kommt nach dem Abgleich automatisch zurück und bleibt gespeichert, auch über die Konfigurations-Sicherung.
+
+### Geändert
+- Firmenname entfernt: KiNAS erscheint ohne „by rr-soft e.U.“ (Seitenleiste, Konsole, Toolbox, Installer). Updates werden weiterhin mit dem KiNAS-Release-Schlüssel signiert und geprüft.
+- Das KiNAS-Repo auf GitHub ist öffentlich und enthält nur noch Installer, Debian-Paket und die signierten Pakete. Installation und Updates brauchen keinen Zugangsschlüssel mehr.
+
+## 4.11.2 – 2026-12-10
+
+### Geändert
+- **Neustart und Herunterfahren**: Sobald der Server nicht mehr antwortet, zeigt die Oberfläche eine Vollbild-Anzeige „KiNAS startet neu …“ bzw. „KiNAS ist ausgeschaltet“ statt der stehengebliebenen Seite. Ist der Server wieder erreichbar, erscheint automatisch die Anmeldung. Nach dem Herunterfahren gilt das auch, wenn er später wieder eingeschaltet wird.
+
+## 4.11.1 – 2026-12-10
+
+### Behoben
+- Nach einem KiNAS-Update blieb die Seite vor allem auf dem Handy (z.B. nach dem Einschalten des Bildschirms) schwarz, bis man von Hand neu lud. Der Browser-Zwischenspeicher wird nicht mehr zusätzlich geleert; der Browser holt geänderte Dateien ohnehin neu.
+- Lädt die Oberfläche einmal nicht vollständig, erscheint nach einigen Sekunden der Knopf „Neu laden“ statt einer leeren Seite.
+
+## 4.11.0 – 2026-12-10
+
+### Neu
+- **Let's Encrypt per DNS über KeyHelp**: Ein echtes Zertifikat bekommt jetzt auch ein NAS, das aus dem Internet nicht erreichbar ist.
+  - Unter System → Zertifikat → Let's Encrypt gibt es dafür die Prüfart „DNS über KeyHelp“. KiNAS trägt dafür kurz einen TXT-Eintrag in die KeyHelp-Zone ein und entfernt ihn danach wieder, auch bei jeder automatischen Verlängerung.
+  - Auch **Wildcard-Zertifikate** (`*.example.com`) sind damit möglich.
+  - Wahlweise setzt KiNAS den A-Eintrag des Namens in KeyHelp auf die LAN-Adresse des NAS.
+  - Der API-Schlüssel der DDNS-Einstellung wird mitbenutzt, wenn es derselbe KeyHelp-Server ist.
+  - Mit „Prüfen“ lassen sich die Zugangsdaten vorher testen. Protokoll unter Protokolle → „Let's Encrypt per DNS (KeyHelp)“, Funktionsprüfung `acme-dns`, `kinas-cli acme-dns status`, Toolbox `zertifikat --status`.
+
+## 4.10.0 – 2026-12-10
+
+### Neu
+- **KiNAS als App installieren** (Android, Windows, macOS, Linux): In Chrome/Edge über das Menü „App installieren“, mit eigenem Symbol auf dem Startbildschirm und eigenem Fenster ohne Adressleiste.
+  - Das Symbol folgt dem gewählten Logo, auch einem eigenen PNG/JPEG/WebP-Logo.
+  - In „Mein Konto“ gibt es eine Karte „Als App installieren“ mit Knopf bzw. Anleitung.
+  - Ist das NAS nicht erreichbar, zeigt die App einen Hinweis statt einer Fehlerseite.
+  - Voraussetzung ist ein vertrauenswürdiges Zertifikat (Let's Encrypt oder eigenes). Mit dem selbstsignierten Zertifikat geht nur eine Verknüpfung; die Karte und die Funktionsprüfung sagen das.
+
+## 4.9.0 – 2026-12-10
+
+### Neu
+- **App-Center: Hermes Agent** (Nous Research), ein selbstlernender KI-Agent mit Gedächtnis, Fähigkeiten, Zeitplänen und Anbindung an Chat-Plattformen.
+  - Weboberfläche mit Anmeldung, API (OpenAI-kompatibel) mit erzeugtem Schlüssel.
+  - Die Dateien gehören dem gewählten Benutzer.
+- **MCP-Server: eigene Docker-Stacks anlegen** (neue Fähigkeit, nur für Admins). Ein KI-Assistent kann Software, die nicht im App-Center ist, als Compose-Stack anlegen und starten.
+  - Jede Compose-Datei wird vorher geprüft. Abgelehnt wird alles, was Vollzugriff auf das NAS gäbe: privileged, Capabilities, Geräte, Host-Netz/-PID/-IPC, Docker-Socket, fremde oder externe Volumes, build, env_file u.a.
+  - Ordner nur in den Docker-Speicherorten: der eigene Konfigurations- und Datenordner des Stacks, Medien-Kategorien (Filme, Serien …), den Medien-Ort selbst nur lesend.
+  - Probelauf möglich. Vorhandene Stacks werden nie geändert oder gelöscht.
+
+## 4.8.2 – 2026-12-10
+
+### Geändert
+- Docker-Speicherorte sind jetzt ein eigener Reiter „Speicherorte“ in der Reiterleiste der Docker-Seite statt eines Knopfs oberhalb. Der Link aus der App-Installation öffnet ihn direkt.
+
+## 4.8.1 – 2026-12-10
+
+### Geändert
+- Die Docker-Speicherorte stellst du jetzt auf der Docker-Seite ein (Knopf „Speicherorte“) statt im App-Center. Die App-Installation verweist dorthin.
+
+## 4.8.0 – 2026-12-10
+
+### Neu
+- **Docker-Speicherorte** (App-Center → Speicherorte): Ablageorte für Konfiguration (z.B. SSD), Daten (z.B. RAID) und Medien (z.B. eine Freigabe), je Art mehrere benannte Orte und ein Standard.
+  - Bei der Installation wählst du je Art nur noch den Ort. Der Unterordner ist immer die App selbst, bei Medien die Kategorie: Filme, Serien, Musik, Fotos, Bücher, Hörbücher, Podcasts, Downloads.
+  - Fehlende Kategorie-Ordner werden bei der Installation angelegt. Einzelne Ordner lassen sich weiterhin anpassen.
+  - Eigene Compose-Stacks bekommen die Orte als `KINAS_CONFIG`, `KINAS_DATA` und `KINAS_MEDIA` in die .env.
+  - Bereits installierte Apps behalten ihre Ordner; ohne Einrichtung gelten die bisherigen Vorschläge.
+  - Auch über den MCP-Server wählbar, in Funktionsprüfung, Konfig-Export, `kinas-cli app-speicherorte` und Toolbox.
+- **MCP-Freigabe in der Benutzerverwaltung**: neuer Reiter „MCP“ im Benutzer-Dialog. Ist der MCP-Server aus, steht dort ein Hinweis mit Link zum Einschalten.
+
+### Geändert
+- Der MCP-Server ist ein eigener Menüpunkt (vorher unter System). Alte Links leiten weiter.
+- Beim Entfernen einer App samt Daten bleiben die Speicherort-Ordner selbst immer erhalten.
+
+### Behoben
+- MCP-Server: Beschreibungen der Fähigkeiten blieben in anderen Sprachen teils deutsch.
+
+## 4.7.1 – 2026-12-10
+
+### Neu
+- **MCP-Server: Apps installieren.** Neue Fähigkeit „Apps installieren“ (nur für Admins freigebbar). Ein KI-Assistent kann damit Apps aus dem App-Center installieren: Katalog ansehen, Einstellungen abfragen, mit eigenen Werten und RAM-Grenze installieren.
+  - Es werden nur die geprüften Vorlagen des App-Centers verwendet, eigene Compose-Dateien sind nicht möglich.
+  - Bereits installierte Apps bleiben unverändert; ändern oder löschen geht nur in der Weboberfläche.
+
+### Geändert
+- MCP-Server: Unbekannte Parameter eines Werkzeugs werden abgelehnt statt ignoriert.
+
+## 4.7.0 – 2026-12-10
+
+### Neu
+- **MCP-Server für KI-Assistenten** (System → MCP-Server): KI-Programme wie Claude können über das Model Context Protocol auf KiNAS zugreifen.
+  - Nur Admins schalten den Server ein und geben ihn je Benutzer frei. Sie wählen dabei, was erlaubt ist: z.B. nur lesen, VMs und Container bedienen, Dateien lesen oder schreiben.
+  - Jeder freigegebene Benutzer erzeugt unter „Mein Konto“ eigene Zugangsschlüssel, auf Wunsch mit weniger Rechten und mit Ablaufdatum.
+  - Es gelten immer auch die KiNAS-Rechte des Benutzers. Einstellungen, Neustart, Benutzer und Speicher lassen sich über MCP nie ändern.
+- Neue Protokollquelle „MCP-Server“, Prüfung `mcp` in der Funktionsprüfung, `kinas-cli mcp` und Toolbox `mcp` (Stand, ausschalten, Schlüssel widerrufen).
+
+## 4.6.0 – 2026-12-10
+
+### Neu
+- **VMs beim Herunterfahren des Servers** (Seite VMs → „Beim Herunterfahren“):
+  - Einstellbar sind die Wartezeit, ob alle VMs gleichzeitig oder nacheinander herunterfahren und ob sie nach dem Hochfahren wieder starten. Reagiert eine VM nicht, wird sie nach der Wartezeit hart ausgeschaltet.
+  - Die Einstellungen gelten für jeden Neustart, auch über Geplante Aufgaben, die USV oder die Konsole.
+- **Ausschalt-Symbol:** zeigt vor dem Neustart die laufenden VMs, fährt sie geordnet herunter und zeigt den Fortschritt.
+- **Wünsche melden:** Im Käfer-Dialog („Fehler oder Wunsch melden“) lassen sich auch Wünsche nach neuen Funktionen schicken. Höchstens einer pro Woche, verschlüsselt und ohne Diagnose. Die Entwicklung wertet sie wöchentlich aus, umgesetzt wird nichts automatisch.
+- **Zentrale Schalter:** Die Entwicklung kann „Fehler melden“ und „Wünsche melden“ für alle Installationen abschalten. Die Schalter sind mit dem Release-Schlüssel signiert, wer nur das eingebaute Token kennt, kann sie nicht setzen.
+- `kinas-cli vm-herunterfahren`, Toolbox `vms --herunterfahren`, `kinas-cli fehler-melden --wunsch`. Neue Prüfung `vm-shutdown` in der Funktionsprüfung, neue Protokollquelle „libvirt-guests“.
+
+### Geändert
+- Der Dienst `libvirt-guests` wird bei der Installation und bei Updates eingeschaltet. Ohne ihn würden VMs beim Neustart hart beendet.
+
+## 4.5.0 – 2026-12-10
+
+Erster **Release Candidate (RC 1)** auf dem Weg zu 5.0.
+
+### Neu
+- **RAID-Wiederherstellungstempo** einstellbar (Seite RAID): schonend, Standard, schnell oder eigene Werte bis 10 000 MB/s. Wirkt sofort und bleibt nach einem Neustart erhalten.
+- **RAID-Fortschritt oben rechts:** Jeder laufende Rebuild oder Sync hat eine eigene Anzeige mit Prozent und Restzeit. Prozent, Restzeit und Tempo stehen auch unter „Laufende Aktivitäten“.
+- **RAID anlegen mit Ersatzplatten:** Je Platte wählst du „Daten“ oder „Ersatz (Hot Spare)“. Eine Zusammenfassung zeigt nutzbaren Platz, verkraftbare Ausfälle und zu kleine Ersatzplatten. RAID 5/6 mit Ersatzplatte übernimmt bei einem Ausfall automatisch.
+- **Platten-Wartung** (Seite Datenträger): TRIM und SMART-Kurz-/Langtest jetzt oder zyklisch. Die Zeitpläne erscheinen unter Geplante Aufgaben. TRIM wird nur angeboten, wo die Platte es unterstützt, sonst steht dort „nicht verfügbar“. Ist der KiNAS-Zeitplan an, schaltet KiNAS den Debian-eigenen fstrim.timer ab.
+- **Remote Monitoring, Agent 1.3:**
+  - Neue Prüfung **„Agent: RAID“** (Linux mdadm, Windows Speicherplätze): degradiert = kritisch, Wiederaufbau = Warnung mit Fortschritt. Sie wird automatisch angelegt, sobald ein Agent ein RAID meldet.
+  - Der Agent meldet außerdem, ob die Uhr per NTP abgeglichen wird. Wird sie es nicht, gibt es eine Warnung (abschaltbar). Ältere Agenten bitte neu installieren.
+- **Toolbox:** neue Funktionen `raid` (Status, `--tempo`) und `wartung` (`--trim`, `--smart kurz|lang`). Dazu `kinas-cli raid-tempo`, `trim` und `smart-test`.
+
+### Geändert
+- **RAID:** Wieder eingesteckte Platten erscheinen als „wieder da“ mit dem Knopf „Wieder aufnehmen“. Mit Bitmap dauert der Abgleich dann nur kurz. Fehlende Plätze werden als eigene Zeile gezeigt, eine Platte im Wiederaufbau als „wird aufgebaut“.
+- **Projekt-Quotas:** Wird das Limit unter die aktuelle Belegung gesetzt, fragt KiNAS vorher nach.
+- **Nach einem KiNAS-Update** leert der Browser einmal seinen Zwischenspeicher für KiNAS und lädt neu. Anmeldung und Einstellungen bleiben dabei erhalten. Vorher konnten alte Seitendateien bis zum manuellen Neuladen bleiben.
+- Kanal-Anzeige: „RC 1“ statt „Beta“.
+
+### Behoben
+- **mdadm.conf:** Warnzeilen von mdadm und doppelte Kopfzeilen landeten in der Datei („Unknown keyword mdadm:“ bei update-initramfs). Die Datei wird jetzt sauber geschrieben, bestehende werden beim Update bereinigt.
+- **RAID:** Eine ausgefallene Platte wurde als „Ersatz“ angezeigt (Fehler in `mdadm --export`). Verwaiste Einträge ausgezogener Platten werden vor dem Hinzufügen oder Wiederaufnehmen entfernt.
+- **Geplante Aufgaben:** SMART-Test- und TRIM-Aktionen scheitern nicht mehr an Platten ohne SMART bzw. ohne TRIM.
+- **VMs als KiNAS-Host:** Die Meldung „Failed to query local AF_VSOCK CID“ beim Start kam trotz 4.1.5 noch, wenn nur das vsock-Loopback-Modul geladen war.
+
+## 4.2.6 – 2026-12-10
+
+### Behoben
+- **Projekt-Quotas:** Nach dem Aktivieren oder Deaktivieren zeigt die Seite den neuen Stand sofort an und nicht erst, wenn der Job fertig ist. Auf `/` dauert der Job wegen `update-initramfs` einige Sekunden.
+- **Projekt-Quotas:** Solange eine Änderung läuft, sind „Aktivieren“ und „Deaktivieren“ gesperrt. Die Seite zeigt einen Hinweis und aktualisiert sich selbst. Vorher konnten zwei Änderungen gleichzeitig laufen, auch zweimal `update-initramfs`.
+- **Projekt-Quotas:** Der Hinweistext zum Systemdateisystem stimmt jetzt. Nur das erste Einrichten braucht einen Neustart, danach geht Ein- und Ausschalten sofort.
+
+## 4.2.5 – 2026-12-09
+
+### Geändert
+- **VM bearbeiten:** Der neue Reiter **„CPU & RAM“** fasst vCPUs, Arbeitsspeicher, CPU-Modus und CPU-Modell zusammen. Unter „Allgemein“ bleiben Grafik, Bootreihenfolge, TPM und Beschreibung.
+- **VM anlegen:** CPU-Modus und CPU-Modell stehen jetzt direkt unter den vCPUs.
+
+## 4.2.4 – 2026-12-09
+
+### Geändert
+- **VM anlegen:** Der Abschnitt „Virtuelle Geräte“ ist immer sichtbar und nicht mehr zum Aufklappen.
+- **CPU-Modus und CPU-Modell** stehen beim Anlegen und Bearbeiten in einer eigenen Zeile nebeneinander, beim Anlegen direkt unter dem Plattenanschluss. Auf dem Handy stehen sie untereinander.
+
+## 4.2.3 – 2026-12-09
+
+### Neu
+- **Virtuelle Maschinen: bestimmtes CPU-Modell nachbilden.** Neben Host-Passthrough und Host-Modell lässt sich jetzt ein festes Modell wählen, z.B. Skylake, Cascadelake, EPYC, qemu64 oder ältere wie Nehalem oder Core 2. Das geht beim Anlegen (unter „Virtuelle Geräte“) und beim Bearbeiten. Angeboten werden nur Modelle, die auf dem eigenen Prozessor laufen, nach Hersteller gruppiert. Neue VMs können auch gleich mit Host-Modell angelegt werden.
+
+## 4.2.2 – 2026-12-09
+
+### Geändert
+- **Neustart und Herunterfahren** gibt es jetzt auch ganz rechts oben über ein Ausschalt-Symbol, jeweils mit Rückfrage.
+- Die **Sprachauswahl** ist aus der oberen Leiste in die Seitenleiste gewandert, unten über „Mein Konto“. Die obere Leiste hat dadurch mehr Platz, besonders auf dem Handy.
+
+## 4.2.1 – 2026-12-09
+
+### Behoben
+- **Mehrere Updates gleichzeitig auf einem Server**: KiNAS-Update, Betriebssystem-Update und die Updates von Fotos und WLAN-Controller warten jetzt aufeinander, statt sich zu stören (z.B. gesperrte Paketverwaltung oder ein Docker-Neustart mitten im Fotos-Update, der eine unnötige Rücknahme auslöste). Die nächtliche Automatik versucht es 10 Minuten später erneut.
+- **Viele Server laden gleichzeitig von GitHub**: Jede Installation installiert nachts zu ihrer eigenen festen Minute zwischen 4 und 5 Uhr und fragt GitHub im Zeitfenster nur noch einmal ab. Meldet GitHub „zu viele Anfragen“, wartet der Download und versucht es bis zu viermal. Die Meldung lautet jetzt „GitHub-Abfragegrenze erreicht“ statt „Token ungültig?“.
+
+## 4.2.0 – 2026-12-09
+
+### Neu
+- **Symbol für laufende VM-Konsolen** oben in der Leiste, neben den laufenden Aktivitäten. Es erscheint, sobald VMs mit grafischer Oberfläche laufen, und zeigt ihre Anzahl. Ein Klick zeigt die Liste, die Auswahl öffnet direkt die Konsole.
+
+### Behoben
+- Auf dem Handy brach der Seitentitel oben mitten im Wort um („Dis ks“). Jetzt ist er höchstens zweizeilig und nur zwischen Wörtern getrennt, die Sprachauswahl ist dafür schmaler.
+
+## 4.1.9 – 2026-12-09
+
+### Behoben
+- **Betriebssystem-Update meldete „Der Update-Umfang hat sich seit der Prüfung geändert – abgebrochen“**, obwohl die Pakete installiert waren. Debians needrestart hatte nach der Installation den Update-Dienst selbst neu gestartet, der dann von vorn begann. KiNAS schließt seine Update- und Prüfdienste jetzt von needrestart aus (neue Funktionsprüfung „needrestart“). Startet der Dienst trotzdem neu, macht er nur noch die Nachprüfung.
+- Die Meldung zum letzten Betriebssystem-Update lässt sich jetzt **ausblenden**. Das nächste Ergebnis erscheint wieder.
+
+## 4.1.8 – 2026-12-09
+
+### Behoben
+- **Anmeldebildschirm der Konsole**: Bekam der Server kurz nach dem Start seine IP-Adresse (DHCP), stand der Anmeldebildschirm zweimal untereinander – einmal ohne und einmal mit Adresse. Er wird jetzt vor dem Neuzeichnen gelöscht.
+
+## 4.1.7 – 2026-12-09
+
+### Behoben
+- **Swap-Partition in Swapfile umwandeln**: Das Swapfile entsteht jetzt sofort nach dem Vergrößern und nicht erst nach der langen Aktualisierung des Startsystems (initramfs). Wer die Seite in dieser Zeit öffnete, sah „Kein Swap aktiv“ und hat das Swapfile ein zweites Mal angelegt.
+- Während eines Swap-Auftrags zeigt die Seite Datenträger einen Hinweis, blendet die Swap-Knöpfe aus und aktualisiert sich selbst. Ein zweiter Swap-Auftrag wird abgelehnt.
+- „Swapfile anlegen“ legt ein schon vorhandenes Swapfile nicht mehr stillschweigend neu an.
+- Die verwaiste Swap-Unit der gelöschten Partition verschwindet sofort und nicht erst nach dem nächsten Neustart.
+
+## 4.1.6 – 2026-12-09
+
+### Geändert
+- **Projekt-Quotas** sind jetzt ein eigener Menüpunkt unter Speicher und kein Reiter mehr der Seite Dateisysteme. Alte Links leiten weiter.
+
+### Behoben
+- **Projekt-Quotas**: Zwei Texte (freier Platz, Hinweis zur Überwachung) erschienen in anderen Sprachen halb auf Deutsch.
+
+## 4.1.5 – 2026-12-09
+
+### Geändert
+- **VMs**: Neue VMs (außer Windows) bekommen ein vsock-Gerät, eine direkte Verbindung zwischen Host und VM. Debian 13 und andere neue Linux-Systeme melden sonst bei jedem Start „Failed to query local AF_VSOCK CID: Cannot assign requested address“.
+
+### Behoben
+- **Installation**: Läuft KiNAS selbst in einer VM ohne vsock-Gerät, erscheint diese Meldung nicht mehr bei jedem Start. Der Installer schaltet dann nur SSH über vsock ab; normales SSH übers Netz bleibt unverändert.
+
+## 4.1.4 – 2026-12-09
+
+### Behoben
+- **Updates**: Wurde das Fortschrittsfenster eines KiNAS- oder Betriebssystem-Updates ausgeblendet und wieder geöffnet, zählte „läuft seit“ wieder bei 0 s los. Die Laufzeit kommt jetzt vom Server und stimmt immer.
+
+## 4.1.3 – 2026-12-09
+
+### Behoben
+- **VMs**: Das Anlegen einer VM ohne VirtIO-Gasttreiber (z. B. mit einem Debian-ISO) brach mit „cannot access local variable kind“ ab und funktioniert jetzt wieder.
+
+## 4.1.2 – 2026-12-09
+
+### Behoben
+- **Projekt-Quotas**: Beim neuen Quota-Ordner auf dem Systemdateisystem / stand im Ordnerfeld „//“ statt „/“.
+
+## 4.1.1 – 2026-12-09
+
+### Geändert
+- **VM starten**: Hat die VM eine grafische Oberfläche, wechselt KiNAS nach dem Starten nach 2 Sekunden selbst in die Konsolen-Ansicht. Ein Hinweis zählt herunter; mit „Abbrechen“ bleibst du in der Liste.
+
+## 4.1.0 – 2026-12-09
+
+### Neu
+- **Warnungen ausblenden**: Auf dem Dashboard lässt sich jede aktive Warnung einzeln ausblenden, oder alle auf einmal. Ausgeblendete Warnungen stehen weiter unter Überwachung → Aktive Warnungen und lassen sich dort wieder einblenden. Sie erscheinen von selbst wieder, wenn sie behoben waren und erneut auftreten oder wenn sie schlimmer werden (Warnung → kritisch). Benachrichtigungen laufen unverändert weiter.
+- **Remote Monitoring: Gerät pausieren**: Schalter „Pausiert“ auf jeder Gerätekarte. Die Prüfungen laufen weiter und zeigen den Zustand. Es gibt aber keine Warnungen und keine Benachrichtigungen, und das Gerät zählt nicht in den Übersichten, unter „Laufende Aktivitäten“ und in der Funktionsprüfung. Beim Fortsetzen wird sofort geprüft; bestehende Probleme melden sich wieder. Auch über `kinas-cli hostmon --pausieren NAME` / `--fortsetzen NAME` und die Toolbox (`hosts`).
+
+## 4.0.0 – 2026-12-09
+
+### Neu
+- **Fehler melden → Meldungen**: Im Dialog „Fehler melden“ zeigt der neue Reiter **Meldungen** alle gemeldeten Fehler. Eigene Meldungen erscheinen mit Titel, Beschreibung, Status und den Antworten der KiNAS-Entwicklung. Meldungen anderer KiNAS erscheinen nur mit Version und Status, denn ihr Inhalt ist verschlüsselt. Auch über `kinas-cli fehler-melden --liste` und die Toolbox.
+- **Nachtrag**: Zu eigenen Meldungen lässt sich ein Nachtrag schicken, auf Wunsch mit Diagnose. Er geht verschlüsselt zur Meldung; ist die Meldung schon abgeschlossen (z. B. „Unklar“), wird sie wieder geöffnet und erneut geprüft. Auch über `kinas-cli fehler-melden --nachtrag NR "Text"`.
+
+### Geändert
+- Antworten der KiNAS-Entwicklung sind signiert. KiNAS zeigt nur Antworten mit gültiger Signatur an; gefälschte Kommentare erscheinen nicht. Die Funktionsprüfung `bugreport` meldet einen fehlenden Prüfschlüssel.
+- Neue Meldungen speichern ihre Beschreibung auf diesem KiNAS, damit sie unter „Meldungen“ sichtbar bleibt. Bei älteren Meldungen fehlt sie dort.
+
+## 3.12.1 – 2026-12-09
+
+### Geändert
+- **Funktionsprüfung**: meldet jetzt auch Dienste, die ständig neu starten (`restart-loop`). Solche Dienste gelten unter systemd nie als „fehlgeschlagen“ und fielen bisher nicht auf.
+
+### Behoben
+- **USV**: War keine USV eingerichtet (oder nur eine Netzwerk-USV), konnte ein übrig gebliebener USV-Treiber beim Hochfahren starten und danach alle 15 Sekunden neu – das füllte das Systemprotokoll, ältere Einträge gingen verloren. KiNAS entfernt solche Treiber jetzt beim Anwenden der USV-Einstellungen (auch beim Update); die Funktionsprüfung warnt davor (`ups-driver`).
+
+## 3.12.0 – 2026-12-08
+
+### Neu
+- **Fehler melden**: Käfer-Knopf oben rechts (für Admins), `kinas-cli fehler-melden` und Toolbox `fehler-melden`. Die Meldung geht **verschlüsselt** an die KiNAS-Entwicklung – nur sie kann sie lesen. Auf Wunsch mit Diagnose (Version, Funktionsprüfung, Warnungen aus dem KiNAS-Protokoll der letzten 24 Stunden). IP-Adressen, Namen und E-Mail-Adressen werden vorher unkenntlich gemacht; die Vorschau zeigt genau, was mitgeht. Gedacht nur für Fehler – Wünsche nach neuen Funktionen werden über diesen Weg nicht umgesetzt. Im selben Dialog lässt sich das Melden auf diesem KiNAS ausschalten. Höchstens 5 Meldungen pro Stunde. Protokoll unter System → Protokolle („Fehlermeldungen an die KiNAS-Entwicklung“), Funktionsprüfung `bugreport`.
+
+## 3.11.3 – 2026-12-08
+
+### Neu
+- Remote Monitoring: **Schutz gegen Flattern**. Wechselt eine Prüfung ständig zwischen Problem und „Behoben“ (ab 5 Wechseln in einer Stunde), kommt eine Meldung „wechselt ständig – Meldungen pausiert“, danach ist Ruhe, bis die Prüfung eine Stunde lang stabil ist. Dann folgt eine Meldung mit dem Endzustand. In der Übersicht steht „flattert“.
+- Agent-Prüfung **CPU** bewertet den **Mittelwert der letzten 5 Minuten** statt eines Einzelwerts (einstellbar 0–15 min, 0 = Einzelwert). Kurze Spitzen lösen keine Warnung mehr aus.
+- Funktionsprüfung warnt, wenn dünn belegte VM-Platten zusammen mehr wachsen können, als im Speicher frei ist (sonst läuft z. B. die Systemplatte voll). Beim Vergrößern einer solchen Platte erscheint derselbe Hinweis.
+
+### Behoben
+- Windows-Agent: Dienste mit „Automatisch (Trigger-Start)“ wie die Gruppenrichtlinien (gpsvc) beendet Windows absichtlich. Sie wurden als ausgefallen gemeldet – alle 15 Minuten eine Warnung und eine „Behoben“-Mail. Agent 1.2 ignoriert sie (Installationsskript neu herunterladen und ausführen).
+
+## 3.11.2 – 2026-12-08
+
+### Behoben
+- Remote Monitoring, **Windows-Agent**: Die geplante Aufgabe startete auf Laptops im Akkubetrieb nicht, und ein hängender Lauf (z. B. eine hängende Windows-Update-Suche) konnte Berichte bis zu 72 Stunden blockieren. Die Aufgabe läuft jetzt auch im Akkubetrieb, holt verpasste Läufe nach und wird nach 10 Minuten beendet. Bereits installierte Windows-Agenten: Installationsskript neu herunterladen und noch einmal ausführen (der Rechner behält seinen Eintrag).
+- Konfigurations-Export/-Import (7z mit Passwort): Das Passwort konnte gelegentlich im Klartext in der Ausgabe von 7z landen (und damit in Fehlermeldungen), oder der Vorgang blieb hängen. KiNAS gibt das Passwort jetzt erst ein, wenn 7z die Anzeige abgeschaltet hat, und entfernt es zusätzlich aus jeder Ausgabe.
+
+## 3.11.1 – 2026-12-08
+
+### Neu
+- Fehler und Hinweise der **Funktionsprüfung** lassen sich dort neu prüfen, wo sie angezeigt werden: Knopf **Erneut prüfen** auf dem Dashboard und unter Überwachung → Aktive Warnungen. Behobene Warnungen verschwinden direkt nach der Prüfung (nicht erst beim nächsten Durchlauf des Überwachungsdienstes).
+- Virtuelle Maschinen: Knopf **Gasttreiber laden** unter Installationsmedien – holt die VirtIO-Treiber-CD für Windows (virtio-win, stabile Fassung). Beim Anlegen lässt sie sich als zweites CD-Laufwerk einlegen (bei Windows vorgewählt); darauf auch der QEMU-Gast-Agent. Ebenso `kinas-cli vm-gasttreiber` und Toolbox `vms --gasttreiber`.
+- Beim Anlegen einer VM **virtuelle Geräte wählbar** (Bereich „Virtuelle Geräte“): Plattenanschluss (VirtIO, SATA, SCSI), Netzwerkkarte (VirtIO, Intel e1000e/e1000, Realtek 8139) und Grafikkarte – angeboten werden nur Modelle, die das installierte QEMU kann.
+- Laufwerke: **Anschluss einer Platte ändern** (VirtIO / SATA / SCSI) bei ausgeschalteter VM.
+- Funktionsprüfung meldet VMs, deren eingelegte CD/DVD-Datei fehlt (sie starten dann nicht).
+
+### Behoben
+- Windows-VMs ließen sich nicht anlegen, wenn „Windows“ als Betriebssystem gewählt war: KiNAS nahm die Grafikkarte QXL, die das Debian-QEMU nicht enthält. Jetzt VirtIO-Grafik (zeigt auch im Setup ein Bild).
+- Windows-Installation: Das Setup fand keine Festplatte, weil neue VMs immer am VirtIO-Anschluss hingen. Windows-VMs bekommen jetzt automatisch **SATA** und eine **Intel-Netzwerkkarte (e1000e)** – beides kennt Windows ohne Zusatztreiber. Wählbar unter „Virtuelle Geräte“. Bestehende VMs: VM ausschalten → Bearbeiten → Laufwerke → Anschluss ändern → SATA.
+
+## 3.11.0 – 2026-12-08
+
+### Neu
+- Virtuelle Maschinen: **TPM 2.0** (emuliert über swtpm) beim Anlegen und nachträglich im Bearbeiten-Dialog. Bei Windows 11 / Server 2022 sind TPM und UEFI automatisch vorgewählt; ohne fragt KiNAS nach.
+- Der TPM-Zustand (z.B. BitLocker-Schlüssel) wird bei **Snapshots** und **Vollsicherungen** mitgesichert und beim Zurücksetzen bzw. Wiederherstellen zurückgespielt – auch bei einer Wiederherstellung als neue VM.
+- **Platzbelegung** neuer Platten wählbar (beim Anlegen der VM und bei „Festplatte hinzufügen“): *wächst bei Bedarf* oder *ganzen Platz sofort belegen*. Vorher wird geprüft, ob genug Platz da ist; die Laufwerksliste zeigt „wächst“ bzw. „vorbelegt“, Vergrößern behält die Vorbelegung bei.
+- Funktionsprüfung meldet VMs mit TPM, wenn swtpm fehlt.
+
+### Geändert
+- Neue Pakete swtpm und swtpm-tools (werden beim Update installiert). UEFI-VMs bekommen nur dann ein TPM, wenn es ausgewählt ist.
+- Beim Löschen einer VM wird auch ihr TPM-Zustand entfernt.
+
+## 3.10.2 – 2026-12-08
+
+### Neu
+- Dateimanager: Vor dem Hochladen prüft KiNAS, ob im Zielordner genug Platz für alle gewählten Dateien ist (mit Reserve).
+- Uploads im Dateimanager stehen unter **Laufende Aktivitäten** (Link öffnet den Zielordner). Die Funktionsprüfung meldet Reste abgebrochener Datei-Uploads.
+
+### Behoben
+- Dateimanager: Beim Wechsel in ein anderes Menü brach der Upload ab. Er läuft jetzt im Hintergrund weiter (mehrere Dateien nacheinander, ein Fortschrittskasten mit „Datei x von y“), lässt sich abbrechen und wird beim Zurückkehren wieder angezeigt.
+- Abgebrochene Uploads von Benutzern ohne Adminrechte hinterließen eine halbe, versteckte Datei im Zielordner.
+- Die Toolbox (Status) zeigt laufende Uploads jetzt tatsächlich an.
+
+## 3.10.1 – 2026-12-08
+
+### Neu
+- Vor dem Hochladen eines Installationsmediums prüft KiNAS, ob im Zielordner genug Platz ist (mit Reserve, damit z.B. die Systemplatte nicht vollläuft); ebenso beim Laden per URL.
+- Laufende Uploads stehen unter **Laufende Aktivitäten** (mit Fortschritt) und lassen sich abbrechen. Die Funktionsprüfung meldet Reste abgebrochener Uploads.
+
+### Behoben
+- ISO-Upload: Beim Wechsel in ein anderes Menü (oder einen anderen Reiter) verschwand der Fortschritt. Der Upload läuft jetzt im Hintergrund weiter und wird beim Zurückkehren wieder angezeigt; beim Neuladen des Tabs fragt der Browser vorher nach.
+
+## 3.10.0 – 2026-12-08
+
+Hosts & Dienste heißt jetzt **Remote Monitoring** und hat einen eigenen Menüpunkt. Den Agenten gibt es nur noch einmal für alle Rechner – er meldet sich selbst am NAS an.
+
+### Neu
+- Remote Monitoring: Knopf **Agent herunterladen** – ein Installationsbefehl bzw. ein Skript für Linux und eines für Windows, für beliebig viele Rechner. Der Agent meldet sich beim ersten Start selbst an; KiNAS legt den Host mit den Standard-Prüfungen an oder ordnet ihn einem vorhandenen Host mit gleicher Adresse oder gleichem Namen zu. Eine Neuinstallation auf demselben Rechner landet beim selben Host.
+- Einstellung „Neue Agenten erst nach Freigabe überwachen“ mit Knopf **Freigeben** am Host; der Anmeldeschlüssel lässt sich erneuern (bereits installierte Agenten laufen weiter).
+- Messwerte der Agenten (CPU, RAM, Dateisysteme, Netzwerk, Dienste, Updates) im **UDP-JSON** und als Zusatzzeile in den **Benachrichtigungen** der Agent-Prüfungen.
+- Funktionsprüfung meldet Hosts, die auf Freigabe warten; `kinas-cli hostmon --freigeben NAME` / `--agent-schluessel-neu`, Toolbox `hosts --freigeben NAME`.
+
+### Geändert
+- Hosts & Dienste ist jetzt der eigene Menüpunkt **Remote Monitoring** (bisher Reiter der Überwachung, alte Links leiten weiter).
+- **DHCP & DNS** und **VPN & DDNS** sind Reiter unter **Netzwerk** (alte Links leiten weiter); auf schmalen Bildschirmen rollt die Reiterleiste zum geöffneten Reiter.
+- Der Download-Knopf an jeder Host-Karte entfällt; im Host-Dialog stehen Zustand, Bericht und „Agent entfernen“.
+- Erste stabile Version wird 5.0 (statt 4.0) – bis dahin bleibt KiNAS im Beta-Kanal.
+
+## 3.9.1 – 2026-12-08
+
+### Behoben
+- Hosts & Dienste: Der Reiter brach mit „t is not a function“ ab, sobald ein Host länger als 2 Stunden nicht geprüft oder vom Agenten gemeldet wurde.
+
+## 3.9.0 – 2026-12-08
+
+Hosts & Dienste überwacht jetzt auch Linux- und Windows-Rechner von innen – mit einem kleinen Agenten, den du direkt vom NAS herunterlädst.
+
+**Neu**
+- **KiNAS-Agent für Linux und Windows**: Beim Host auf das Agent-Symbol tippen → „Installation erzeugen“. Linux: ein Befehl zum Kopieren (`curl … | sudo sh`, 24 Std und nur einmal gültig) oder ein Installationsskript; Windows: Skript herunterladen und in einer PowerShell als Administrator starten. Der Agent schickt jede Minute einen Bericht per HTTPS an das NAS, öffnet keinen Port und erkennt das NAS an dessen Zertifikat.
+- **Neue Prüfungen** mit eigenen Schwellwerten: Verbindung & Uhrzeit, CPU (Auslastung, Last je Kern), Arbeitsspeicher und Auslagerung, Dateisysteme (Belegung, Mindest-Frei, Auswahl/Ausnahmen), Dienste (ausgefallene, Pflichtdienste), Prozesse (Anzahl), Updates & Neustart (Sicherheitsupdates, ausstehender Neustart) und Netzwerk (verbunden, Datenrate). Die Standard-Prüfungen werden beim Einrichten angelegt.
+- **Bericht des Agenten**: Systemübersicht mit Betriebssystem, Modell, Laufzeit, CPU, RAM, Tabellen für Dateisysteme und Netzwerk, ausgefallene Dienste und häufigste Prozesse. Verlaufsdiagramme zeigen je Prüfung den passenden Messwert (%, Anzahl, Mbit/s).
+- Agent-Zustand auf der Host-Karte, in der Funktionsprüfung (Agenten melden sich nicht, Zertifikat des NAS geändert), als Protokollquelle „Agenten“, in `kinas-cli hostmon` und in der Toolbox (`hosts`).
+
+**Geändert**
+- „seit …“ und „vor …“ bei Hosts & Dienste werden jetzt auch in Englisch, Französisch, Spanisch und Italienisch übersetzt, ebenso „ausstehend“.
+
+## 3.8.0 – 2026-12-08
+
+Die Oberfläche gibt es jetzt auch auf Französisch, Spanisch und Italienisch.
+
+**Neu**
+- **Drei neue Sprachen**: Französisch, Spanisch und Italienisch – umschaltbar in der Seitenleiste und auf der Anmeldeseite. Die Wahl wird je Benutzer gespeichert; beim ersten Besuch gilt die Sprache des Browsers. Datum, Zahlen und Zeitpläne („jeden Tag um 03:30“) erscheinen im Format der gewählten Sprache.
+
+**Behoben**
+- Einige Texte blieben auch in der englischen Oberfläche deutsch (freier Platz bei den VMs, „keine Adresse“ im Netzwerk, Notfall-Hinweis unter Mein Konto, Zeitpläne aus cron.daily/weekly, Freigabe der Home-Ordner).
+- Info-Listen (z.B. HTTPS-Zertifikat) liefen auf dem Handy bei langen Beschriftungen über den Bildschirmrand.
+
+## 3.7.0 – 2026-12-07
+
+Projekt-Quotas lassen sich jetzt überall einschalten – auch auf dem Systemdateisystem. Neue Dateisysteme bekommen sie automatisch.
+
+**Neu**
+- **Projekt-Quotas auf dem Systemdateisystem /** (ext4): „Aktivieren (mit Neustart)“ richtet ein, dass das Dateisystem beim nächsten Start – vor dem Einhängen – geprüft und mit Quotas versehen wird. Nach dem einen Neustart sind sie dauerhaft aktiv; Abschalten und erneutes Einschalten gehen danach ohne Neustart.
+- Die Quota-Liste zeigt den echten Zustand: aktiv, nach Neustart aktiv, fehlgeschlagen (mit Grund) oder eingestellt, aber nicht aktiv. „Neustart nötig“ erscheint auch in der Neustart-Anzeige.
+- Neue Protokollquelle „Projekt-Quotas auf dem Systemdateisystem“ und Funktionsprüfung je Dateisystem mit Quotas (inkl. fehlender Quota-Ordner); `kinas-cli quota-root`.
+
+**Geändert**
+- **Neue Dateisysteme bekommen gleich Projekt-Quotas**: ext4 wird mit den Quota-Merkmalen formatiert, ext4 und XFS werden mit Quotas eingehängt (abwählbar im Assistenten und beim Einhängen). Ältere ext4-Platten werden beim Einhängen automatisch nachgerüstet.
+- Menüpunkt „Fotos (Immich)“ heißt jetzt „Fotos“; auf der Seite steht „Fotos (Immich)“.
+
+**Behoben**
+- Die Meldung „zuerst Projekt-Quotas aktivieren“ führte ins Leere, wenn nur das Systemdateisystem vorhanden war – es gab keinen Knopf dafür.
+- Quotas wurden als „aktiv“ angezeigt, obwohl der Kernel sie nicht durchsetzte (z.B. nach einem Umhängen mit `remount`).
+
+## 3.6.0 – 2026-12-07
+
+Benutzerrechte als verständliche Häkchen: Jeder Benutzer kann sich an KiNAS anmelden, weitere Bereiche gibt der Administrator per Häkchen frei. Gruppen, die das System braucht, sind ausgeblendet.
+
+**Neu**
+- **Jeder Benutzer kann sich an KiNAS anmelden** und sieht „Mein Konto“ und die Apps. Weitere Bereiche gibt es per Häkchen im neuen Reiter **Rechte**: Administrator, Dateifreigaben (SMB), Dateien im Browser, Virtuelle Maschinen bedienen, Container & Apps bedienen, Überwachung ansehen, SSH & Terminal. Zu jedem Häkchen steht, was der Benutzer damit kann, darunter eine Zusammenfassung („Anna kann: …“).
+- **Dateien im Browser für Benutzer**: Sie sehen nur ihre Freigaben (laut Freigabe-Recht, „nur lesen“ wird beachtet) und ihren Home-Ordner. Jede Dateioperation läuft mit den Linux-Rechten des Benutzers, neue Dateien gehören ihm.
+- **VMs und Container bedienen** ohne Adminrechte: Starten, Stoppen, Neustarten, Konsole bzw. Protokolle – Anlegen, Ändern und Löschen bleibt den Administratoren vorbehalten.
+- **Mein Konto**: eigenes Passwort ändern (gilt auch für SSH und die Netzlaufwerke), Übersicht „Meine Rechte“ und – mit dem Recht „SSH & Terminal“ – ein Terminal als man selbst.
+- Rechteänderungen im Ereignisprotokoll, Funktionsprüfung „Benutzerrechte“, `kinas-toolbox benutzer NAME` zeigt, was der Benutzer kann; die Rechte stecken im Konfigurations-Export.
+
+**Geändert**
+- Menü, Startseite und Schaltflächen richten sich nach den Rechten: Benutzer ohne Adminrechte sehen nur ihre Bereiche, Administratoren alles wie bisher.
+- Gruppen, die System oder KiNAS brauchen (users, sudo, kinas-admin, docker, libvirt …) und persönliche Benutzergruppen werden in der Benutzerverwaltung nicht mehr angezeigt – sichtbar sind nur selbst angelegte Gruppen. Statt der Shell-Auswahl gibt es das Häkchen „SSH & Terminal“.
+- „Administrator“ abwählen entfernt jetzt auch die sudo-Rechte.
+
+**Behoben**
+- Beim schnellen Wechsel zwischen Seiten konnte eine noch ladende Seite die neue überschreiben.
+- Neue Gruppe: Freigaben fehlten im Dialog, wenn noch keine andere Gruppe existierte.
+
+## 3.5.0 – 2026-12-07
+
+Virenschutz mit ClamAV: ein Schalter, Scan-Aufträge nach Zeitplan, Funde mit Quarantäne – in Geplanten Aufgaben und in der Überwachung.
+
+**Neu**
+- Neuer Menüpunkt **Virenschutz** (ClamAV) mit **Ein/Aus-Schalter**. Beim Einschalten entsteht ein wöchentlicher Scan aller Freigabe-Ordner, die Signaturen werden geladen.
+- **Scan-Aufträge**: Ordner (auch „Freigabe übernehmen“), Ausnahmen (Ordner oder Dateimuster wie `*.iso`), Zeitplan (täglich, wöchentlich, monatlich, alle X Stunden oder cron) und Aktion bei einem Fund (nur melden oder sofort in Quarantäne). „Jetzt scannen“ mit Fortschritt und Abbrechen; es läuft immer nur ein Scan gleichzeitig.
+- **Funde**: in Quarantäne verschieben (gesperrt aufbewahrt), wiederherstellen, löschen, als geprüft markieren oder als **Fehlalarm** künftig ignorieren.
+- **Einstellungen**: wie oft die Signaturen aktualisiert werden (stündlich bis täglich), größte geprüfte Datei, Archive durchsuchen, niedrige Priorität, ignorierte Signaturen, Länge des Verlaufs. **Funktionstest** mit der EICAR-Testdatei.
+- Signatur-Aktualisierung und geplante Scans erscheinen unter **Geplante Aufgaben**, laufende Scans unter „Laufende Aktivitäten“.
+- **Überwachung** (neue Kategorie „Virenschutz“): Virenfund (kritisch), veraltete Signaturen (Grenze einstellbar), fehlgeschlagene oder ausgebliebene Scans.
+- Funktionsprüfung, Sicherheitsbewertung, Protokolle → „Virenschutz“, `kinas-toolbox virenschutz` (`--update`, `--scan`, `--test`) und `kinas-cli clamav-scan` / `clamav-update`; Einstellungen im Konfigurations-Export.
+
+**Geändert**
+- Die Pakete clamav und clamav-freshclam werden mitinstalliert; Debians eigene Signatur-Aktualisierung bleibt aus – KiNAS lädt nur, wenn der Virenschutz eingeschaltet ist.
+
+**Behoben**
+- Zeitpläne für VM-Snapshots und -Sicherungen nahmen ungültige Werte wie Minute 99 an – jetzt gilt dieselbe Prüfung wie bei Geplanten Aufgaben.
+
+## 3.4.0 – 2026-12-07
+
+Benutzer & Gruppen überarbeitet: Rechte auf Freigaben direkt am Benutzer und an der Gruppe, Schutz vor dem Aussperren, benötigte Gruppen nicht mehr löschbar.
+
+**Neu**
+- Rechte auf **SMB-Freigaben direkt am Benutzer bzw. an der Gruppe** einstellen (Reiter „Freigaben“, gleiche Tabelle wie unter Freigaben → SMB); angezeigt wird zusätzlich, was über Gruppen gilt und welches Recht **wirksam** ist.
+- Übersicht zeigt je Benutzer und Gruppe die Freigaben, je Benutzer Admin/SMB/Shell und 2FA; Reiter **„Verwendet von“** (Apps, geplante Aufgaben, NFS-Exporte, die unter dem Konto laufen).
+- **Benötigte Gruppen** (users, kinas-admin, sudo, docker, libvirt, kvm, sambashare, Systemgruppen) sowie Hauptgruppen und Gruppen, die eine Freigabe verwendet, sind **nicht löschbar** – das Schloss nennt den Grund.
+- Protokolle → **„Benutzer & Gruppen“** (Konten angelegt, geändert, gelöscht).
+- Funktionsprüfung: mindestens ein aktiver Admin, benötigte Gruppen vorhanden, keine verwaisten SMB-Rechte oder 2FA-Daten.
+- `kinas-toolbox benutzer [NAME]`: Benutzer mit Admin/Sperre/2FA, Gruppen, mit Namen die wirksamen Freigabe-Rechte und Verwendungen.
+
+**Geändert**
+- **Schutz vor dem Aussperren**: das eigene Konto lässt sich weder löschen noch sperren noch zum Nicht-Admin machen, und es bleibt immer mindestens ein aktiver Administrator (auch beim Bearbeiten der Gruppen kinas-admin/sudo).
+- Benutzer, unter denen eine App, eine geplante Aufgabe oder ein NFS-Export läuft, lassen sich erst löschen, wenn dort ein anderes Konto eingetragen ist.
+- Ereignisse zu Benutzern und Gruppen stehen in der Kategorie „Sicherheit“.
+
+**Behoben**
+- Unter **Apps** erschien eine Kachel „java“ – ein Dienst aus einem Docker-Container, der dort schon als App steht. Ports aus Containern von App-Center-Stacks und KiNAS-Diensten werden nicht mehr als Host-Dienst angezeigt, andere Container mit ihrem Namen.
+- Beim Bearbeiten der Gruppen eines Benutzers gingen nicht angezeigte Zusatzgruppen (plugdev, render …) und die Gruppe `users` verloren.
+- Beim Löschen eines Benutzers blieben seine SMB-Rechte und 2FA-Daten zurück – ein neues Konto gleichen Namens hätte sie geerbt.
+
+## 3.3.0 – 2026-12-07
+
+Virtuelle Maschinen: externe Snapshots und Vollsicherungen – von Hand oder nach Zeitplan je VM, ohne die VM anzuhalten, auch für UEFI-VMs.
+
+**Neu**
+- Neuer Reiter **„Snapshots & Sicherung“** neben „Speicherorte“: Übersicht aller VMs mit Anzahl und Größe der Snapshots, Zeitplänen, letzten Läufen und Sicherungen; je VM Knöpfe „Snapshot“, „Sichern“ und „Verwalten“.
+- **Externe Snapshots**: die Platte wird eingefroren, Änderungen landen in einer Zusatzdatei daneben. Optional **mit RAM-Inhalt** (die VM läuft nach dem Zurücksetzen genau dort weiter), mit Gast-Agent werden die Dateisysteme vorher eingefroren. Zurücksetzen (VM danach starten wählbar), Löschen führt die Daten wieder zusammen – auch bei laufender VM.
+- **UEFI-VMs**: die EFI-Variablen (NVRAM) werden je Snapshot mitgesichert und beim Zurücksetzen zurückgespielt.
+- **Vollsicherung je VM** in einen Zielordner (Standard oder je VM): alle Festplatten als eigenständige qcow2-Dateien, VM-Einstellungen und UEFI-Variablen. Laufende VMs werden wie von Hand mit `virsh` gesichert (kurzer temporärer Snapshot, Kopie des eingefrorenen Stands, danach zurückgeführt) – **die VM läuft weiter**, auch bei Zielordnern auf NFS/SMB.
+- **Wiederherstellen** einer Sicherung als neue VM (neuer Name, neue MAC-Adressen, wählbarer Speicherort) oder als Ersatz der vorhandenen VM; Sicherungen gelöschter VMs bleiben sichtbar und wiederherstellbar.
+- **Zeitpläne je VM** für automatische Snapshots (Aufbewahrung: ältere automatische werden zusammengeführt, manuelle bleiben) und automatische Vollsicherungen (Aufbewahrung je VM) – sichtbar unter **Geplante Aufgaben → Alle zeitgesteuerten Abläufe** mit nächstem und letztem Lauf.
+- Benachrichtigungen (Kategorie „Virtuelle Maschinen“) bei Fehlern und erfolgreichen Sicherungen, Protokoll unter Protokolle → „VM-Snapshots und -Sicherungen“.
+- `kinas-toolbox vms` (Übersicht, `--snapshot VM [--ram]`, `--sichern VM`) und `kinas-cli vm-snapshot`, `vm-backup`, `vm-snapshots`.
+
+**Geändert**
+- Der Reiter „Snapshots“ im Bearbeiten-Dialog einer VM verwendet jetzt externe Snapshots (auch bei UEFI-VMs möglich, die alte Einschränkung „nur ausgeschaltet“ entfällt). Vorhandene alte interne Snapshots werden angezeigt und lassen sich zurücksetzen und löschen.
+- Belegter Platz einer VM zählt die ganze Snapshot-Kette.
+- Funktionsprüfung: Zeitpläne vorhanden, letzte Läufe erfolgreich, ausgebliebene Läufe, Zielordner erreichbar, Snapshot-Dateien vorhanden.
+- Umbenennen eines Einhängepunkts zieht auch Snapshot-Einträge, Basis-Verweise der Snapshot-Dateien und Sicherungsziele nach.
+
+**Behoben**
+- Löschen einer VM entfernt jetzt alle Dateien ihrer Snapshot-Ketten (bisher blieb bei externen Snapshots die Basisdatei liegen).
+- Zusammenführen externer Snapshots scheiterte unter Debian 13 an einer AppArmor-Regel von libvirt („Permission denied“, libvirt-Issue #806) – KiNAS hebt gezielt nur diese Sperre für die eigenen Plattendateien auf.
+- Festplatten lassen sich nicht mehr entfernen, solange die VM Snapshots hat (die Kette würde sonst unbrauchbar).
+
+## 3.2.0 – 2026-12-07
+
+Freigaben im Stil großer NAS-Systeme: SMB mit Rechte-Tabelle je Benutzer und Gruppe, Papierkorb mit Aufbewahrungsfrist, Verschlüsselung und Transferprotokoll – SMB und NFS jetzt mit gleichem Aufbau.
+
+**Neu**
+- **SMB-Berechtigungen** je Benutzer und Gruppe: Lesen und Schreiben, Nur lesen oder Kein Zugriff („Kein Zugriff“ gewinnt immer), dazu eine Regel für alle übrigen Benutzer und Gastzugriff nur lesen oder lesen/schreiben.
+- **Papierkorb** je Freigabe mit automatischem Leeren nach X Tagen, Dateimustern, die nicht in den Papierkorb kommen (z.B. `*.tmp`), Ordner verstecken, Anzeige des Inhalts und Knopf „Papierkorb jetzt leeren“.
+- Je Freigabe: **SMB3-Verschlüsselung** (bevorzugt/erzwingen), **erlaubte und gesperrte Clients** (IP, Netz, Hostname), **Ordner und Dateien ohne Berechtigung ausblenden**, Systemmüll (.DS_Store, Thumbs.db …) ausblenden, **Time-Machine-Größengrenze**.
+- **Transferprotokoll** (Dateizugriffe: Benutzer, IP, Rechner, Freigabe, Aktion) je Freigabe, Aktionen in den SMB-Einstellungen wählbar, unter Protokolle → „SMB-Transferprotokoll“.
+- **SMB-Einstellungen** mit Reitern: Höchstprotokoll, Signierung, Verschlüsselung, SMB Multichannel, NetBIOS und WS-Discovery (Windows-Netzwerkumgebung) abschaltbar.
+- **NFS-Einstellungen**: NFSv3, NFSv4 und NFSv4.1/4.2 einzeln schaltbar, Anzahl der Server-Threads; je Freigabe „darunter eingehängte Laufwerke mit freigeben“ (crossmnt).
+- **Docker-Konfig-Sicherung für Fotos (Immich)**: Compose-Datei, Einstellungen und ein frischer **Datenbank-Abzug** (Benutzer, Alben, Gesichter, Freigaben) – zeitgesteuert wie andere Stacks, Wiederherstellen spielt die Datenbank zurück (vorher Sicherheitsabzug).
+- `kinas-toolbox freigaben` (Übersicht, `--papierkorb`, `--anwenden` schreibt smb.conf und NFS-Exporte neu).
+
+**Geändert**
+- SMB und NFS sehen gleich aus: Kopfzeile mit Einstellungen, Konfiguration und „Freigabe anlegen“, vier Kennzahlen, gleiche Tabelle, Dialoge mit Reitern (Allgemein, Berechtigungen, Papierkorb, Erweitert).
+- **Update-Ansicht**: Fortschrittsbalken mit aktuellem Schritt (KiNAS: Ansible-Schritt x von ~y; Betriebssystem: Herunterladen, Entpacken, Einrichten) – das ganze Protokoll erst nach „Aufklappen“, bei Fehlern klappt es von selbst auf.
+- Menüpunkt „Fotos“ heißt jetzt **„Fotos (Immich)“**.
+- Bestehende SMB-Freigaben werden automatisch auf die neue Rechte-Tabelle umgestellt (gleiches Verhalten wie vorher).
+- Funktionsprüfung: Freigaben ohne Ordner, NetBIOS/WS-Discovery laut Einstellung, Time Machine ohne Bonjour, NFS-Einstellungen übernommen, Immich-Abzüge auf der Systemplatte.
+
+**Behoben**
+- Konfigurations-Import richtet jetzt auch die **NFS-Freigaben** wieder ein.
+- Ein Update schaltet abgeschaltete Dienste NetBIOS/WS-Discovery nicht mehr wieder ein.
+
+## 3.1.0 – 2026-12-07
+
+KiNAS bekommt einen eingebauten Fotobetrachter und -manager wie Google Fotos – auf Basis von Immich.
+
+**Neu**
+- **Fotos** (neuer Menüpunkt unter Dienste): Immich fest eingebaut wie die WLAN-Controller – automatische Sicherung vom Handy, Zeitleiste, Alben, Gesichter, Orte, Suche und Teilen, alles auf dem NAS.
+- Einrichtung per Knopf: Ordner für Fotobibliothek und Datenbank mit Ordnerauswahl, Port, Gesichtserkennung & Suche abschaltbar, Grafikeinheit für Videos.
+- **Schutz der Systemplatte**: Datenbank und Modelle landen standardmäßig neben der Fotobibliothek; die Seite zeigt für jeden Ordner, ob er auf der Systemplatte oder einer Datenplatte liegt, und fragt vor dem Einschalten nach, wenn Fotos oder Datenbank auf der Systemplatte landen würden.
+- **Vorhandene Fotoordner einbinden** (nur lesen) – bestehende Sammlungen auf dem NAS anzeigen, ohne sie zu kopieren.
+- **Automatische Updates** innerhalb der freigegebenen Hauptversion mit Datenbank-Sicherung vorher und automatischer Rücknahme, falls die neue Version nicht startet; Sicherungen auch von Hand zurückspielbar.
+- **Übernahme** eines über das App-Center installierten Immich – gleiche Ordner, nichts wird kopiert oder gelöscht.
+- Handy-App-Hinweise mit Server-Adresse; mit dem DNS-Server des NAS auch unter `http://fotos:2283`.
+- Datenbank (Benutzer, Alben, Gesichter) im Konfigurations-Export; in Funktionsprüfung, Protokollen, Laufende Aktivitäten, Apps-Portal und `kinas-toolbox fotos`.
+
+**Geändert**
+- Immich im App-Center verweist jetzt auf die eingebaute Seite „Fotos“.
+
+## 3.0.1 – 2026-12-07
+
+**Behoben**
+- Docker → Konfig-Sicherung: Beim Ziel fehlte wieder der Knopf zur **Ordnerauswahl** (wie bei Sicherungsjobs).
+
+## 3.0.0 – 2026-12-07
+
+KiNAS wird zur Server-Zentrale für das ganze Netz: neben NAS, Apps, VMs und Netzwerk jetzt mit eigenem **Monitoring für Hosts & Dienste**.
+
+**Neu**
+- **Hosts & Dienste** (Überwachung → neuer Reiter): Router, Drucker, Server, Kameras, Webseiten und andere Geräte im Netz überwachen – ohne zusätzliche Software auf den Geräten.
+- Prüfungen: **Ping** (Antwortzeit, Paketverlust), **TCP-Port**, **Webseite** HTTP/HTTPS (Statuscode, gesuchter Text, Antwortzeit, **Ablauf des Zertifikats**), **DNS-Server** (Antwort, erwartete IP) und **SNMP-Wert** mit Schwellwerten und Vorlagen (z.B. Synology-Temperatur, USV-Akku, Toner).
+- Intervall und Warn-/Kritisch-Grenzen je Prüfung, Knopf **Testen** direkt im Formular, Gruppen, Suche und Filter „Nur Probleme“.
+- **Geräte aus dem Netz übernehmen**: vom NAS gesehene Geräte (DHCP, ARP, WLAN-Controller) mit einem Klick überwachen.
+- Ein Problem gilt erst nach mehreren Fehlversuchen in Folge als bestätigt (einstellbar); ist ein Host nicht erreichbar, gibt es keine zusätzlichen Meldungen für seine Dienste.
+- Verlauf 14 Tage mit **Verfügbarkeit in %** und Antwortzeit-Diagramm.
+- Meldungen als Aktive Warnungen und über die **Benachrichtigung** (eigene Kategorie „Hosts & Dienste“, mit Entwarnung) – also auch per E-Mail, SMS-Gateway oder Push.
+- **UDP-JSON** enthält den Status der überwachten Geräte (abschaltbar).
+- In „Laufende Aktivitäten“, Funktionsprüfung, Protokollen, Konfigurations-Export, `kinas-cli hostmon` und `kinas-toolbox hosts`.
+
+**Geändert**
+- Neue Beschreibung: KiNAS ist nicht mehr nur ein schlankes NAS, sondern die Server-Zentrale für Heimnetz und kleines Büro.
+
+## 2.18.0 – 2026-12-07
+
+**Neu**
+- Benachrichtigung per E-Mail **je Empfänger einstellbar**: eigener Betreff (mit Platzhaltern wie {title} oder {level}), Format „HTML + Text“, „Nur Text“ oder „Kurz (SMS)“ und ab welcher Stufe gemeldet wird – z.B. für SMS-Dienste, die per E-Mail auslösen.
+- Testnachricht an einzelne Empfänger.
+- **Versionsinfo** im KiNAS: Versionsnummer in der Seitenleiste oder Updates → KiNAS → „Versionsinfo“ zeigt, was neu ist; nach einem Update öffnet sie sich einmal von selbst mit den Änderungen seit der vorherigen Version.
+- Funktionsprüfung für die E-Mail-Benachrichtigung (Einrichtung und fehlgeschlagene Zustellungen der letzten 24 Stunden).
+
+**Geändert**
+- Bisherige Empfänger werden automatisch übernommen (Format „HTML + Text“, allgemeine Mindeststufe).
+
+## 2.17.0 – 2026-12-07
+
+**Neu**
+- USV-Server: Liste **erlaubter Geräte** (IP-Adressen oder Netze) – nur diese erreichen den Server, auch wenn die KiNAS-Firewall aus ist; bei eingeschalteter Firewall wird der Port automatisch nur für diese geöffnet.
+- Funktionsprüfung für die USV: Überwachung, USV-Server und Zugriffsliste; Hinweis bei Standardpasswort ohne Geräteliste.
+
+**Geändert**
+- Hinweis am Passwortfeld: für Synology-Clients monuser/secret lassen, sonst ein eigenes Passwort vergeben.
+- GitHub-Releases zeigen das echte Veröffentlichungsdatum; Releases gibt es jetzt für alle Versionen ab 1.0.0.
+
+## 2.16.1 – 2026-12-07
+
+**Neu**
+- Jede Version bekommt auf GitHub ein Release mit kurzer Übersicht: was neu ist, was sich geändert hat, was behoben wurde (Datei CHANGELOG.md).
+
+**Geändert**
+- Updates → KiNAS zeigt die Versionshinweise mit Absätzen und Aufzählung statt in einer Zeile.
+
+## 2.16.0 – 2026-12-07
+
+**Neu**
+- Dynamisches DNS über die **KeyHelp-API** (eigener KeyHelp-Server): ändert nur den A- bzw. AAAA-Eintrag des Hostnamens, alle anderen Einträge der Zone bleiben unverändert.
+- Nach dem Schreiben liest KiNAS die Zone zur Kontrolle nach und stellt bei Abweichungen den alten Stand wieder her.
+- „Prüfen“, Funktionsprüfung und Toolbox testen den Zugang zur KeyHelp-API (nur lesend).
+
+**Geändert**
+- „Prüfen“ beim DDNS berücksichtigt den gewählten Anbieter schon vor dem Speichern; ein gespeicherter Schlüssel geht dabei nur an den gespeicherten Server.
+
+## 2.15.1 – 2026-12-07
+
+**Neu**
+- Nach jeder Anmeldung (auch nach automatischer Abmeldung) sucht KiNAS im Hintergrund nach Updates – eine neue Version erscheint sofort unter „Laufende Aktivitäten“.
+- Funktionsprüfung warnt, wenn die automatische Update-Prüfung länger als 13 Stunden nicht gelaufen ist.
+
+## 2.15.0 – 2026-12-07
+
+**Neu**
+- Dynamisches DNS mit **Vorlagen für 22 Dienste**, gruppiert nach kostenlosem Namen, eigener Domain und eigenem Server, jeweils mit Anleitung.
+- Eigene Erkennung der öffentlichen IP über mehrere Dienste mit Gegenprobe (zwei Quellen müssen übereinstimmen), alternativ Schnittstelle oder eigene URL.
+- IPv6 (AAAA-Eintrag) mit der dauerhaften Adresse des NAS.
+- Eigener Nameserver per RFC 2136 (nsupdate mit TSIG-Schlüssel).
+- Knopf „Prüfen“ zeigt die Antworten aller IP-Dienste und wohin der Name im Internet zeigt, ohne etwas zu ändern.
+
+## 2.14.1 – 2026-12-07
+
+**Behoben**
+- README: Funktionstabelle wurde auf GitHub nicht richtig dargestellt.
+
+## 2.14.0 – 2026-12-07
+
+**Neu**
+- RAID auf USB-Platten wird gekennzeichnet; Hinweise vor dem Anlegen, Erweitern und Ersetzen.
+- Warnung, wenn eine USB-Platte in eine VM durchgereicht ist oder Platten die gleiche Seriennummer melden; dazu Ereignis und Funktionsprüfung.
+
+## 2.13.0 – 2026-12-07
+
+**Neu**
+- **Ressourcenmonitor** als eigener Menüpunkt: Verlauf von CPU, RAM, Netzwerk, Datenträger-Durchsatz, Last und Temperatur (1 Stunde bis 30 Tage).
+- Verbrauch aller Docker-Container und aller virtuellen Maschinen (CPU und RAM), direkt vom Kernel gemessen.
+- VM-Übersicht als Grafik: Arbeitsspeicher und Speicherplatz je VM, Warnung bei Überbuchung; neben jeder VM RAM, Platte und CPU mit Balken.
+
+## 2.12.0 – 2026-12-07
+
+**Neu**
+- Logs können die Systemplatte nicht mehr füllen: eigener Ordner /var/log/kinas mit eigener Rotation, Größengrenze für alle Systemlogs und das Journal.
+- „Laufende Aktivitäten“ (vorher Hintergrundaufgaben) zeigt laufende Aufgaben, Änderungen mit Rücknahme-Timer und den Status von VPN, VMs, Docker und Updates.
+
+**Geändert**
+- Weitergabe-Reiter der Überwachung heißt jetzt „UDP / SNMP / LOG“.
+
+## 2.11.0 – 2026-12-07
+
+**Neu**
+- **Docker-Konfig-Sicherung** je Stack: Auswahl einzelner oder aller Stacks, als geplante Aufgabe, Wiederherstellen per Knopf.
+- Verfügbare Debian-Updates (mit Sicherheitsupdates) erscheinen in den Hintergrundaufgaben; Punkt am Symbol, wenn ein Update bereitsteht.
+- Konsole: `kinas-cli docker-config-backup` und Toolbox-Befehl `docker-sichern`.
+
+## 2.10.0 – 2026-12-07
+
+**Neu**
+- **kinas-toolbox**, der Werkzeugkasten für Konsole und SSH: Status, Fehlerprüfung, 2FA abschalten, Sperren aufheben, Admin anlegen, Änderungen zurücknehmen, Firewall-Notfall, Neustart, neues Zertifikat, Update mit Fortschritt, Protokolle.
+- Hinweis auf die Toolbox im Anmeldebildschirm der Konsole.
+
+## 2.9.0 – 2026-12-07
+
+**Geändert**
+- Das interne Installationsskript liegt jetzt in setup/ – für Benutzer gibt es nur noch eine Datei: install_kinas.sh.
+
+## 2.8.2 – 2026-12-07
+
+**Behoben**
+- Übergangsversion: Updater und Installer finden das Installationsskript sowohl im Hauptordner als auch in setup/ (damit ältere Versionen sauber auf 2.9.0 kommen).
+
+## 2.8.1 – 2026-12-07
+
+**Geändert**
+- README erklärt, welche Datei man zum Installieren braucht.
+
+## 2.8.0 – 2026-12-07
+
+**Neu**
+- Hintergrundaufgaben oben rechts: laufende Aufgaben, ausstehende Bestätigungen mit Countdown, Status von VPN-Geräten, VMs, Docker, Updates und Neustart – antippen öffnet die passende Seite.
+- Ein weggeklicktes Update lässt sich dort wieder einblenden.
+
+**Behoben**
+- Reiterleisten zeigten einen überflüssigen senkrechten Scrollbalken.
+
+## 2.7.0 – 2026-12-07
+
+**Neu**
+- Beta-Kanal bis Version 4.0: Warnhinweis im README, Rückfrage beim Installieren, Beta-Abzeichen in der Oberfläche.
+
+**Geändert**
+- Der Installer heißt jetzt install_kinas.sh.
+
+## 2.6.1 – 2026-12-07
+
+**Geändert**
+- Installationsanleitung ganz oben im README, Abschnitt „Warum das sicher ist“.
+- Installer abgesichert: läuft erst, wenn er vollständig geladen ist, nur über HTTPS, prüft den Aufbau des Archivs.
+
+## 2.6.0 – 2026-12-07
+
+**Geändert**
+- KiNAS-Updates kommen immer von GitHub; einstellbar sind nur noch das Repo (für einen Umzug), automatisches Prüfen und automatisches Installieren (Standard an).
+
+## 2.5.0 – 2026-12-07
+
+**Neu**
+- Veröffentlichung auf GitHub mit **signierten Releases**: jede Datei ist mit Prüfsumme erfasst, das Verzeichnis signiert.
+- Erstinstallation auf Debian 13 mit einem Skript, das Signatur und Prüfsummen prüft.
+- Updates aus GitHub, auf Wunsch automatisch nachts.
+
+## 2.4.1 – 2026-12-07
+
+**Behoben**
+- Sicherheitsbewertung und Dienstliste erkennen die KiNAS-Update-Automatik richtig (statt des abgeschalteten unattended-upgrades).
+
+**Geändert**
+- Apps-Seite: Symbole ohne Kachelrahmen, Text darunter.
+
+## 2.4.0 – 2026-12-07
+
+**Neu**
+- VPN mit **IPv6** (eigenes ULA-Netz, Regeln für IPv4 und IPv6).
+- Jede VPN-Änderung erst **probeweise**: erreicht der Browser das NAS danach nicht mehr, wird sie nach 30 Sekunden zurückgenommen.
+- DNS und Ping zum NAS als sichtbare Standardregeln der VPN-Firewall.
+- Apps-Seite alphabetisch oder in eigener Reihenfolge (Ziehen oder Pfeile), Gruppen mit Überschrift und Logo.
+- Anmeldebildschirm der Konsole mit KiNAS-Logo, Adresse der Weboberfläche und IP-Adressen.
+
+**Geändert**
+- „Internet“ in der VPN-Firewall bedeutet jetzt Verkehr über den WAN-Anschluss.
+
+## 2.3.0 – 2026-12-07
+
+**Neu**
+- Konfig-Export enthält auch Update-Automatik, HTTPS-Zertifikat, Hostname/Domain/Aliase und Zeitzone.
+
+**Behoben**
+- Erstinstallation brach auf frischen Systemen ab.
+- Wiederherstellung: belegte Benutzer-/Gruppennummern führen nicht mehr zu stillem Fehlschlag.
+- VM-Konsole: keine Wiederholschleife bei VMs ohne Bildschirm.
+
+## 2.2.2 – 2026-12-07
+
+**Behoben**
+- VM-Konsole: „In eigenem Fenster öffnen“ verbindet wieder.
+
+## 2.2.1 – 2026-12-07
+
+**Geändert**
+- Werbeblocker: Filterprofile stehen über Whitelist und Blacklist.
+
+## 2.2.0 – 2026-12-07
+
+**Neu**
+- **Apps-Seite** als Startportal: Docker-Apps, WLAN-Controller und weitere Webdienste des NAS automatisch als Kacheln, dazu eigene Links mit Gruppe und Symbol.
+- **btop** als Vollbild in der Überwachung.
+- „Einstellen“-Links springen direkt zum richtigen Reiter und Abschnitt.
+
+## 2.1.0 – 2026-12-07
+
+**Neu**
+- **VPN-Firewall** wie bei der UniFi Dream Machine: Zonen-Matrix, Zugriff je Gerät, eigene Regeln mit Zeitplan und Protokollierung, Trefferzähler.
+- RAM-Begrenzung je Container schon bei der App-Installation.
+- Knopf „Öffnen“ für Docker-Stacks mit Weboberfläche.
+
+**Geändert**
+- Update-Dialoge lassen sich ausblenden, das Update läuft weiter und meldet sich mit dem Ergebnis.
+
+## 2.0.0 – 2026-12-07
+
+**Neu**
+- Access Points, Switches und WLAN-Clients aus UniFi/Omada erscheinen in „Geräte im Netz“.
+- Verbundene Geräte (LAN und WLAN) im UDP-JSON der Weitergabe.
+- **RAM-Begrenzung** je Container im App-Center und bei Docker.
+- **Logo-Auswahl**: neues Standardlogo, sechs eingebaute, eigenes Logo hochladen.
+
+**Geändert**
+- Menü neu geordnet: Netzwerk mit Reitern Schnittstellen / Router & WAN / WLAN-Controller; Zeit & NTP und Terminal unter System.
+
+## 1.15.0 – 2026-12-07
+
+**Neu**
+- Weitergabe der Betriebszustände: **JSON per UDP**, **SNMP-Agent** (v2c/v3) mit Traps und **Weiterleitung der Logs** an einen Log-Server (UDP/TCP/TLS).
+
+## 1.14.0 – 2026-12-07
+
+**Neu**
+- **WLAN-Controller UniFi und Omada** fest eingebaut: per Knopf ein/aus, automatische Updates mit Sicherung vorher und Rücknahme bei Problemen, im Konfig-Export.
+
+**Geändert**
+- Der Browser bietet die Übersetzung der Seite nur noch an, wenn seine Sprache keine KiNAS-Sprache ist.
+
+**Behoben**
+- DDNS-Statusanzeige.
+
+## 1.13.0 – 2026-12-07
+
+**Neu**
+- Werbeblocker mit **Filterprofilen** je Gerät, Teilnetz oder Netzwerk (z.B. Werbeblocker, Jugendschutz, beides oder ohne Filter).
+
+## 1.12.0 – 2026-12-07
+
+**Neu**
+- Werbeblocker-Katalog mit über 60 geprüften Blocklisten in Kategorien, Aktualisierung je Liste einstellbar, Ausnahmen per Geräteauswahl aus dem Netz.
+
+## 1.11.0 – 2026-12-06
+
+**Neu**
+- **WireGuard-VPN-Server** mit eigenem Netz, Zugriff wählbar (nur NAS, Heimnetz, Internet), Konfiguration per QR-Code.
+- **Dynamisches DNS**.
+
+## 1.10.0 – 2026-12-06
+
+**Neu**
+- **Werbeblocker** im DNS-Server des NAS (wie Pi-hole/AdGuard): Blocklisten mit automatischer Aktualisierung, Whitelist/Blacklist, Filter je Netzwerk und Gerät.
+
+## 1.9.2 – 2026-12-06
+
+**Neu**
+- fail2ban: gesperrte IPs als Liste mit Dienst und Sperrzeit, Entsperren einzeln oder alle.
+
+## 1.9.1 – 2026-12-06
+
+**Neu**
+- Konfig-Export **passwortverschlüsselt** als 7z (AES-256, auch mit 7-Zip zu öffnen).
+
+## 1.9.0 – 2026-12-06
+
+**Neu**
+- **Router & WAN**: NAS als Router mit WAN per DHCP oder fester IP, NAT, Schutz-Firewall und Portweiterleitungen – jede Änderung mit automatischer Rücknahme.
+
+## 1.8.1 – 2026-12-06
+
+**Geändert**
+- Protokolle als Reiter unter System, DHCP & DNS in der Dienstliste, „Geräte im Netz“ mit direktem Einstellen.
+
+## 1.8.0 – 2026-12-06
+
+**Neu**
+- Eigener **DHCP- und DNS-Server**: feste IPs, lokale Namen, Warnung vor anderen DHCP-Servern im Netz (standardmäßig aus).
+
+## 1.7.6 – 2026-12-06
+
+**Neu**
+- **Protokolle**: die wichtigsten System-, Dienst- und KiNAS-Logs an einer Stelle, mit Suche, Filter und Live-Ansicht.
+
+## 1.7.5 – 2026-12-06
+
+**Neu**
+- **Funktionsprüfung** nach Systemupdates und regelmäßig; Fehler erscheinen als Warnung in der Überwachung.
+
+## 1.7.4 – 2026-12-06
+
+**Neu**
+- Geplante Aufgaben: Ausführung als beliebiger Benutzer, Protokoll je Lauf, Fehlerüberwachung und eine Übersicht aller zyklischen Abläufe des Systems.
+
+## 1.7.3 – 2026-12-06
+
+**Neu**
+- VM-Konsole: Touchpad-Modus mit Mauszeiger für Handy und Tablet; Pfeiltasten als umgedrehtes T.
+
+## 1.7.2 – 2026-12-06
+
+**Neu**
+- **Update-Automatik**: täglich suchen und wahlweise nichts, nur Sicherheitsupdates, alle Debian-Updates oder alle Updates installieren – immer erst nach Kompatibilitätsprüfung.
+
+## 1.7.1 – 2026-12-06
+
+**Neu**
+- Betriebssystem-Updates nur nach **Kompatibilitätsprüfung** (keine neue Debian-Hauptversion, keine KiNAS-Pakete entfernen, genug Platz) und mit Selbstprüfung danach.
+
+## 1.7.0 – 2026-12-06
+
+**Neu**
+- VM-Konsole: Zoom mit zwei Fingern, Verschieben mit einem Finger.
+
+## 1.6.9 – 2026-12-06
+
+**Behoben**
+- VM-Konsole: die Bildschirmtastatur verdeckt das Bild nicht mehr – es passt sich zwischen Kopfleiste und Tastatur ein.
+
+## 1.6.8 – 2026-12-06
+
+**Neu**
+- VM-Konsole: eigene kompakte Bildschirmtastatur (QWERTZ oder US) mit Umschalt-, Strg-, Alt- und AltGr-Taste, passend zum Tastaturlayout der VM.
+
+## 1.6.7 – 2026-12-06
+
+**Neu**
+- VM-Konsole: Bild in der 1:1-Ansicht mit dem Finger verschieben.
+
+## 1.6.6 – 2026-12-06
+
+**Neu**
+- VM-Konsole: Bildschirmtastatur mit Sondertasten (Esc, Tab, Pfeile, F1–F12, Strg/Alt) für Handy und Tablet.
+
+## 1.6.5 – 2026-12-06
+
+**Neu**
+- Fortschrittsbalken für Downloads und Übertragungen (Prozent, Tempo, Restzeit).
+
+**Behoben**
+- ISOs lagen in einem Ordner, den qemu nicht lesen konnte – VM-Anlage scheiterte.
+
+## 1.6.4 – 2026-12-06
+
+**Behoben**
+- Menü auf dem Handy war unten von der Browserleiste verdeckt.
+
+## 1.6.3 – 2026-12-06
+
+**Neu**
+- ISO-Katalog zeigt die Größe jeder ISO und den freien Platz; Warnung, wenn sie nicht passt.
+
+## 1.6.2 – 2026-12-06
+
+**Behoben**
+- Bridge ohne Port wird verhindert; Auswahl-Chips zeigen deutlich, ob sie gewählt sind.
+
+## 1.6.1 – 2026-12-06
+
+**Geändert**
+- Update-Karte prüft beim Öffnen neu; eindeutiger Bestätigungsknopf.
+
+**Behoben**
+- Abmelde-Warnung blieb nach Ablauf mit negativer Zeit stehen.
+
+## 1.6.0 – 2026-12-06
+
+**Neu**
+- **KiNAS aus der Oberfläche aktualisieren**, mit Live-Protokoll über den Neustart hinweg und automatischer Prüfung.
+
+## 1.5.0 – 2026-12-06
+
+**Neu**
+- Ungenutzten Plattenplatz erkennen und Partitionen, Dateisysteme und LVM im laufenden Betrieb erweitern.
+
+**Geändert**
+- Updates entfernen veraltete Programmdateien.
+
+## 1.4.0 – 2026-12-06
+
+**Neu**
+- VMs vollständig bearbeitbar, ISO-Katalog mit über 25 Distributionen, VM-Netze, USB/PCIe-Durchreichung, Ordnerfreigabe per virtiofs.
+- Zeit & NTP (NAS als Zeitserver), Quotas, Speicher-Assistent.
+- Sprechende Einhängepunkte (/srv/<Name>) und Umbenennen mit Nachziehen aller Verweise.
+- **Englische Oberfläche** (Umschaltung pro Benutzer).
+- Swap-Verwaltung, Hostname/Domain/Alias-Namen, Routen bearbeiten.
+- Erkennung, ob nach Updates ein Neustart nötig ist.
+
+**Geändert**
+- Dateimanager per Klick/Tap bedienbar (vorher nur Doppelklick).
+
+## 1.3.0 – 2026-12-06
+
+**Neu**
+- App-Center mit 101 Apps in 12 Kategorien; Compose-Datei vor der Installation bearbeitbar.
+
+**Geändert**
+- SMB- und NFS-Freigaben unter einem Menüpunkt; Menü schließt auf dem Handy bei Tipp daneben.
+
+## 1.2.0 – 2026-12-06
+
+**Behoben**
+- Frischinstallation geprüft: libvirt-Netz weicht einem belegten LAN aus, verschachtelte VMs starten.
+
+## 1.1.0 – 2026-12-06
+
+**Neu**
+- Überwachung mit Benachrichtigung (E-Mail, ntfy, Gotify, Discord, Telegram), geplante Aufgaben, USV (NUT), Netzwerk mit automatischer Rücknahme, Firewall mit fail2ban.
+- Zwei-Faktor-Anmeldung, Web-Terminal, Dateimanager, App-Center, NFS, HTTPS-Zertifikate (auch Let's Encrypt), Festplatten-Ruhezustand, Sicherheitsberater.
+- Sitzungen enden nach 10 Minuten ohne Aktivität (mit Warnung).
+
+## 1.0.0 – 2026-12-06
+
+**Neu**
+- Erste Version: Weboberfläche für Benutzer, Samba-Freigaben, Datenträger, RAID, KVM-VMs, Docker, Sicherung und Konfig-Export; Installation per Ansible.
