@@ -3,6 +3,18 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 4.13.0 – 2026-12-10
+
+### Neu
+- Rundgang durch die Oberfläche: KiNAS hebt Menü, Symbole oben rechts und alles Wichtige unten links nacheinander hervor und erklärt sie in einer Sprechblase. Bedienung per Tippen, Pfeiltasten oder Esc, auch am Handy.
+- Der Rundgang startet nach dem Anmelden automatisch, bis du in der Sprechblase „Nicht mehr anzeigen“ wählst. Einschalten wieder unter „Hilfe“.
+- Neuer Menüpunkt „Hilfe“: Rundgang starten, Erklärungen zu jeder Seite, Einführung, Versionsinfo, Fehler melden und der Notfall-Werkzeugkasten an der Konsole.
+- Fragezeichen oben rechts: erklärt die Knöpfe und Bereiche der aktuellen Seite.
+
+### Geändert
+- Spenden: wählbar sind jetzt 5 bis 100 € (Vorauswahl 15 €).
+- Die Einführung bietet am Ende den Rundgang an, „Mein Konto“ ebenso.
+
 ## 4.12.3 – 2026-12-10
 
 ### Behoben
