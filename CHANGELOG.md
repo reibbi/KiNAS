@@ -3,6 +3,11 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 4.12.1 – 2026-12-10
+
+### Geändert
+- Neue Lizenz: KiNAS ist Freeware. Kostenlose Nutzung für private und nicht-kommerzielle Zwecke, kommerzielle Nutzung nur mit Zustimmung, Verändern und Rückübersetzen nicht erlaubt. Der Haftungsausschluss bleibt gleich. Die Lizenz steht in der Datei LICENSE im Repo.
+
 ## 4.12.0 – 2026-12-10
 
 ### Neu

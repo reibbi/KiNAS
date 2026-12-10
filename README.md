@@ -225,6 +225,7 @@ No liability is accepted for damage, data loss or errors, to the extent permitte
 
 ## Lizenz
 
-© reibbi (KiNAS) – [PolyForm Noncommercial 1.0.0](LICENSE): Nutzung für eigene, nicht-kommerzielle Zwecke erlaubt.
+© reibbi (KiNAS) – Freeware, siehe [LICENSE](LICENSE): kostenlose Nutzung für private und nicht-kommerzielle Zwecke;
+kommerzielle Nutzung nur mit Zustimmung; Verändern und Rückübersetzen nicht erlaubt.
 Der Quelltext ist nicht öffentlich, dieses Repo enthält nur Installer und signierte Pakete. Beiträge (Pull Requests)
 werden nicht angenommen, siehe [CONTRIBUTING.md](CONTRIBUTING.md).

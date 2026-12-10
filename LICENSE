@@ -1,75 +1,104 @@
-Required Notice: Copyright (c) 2026 reibbi (KiNAS, github.com/reibbi/KiNAS)
+KiNAS – Lizenzbedingungen (Freeware)
+====================================
 
-# PolyForm Noncommercial License 1.0.0
+Copyright (c) 2026 reibbi (KiNAS, github.com/reibbi/KiNAS). Alle Rechte vorbehalten.
 
-<https://polyformproject.org/licenses/noncommercial/1.0.0>
+Maßgeblich ist die deutsche Fassung. Die englische Übersetzung unten dient nur dem Verständnis.
 
-## Acceptance
+1. Gegenstand
+   Diese Bedingungen gelten für die Software „KiNAS“ des Rechteinhabers (reibbi): Programmpakete, Installer
+   (install_kinas.sh, kinas-installer.deb), Weboberfläche und Dokumentation, in allen Versionen, denen keine
+   anderen Bedingungen beiliegen. Mit der Installation oder Nutzung von KiNAS werden sie angenommen.
 
-In order to get any license under these terms, you must agree to them as both strict obligations and conditions to all your licenses.
+2. Nutzungsrecht
+   Der Rechteinhaber räumt dir unentgeltlich ein einfaches (nicht ausschließliches), nicht übertragbares Recht ein,
+   KiNAS auf eigenen oder von dir verwalteten Geräten zu installieren und für private und sonstige
+   nicht-kommerzielle Zwecke zu nutzen.
 
-## Copyright License
+3. Kommerzielle Nutzung
+   Jede Nutzung im Rahmen einer gewerblichen, beruflichen oder sonst auf Erwerb gerichteten Tätigkeit ist nur mit
+   vorheriger schriftlicher Zustimmung des Rechteinhabers erlaubt. Dazu gehören insbesondere der Einsatz in
+   Unternehmen, das Anbieten von KiNAS als Dienstleistung für Dritte und das Vorinstallieren auf Geräten, die
+   verkauft oder vermietet werden.
 
-The licensor grants you a copyright license for the software to do everything you might do with the software that would otherwise infringe the licensor's copyright in it for any permitted purpose.  However, you may only distribute the software according to [Distribution License](#distribution-license) and make changes or new works based on the software according to [Changes and New Works License](#changes-and-new-works-license).
+4. Nicht erlaubt
+   a) KiNAS zu verändern, zu bearbeiten oder abgeleitete Werke daraus zu erstellen;
+   b) KiNAS zurückzuübersetzen, zu dekompilieren oder zu disassemblieren, soweit das nicht nach zwingendem Recht
+      (z.B. § 40e österreichisches Urheberrechtsgesetz) ausdrücklich erlaubt ist;
+   c) Urheber- und Lizenzhinweise, Signaturen oder Prüfungen zu entfernen, zu verändern oder zu umgehen;
+   d) KiNAS zu verkaufen, zu vermieten, zu verleihen oder in veränderter Form weiterzugeben;
+   e) KiNAS auf anderem Weg als über die offizielle Bezugsquelle (github.com/reibbi/KiNAS) zu verbreiten. Auf
+      diese Quelle zu verweisen ist jederzeit erlaubt.
 
-## Distribution License
+5. Keine Ansprüche
+   KiNAS wird kostenlos und freiwillig bereitgestellt. Es besteht kein Anspruch auf Updates, Fehlerbehebung,
+   Support, bestimmte Funktionen oder die weitere Bereitstellung. Freiwillige Spenden begründen keinen Anspruch
+   auf eine Gegenleistung.
 
-The licensor grants you an additional copyright license to distribute copies of the software.  Your license to distribute covers distributing the software with changes and new works permitted by [Changes and New Works License](#changes-and-new-works-license).
+6. Künftige Versionen
+   Der Rechteinhaber kann diese Bedingungen für künftige Versionen ändern und frei entscheiden, ob künftige
+   Versionen oder Funktionen kostenlos oder kostenpflichtig angeboten werden. Für eine bereits installierte
+   Version gelten die Bedingungen, die ihr beilagen.
 
-## Notices
+7. Gewährleistung und Haftung
+   KiNAS wird „wie besehen“ ohne jede Gewährleistung bereitgestellt, insbesondere ohne Gewähr für Funktion,
+   Fehlerfreiheit, Datensicherheit oder Eignung für einen bestimmten Zweck. Du bist für deine Systeme und Daten
+   selbst verantwortlich und legst regelmäßig Sicherungen an. Eine Haftung für Schäden, Datenverlust oder Fehler
+   ist ausgeschlossen, soweit gesetzlich zulässig. Unberührt bleibt die Haftung für Vorsatz und grobe
+   Fahrlässigkeit sowie für Personenschäden.
 
-You must ensure that anyone who gets a copy of any part of the software from you also gets a copy of these terms or the URL for them above, as well as copies of any plain-text lines beginning with `Required Notice:` that the licensor provided with the software.  For example:
+8. Software Dritter
+   KiNAS richtet Software Dritter ein (z.B. Debian-Pakete, Container-Images, Apps aus dem App-Center). Für diese
+   gelten ausschließlich deren eigene Lizenzen. Diese Bedingungen betreffen nur die Bestandteile von KiNAS selbst.
 
-> Required Notice: Copyright Yoyodyne, Inc. (http://example.com)
+9. Ende des Nutzungsrechts
+   Bei einem Verstoß gegen diese Bedingungen erlischt das Nutzungsrecht automatisch. KiNAS ist dann zu
+   deinstallieren.
 
-## Changes and New Works License
+10. Recht
+    Es gilt österreichisches Recht unter Ausschluss des UN-Kaufrechts und der Verweisungsnormen. Zwingende
+    Verbraucherschutzvorschriften des Staates, in dem du als Verbraucher deinen gewöhnlichen Aufenthalt hast,
+    bleiben unberührt.
 
-The licensor grants you an additional copyright license to make changes and new works based on the software for any permitted purpose.
+11. Teilunwirksamkeit
+    Ist eine Bestimmung unwirksam, bleiben die übrigen wirksam. An ihre Stelle tritt eine wirksame Regelung, die
+    dem Zweck der unwirksamen am nächsten kommt.
 
-## Patent License
 
-The licensor grants you a patent license for the software that covers patent claims the licensor can license, or becomes able to license, that you would infringe by using the software.
+KiNAS – License Terms (Freeware) – English translation
+=======================================================
 
-## Noncommercial Purposes
+Copyright (c) 2026 reibbi (KiNAS, github.com/reibbi/KiNAS). All rights reserved.
 
-Any noncommercial purpose is a permitted purpose.
+Only the German version above is legally binding. This translation is provided for convenience.
 
-## Personal Uses
-
-Personal use for research, experiment, and testing for the benefit of public knowledge, personal study, private entertainment, hobby projects, amateur pursuits, or religious observance, without any anticipated commercial application, is use for a permitted purpose.
-
-## Noncommercial Organizations
-
-Use by any charitable organization, educational institution, public research organization, public safety or health organization, environmental protection organization, or government institution is use for a permitted purpose regardless of the source of funding or obligations resulting from the funding.
-
-## Fair Use
-
-You may have "fair use" rights for the software under the law. These terms do not limit them.
-
-## No Other Rights
-
-These terms do not allow you to sublicense or transfer any of your licenses to anyone else, or prevent the licensor from granting licenses to anyone else.  These terms do not imply any other licenses.
-
-## Patent Defense
-
-If you make any written claim that the software infringes or contributes to infringement of any patent, your patent license for the software granted under these terms ends immediately. If your company makes such a claim, your patent license ends immediately for work on behalf of your company.
-
-## Violations
-
-The first time you are notified in writing that you have violated any of these terms, or done anything with the software not covered by your licenses, your licenses can nonetheless continue if you come into full compliance with these terms, and take practical steps to correct past violations, within 32 days of receiving notice.  Otherwise, all your licenses end immediately.
-
-## No Liability
-
-***As far as the law allows, the software comes as is, without any warranty or condition, and the licensor will not be liable to you for any damages arising out of these terms or the use or nature of the software, under any kind of legal claim.***
-
-## Definitions
-
-The **licensor** is the individual or entity offering these terms, and the **software** is the software the licensor makes available under these terms.
-
-**You** refers to the individual or entity agreeing to these terms.
-
-**Your company** is any legal entity, sole proprietorship, or other kind of organization that you work for, plus all organizations that have control over, are under the control of, or are under common control with that organization.  **Control** means ownership of substantially all the assets of an entity, or the power to direct its management and policies by vote, contract, or otherwise.  Control can be direct or indirect.
-
-**Your licenses** are all the licenses granted to you for the software under these terms.
-
-**Use** means anything you do with the software requiring one of your licenses.
+1. Subject: These terms apply to the software "KiNAS" by the rights holder (reibbi): program packages, installers
+   (install_kinas.sh, kinas-installer.deb), web interface and documentation, in all versions not accompanied by
+   other terms. Installing or using KiNAS means accepting them.
+2. License: You are granted, free of charge, a simple (non-exclusive), non-transferable right to install KiNAS on
+   devices you own or manage and to use it for private and other non-commercial purposes.
+3. Commercial use: Any use as part of a commercial, professional or otherwise gainful activity requires the prior
+   written consent of the rights holder. This includes in particular use in companies, offering KiNAS as a service
+   to third parties, and preinstalling it on devices that are sold or rented out.
+4. Not permitted: (a) modifying KiNAS or creating derivative works; (b) reverse engineering, decompiling or
+   disassembling KiNAS, except where expressly permitted by mandatory law; (c) removing, altering or circumventing
+   copyright and license notices, signatures or checks; (d) selling, renting, lending or distributing KiNAS in
+   modified form; (e) distributing KiNAS other than through the official source (github.com/reibbi/KiNAS). Linking
+   to that source is always permitted.
+5. No claims: KiNAS is provided free of charge and voluntarily. There is no claim to updates, bug fixes, support,
+   specific features or continued availability. Voluntary donations do not create any claim to a consideration.
+6. Future versions: The rights holder may change these terms for future versions and freely decide whether future
+   versions or features are offered free of charge or for a fee. An installed version remains subject to the terms
+   that accompanied it.
+7. Warranty and liability: KiNAS is provided "as is" without any warranty, in particular without warranty of
+   function, freedom from errors, data security or fitness for a particular purpose. You are responsible for your
+   own systems and data and should make regular backups. Liability for damage, data loss or errors is excluded to
+   the extent permitted by law. Liability for intent and gross negligence and for personal injury remains unaffected.
+8. Third-party software: KiNAS sets up third-party software (e.g. Debian packages, container images, apps from the
+   app center). Only their own licenses apply to them. These terms cover only the components of KiNAS itself.
+9. Termination: Any breach of these terms automatically terminates the license. KiNAS must then be uninstalled.
+10. Law: Austrian law applies, excluding the UN Convention on Contracts for the International Sale of Goods and
+    conflict-of-law rules. Mandatory consumer protection provisions of the country of your habitual residence as a
+    consumer remain unaffected.
+11. Severability: If any provision is invalid, the remaining provisions remain valid. It is replaced by a valid
+    provision that comes closest to the purpose of the invalid one.
