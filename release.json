@@ -1,20 +1,20 @@
 {
   "name": "KiNAS",
-  "version": "4.12.2",
+  "version": "4.12.3",
   "channel": "rc1",
-  "tag": "v4.12.2",
-  "date": 1796932491,
-  "notes": "### Geändert\n- Installiert wird nur noch mit dem Debian-Paket kinas-installer.deb. Die Befehle dafür stehen ganz oben in der Anleitung.\n  - kinas-install --folgen zeigt den Fortschritt live und am Ende die Adresse der Weboberfläche.\n  - Erneut versuchen oder reparieren: kinas-install. Anderer Admin: kinas-install --admin NAME.\n- Hinweise in der Weboberfläche nennen jetzt sudo kinas-install statt install_kinas.sh.",
+  "tag": "v4.12.3",
+  "date": 1796933628,
+  "notes": "### Behoben\n- Updates → KiNAS: Die Hinweise zur neuen Version nutzen jetzt die ganze Breite (auch am Handy), Rubriken und Aufzählungen sind formatiert, Befehle in Schrift mit fester Breite.\n- Funktionsprüfung: Der Hinweis bei nicht erreichbarer Update-Quelle spricht nicht mehr von einem privaten Repo.",
   "debian": {},
   "debian2": {
-    "13": "4.12.2"
+    "13": "4.12.3"
   },
   "os_upgrade": {},
   "dist": {
     "13": {
-      "version": "4.12.2",
+      "version": "4.12.3",
       "assets": {
-        "py313-x86_64": "kinas-4.12.2-deb13-py313-x86_64.tar.gz"
+        "py313-x86_64": "kinas-4.12.3-deb13-py313-x86_64.tar.gz"
       }
     }
   }

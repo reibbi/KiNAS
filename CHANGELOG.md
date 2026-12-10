@@ -3,6 +3,12 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 4.12.3 – 2026-12-10
+
+### Behoben
+- Updates → KiNAS: Die Hinweise zur neuen Version nutzen jetzt die ganze Breite (auch am Handy), Rubriken und Aufzählungen sind formatiert, Befehle in Schrift mit fester Breite.
+- Funktionsprüfung: Der Hinweis bei nicht erreichbarer Update-Quelle spricht nicht mehr von einem privaten Repo.
+
 ## 4.12.2 – 2026-12-10
 
 ### Geändert
