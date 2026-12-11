@@ -1,20 +1,20 @@
 {
   "name": "KiNAS",
-  "version": "4.17.0",
+  "version": "4.17.1",
   "channel": "rc1",
-  "tag": "v4.17.0",
-  "date": 1796981626,
-  "notes": "### Neu\n- Partitionen auf RAID-Verbünden: Der Reiter Dateisysteme → Partitionen zeigt RAID-Verbünde als eigene Datenträger. Darauf lassen sich eine Partitionstabelle anlegen und Partitionen anlegen, vergrößern, verkleinern und löschen wie auf einer Platte (z.B. md0p1, md0p2). Ein leerer Verbund bietet direkt „Dateisystem anlegen“ an – das ist weiterhin der übliche Weg.\n- Dateisysteme: Ist ein eingetragener Datenträger nicht mehr vorhanden, erscheint er als „Datenträger fehlt“ mit „Eintrag entfernen“.\n\n### Geändert\n- Platten, die zu einem RAID gehören, zeigen „Mitglied von mdX“ statt „nicht partitioniert“. Ein Dateisystem direkt auf einem Gerät wird mit Bezeichnung und Einhängestatus angezeigt.\n- Eingetragene, aber nicht eingehängte Dateisysteme heißen jetzt „nicht eingehängt“ (statt „nicht verfügbar“).\n\n### Behoben\n- RAID löschen ließ das Dateisystem des Verbunds in /etc/fstab stehen; ein neuer Verbund auf denselben Platten zeigte dann wieder das alte Dateisystem mit fehlerhaftem Inhalt. Jetzt werden der Eintrag und der leere Einhängepunkt entfernt und die Dateisystem-Kennung vor dem Löschen und nach dem Neuanlegen gelöscht. Dasselbe gilt für „Leeren + neue Tabelle“.\n- Doppelte Zeilen im Protokoll beim Anlegen und Löschen von Partitionen.",
+  "tag": "v4.17.1",
+  "date": 1796982087,
+  "notes": "### Geändert\n- Dateisysteme → Partitionen: Platten, die ganz in einem RAID-Verbund stecken, werden nicht mehr einzeln angezeigt – sie stehen beim Verbund unter „Mitglieder“ (mit Größe und Modell). Übersichtlicher, da mit ihnen dort ohnehin nichts zu tun ist.\n- RAID-Seite: Knopf „Dateisystem anlegen …“ entfernt – Dateisysteme werden nur noch unter Dateisysteme angelegt.",
   "debian": {},
   "debian2": {
-    "13": "4.17.0"
+    "13": "4.17.1"
   },
   "os_upgrade": {},
   "dist": {
     "13": {
-      "version": "4.17.0",
+      "version": "4.17.1",
       "assets": {
-        "py313-x86_64": "kinas-4.17.0-deb13-py313-x86_64.tar.gz"
+        "py313-x86_64": "kinas-4.17.1-deb13-py313-x86_64.tar.gz"
       }
     }
   }

@@ -3,6 +3,12 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 4.17.1 – 2026-12-11
+
+### Geändert
+- Dateisysteme → Partitionen: Platten, die ganz in einem RAID-Verbund stecken, werden nicht mehr einzeln angezeigt – sie stehen beim Verbund unter „Mitglieder“ (mit Größe und Modell). Übersichtlicher, da mit ihnen dort ohnehin nichts zu tun ist.
+- RAID-Seite: Knopf „Dateisystem anlegen …“ entfernt – Dateisysteme werden nur noch unter Dateisysteme angelegt.
+
 ## 4.17.0 – 2026-12-11
 
 ### Neu
