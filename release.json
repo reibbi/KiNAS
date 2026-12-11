@@ -1,20 +1,20 @@
 {
   "name": "KiNAS",
-  "version": "4.13.1",
+  "version": "4.14.0",
   "channel": "rc1",
-  "tag": "v4.13.1",
-  "date": 1796962203,
-  "notes": "### Geändert\n- Die Vorabversion heißt jetzt kurz „RC“ statt „RC 1“ (Seitenleiste, Dashboard, Releases).",
+  "tag": "v4.14.0",
+  "date": 1796973890,
+  "notes": "### Neu\n- Docker: Images automatisch aktualisieren – je Stack einstellbar (täglich/wöchentlich/monatlich/cron, auf Wunsch alte Images danach löschen). Container werden nur neu erstellt, wenn es wirklich ein neues Image gibt; gestoppte Stacks bleiben gestoppt. Erscheint unter „Geplante Aufgaben“, mit Protokoll, Funktionsprüfung, kinas-cli docker-update und Toolbox (docker-update).\n- Docker: eigener Knopf „Stoppen“ (Container bleiben erhalten) neben „Stoppen & entfernen“ (docker compose down, mit Rückfrage).\n- Farbige Code-Hervorhebung beim Bearbeiten von compose.yaml und .env (Docker, App-Center) und im XML-Editor der VMs.\n\n### Geändert\n- Docker: „Images aktualisieren“ und „Konfiguration sichern“ haben jetzt unterschiedliche Symbole (Wolke bzw. Archivkiste) statt zweimal desselben Download-Pfeils.\n- VM-Einstellungen: „Speichern“ steht wie bei allen anderen Fenstern unten rechts in der Fußleiste statt mitten im Fenster.",
   "debian": {},
   "debian2": {
-    "13": "4.13.1"
+    "13": "4.14.0"
   },
   "os_upgrade": {},
   "dist": {
     "13": {
-      "version": "4.13.1",
+      "version": "4.14.0",
       "assets": {
-        "py313-x86_64": "kinas-4.13.1-deb13-py313-x86_64.tar.gz"
+        "py313-x86_64": "kinas-4.14.0-deb13-py313-x86_64.tar.gz"
       }
     }
   }

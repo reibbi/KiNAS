@@ -3,6 +3,17 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 4.14.0 – 2026-12-11
+
+### Neu
+- Docker: **Images automatisch aktualisieren – je Stack einstellbar** (täglich/wöchentlich/monatlich/cron, auf Wunsch alte Images danach löschen). Container werden nur neu erstellt, wenn es wirklich ein neues Image gibt; gestoppte Stacks bleiben gestoppt. Erscheint unter „Geplante Aufgaben“, mit Protokoll, Funktionsprüfung, `kinas-cli docker-update` und Toolbox (`docker-update`).
+- Docker: eigener Knopf **„Stoppen“** (Container bleiben erhalten) neben **„Stoppen & entfernen“** (docker compose down, mit Rückfrage).
+- **Farbige Code-Hervorhebung** beim Bearbeiten von compose.yaml und .env (Docker, App-Center) und im XML-Editor der VMs.
+
+### Geändert
+- Docker: „Images aktualisieren“ und „Konfiguration sichern“ haben jetzt unterschiedliche Symbole (Wolke bzw. Archivkiste) statt zweimal desselben Download-Pfeils.
+- VM-Einstellungen: „Speichern“ steht wie bei allen anderen Fenstern unten rechts in der Fußleiste statt mitten im Fenster.
+
 ## 4.13.1 – 2026-12-11
 
 ### Geändert
