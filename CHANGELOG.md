@@ -3,6 +3,18 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 4.16.0 – 2026-12-11
+
+### Neu
+- **Partitionen** (neuer Reiter unter Dateisysteme, ersetzt die Partitionsknöpfe der Datenträger-Seite): Aufbau je Platte mit freien Bereichen, Partition anlegen (auf Wunsch gleich mit Dateisystem und Einhängen), **vergrößern und verkleinern** (ext4 im Betrieb vergrößern, zum Verkleinern kurz aushängen; XFS nur vergrößern; Btrfs beides im Betrieb; Swap; leere Partitionen), löschen, Platte leeren mit neuer Partitionstabelle, ungenutzten Speicherplatz nutzen. Was nicht geht, steht mit Grund daneben.
+- **Aushängen mit Prüfung**: Vor dem Aushängen (auch beim Verkleinern und Löschen) zeigt KiNAS, was auf dem Dateisystem läuft – VMs, Container, Freigaben, Swapfiles, Programme. Gestoppt wird nur, was du auswählst; nach einer Größenänderung wird wieder eingehängt und alles Gestoppte wieder gestartet. Bricht etwas ab, meldet das die Funktionsprüfung und „Wiederherstellen“ holt es nach.
+- **Schreibschutz für Einhängepunkte**: Fehlt ein Datenträger, ist der leere Einhängepunkt schreibgeschützt (`chattr +i`) – Programme, Freigaben oder Container können nicht mehr versehentlich das Systemdateisystem füllen. Wird für alle von KiNAS eingehängten Dateisysteme gesetzt (auch bestehende, beim Update).
+
+### Geändert
+- RAID: Dateisystem anlegen, einhängen und aushängen nur noch unter Dateisysteme (Verweis auf der RAID-Seite).
+- **Fortschrittsfenster** (RAID anlegen, Platten, Dateisysteme, Swap, Updates, Docker, VMs … – alle Vorgänge mit Fenster): „Schließen“ ist erst möglich, wenn der Vorgang fertig oder fehlgeschlagen ist; die Seite darunter ist dann bereits aktualisiert. Oben steht deutlich „Läuft …“, „Erfolgreich abgeschlossen“ oder „Fehlgeschlagen“ mit dem Grund; die Befehle stehen eingeklappt unter „Details“ (bei Fehlern aufgeklappt). Lange Vorgänge lassen sich nach 20 Sekunden ausdrücklich im Hintergrund weiterlaufen lassen – die Seite aktualisiert sich trotzdem, sobald sie fertig sind.
+- MCP-Server: neue Werkzeuge für den Virenschutz (Zustand inkl. Echtzeit-Scan, Scan-Auftrag starten), für das Aktualisieren der Docker-Images eines Stacks und zum Lesen der Partitionen.
+
 ## 4.15.0 – 2026-12-11
 
 ### Neu

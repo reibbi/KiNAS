@@ -1,20 +1,20 @@
 {
   "name": "KiNAS",
-  "version": "4.15.0",
+  "version": "4.16.0",
   "channel": "rc1",
-  "tag": "v4.15.0",
-  "date": 1796975996,
-  "notes": "### Neu\n- Virenschutz: Echtzeit-Scan (eigener Reiter neben „Einstellungen“) – Dateien werden beim Öffnen und Speichern geprüft. Wahlweise ausgewählte Ordner (beliebig viele; ein Ordner, der schon in einem eingebundenen Ordner liegt, wird abgelehnt, ein übergeordneter ersetzt nach Rückfrage die darin liegenden) mit Ausnahmen und optionaler Sperre infizierter Dateien, oder alle Ordner auf allen Datenträgern. Bei Fund melden oder sofort in Quarantäne verschieben. Braucht dauerhaft etwa 1 GB RAM. In Funktionsprüfung, Protokollen, Laufende Aktivitäten, Konfig-Export, kinas-cli clamav-echtzeit und Toolbox (virenschutz --echtzeit-an|--echtzeit-aus).\n- Rückfrage bei ungespeicherten Änderungen: Wer auf einer Seite etwas ändert und ohne Speichern den Reiter oder die Seite wechselt (oder neu lädt), wird gefragt, ob die Änderungen verworfen werden sollen.\n\n### Geändert\n- VM-Einstellungen: Beim Reiterwechsel oder Schließen mit ungespeicherten Änderungen fragt der Dialog „Speichern / Verwerfen / Abbrechen“ (vorher gingen Änderungen beim Reiterwechsel still verloren). „VM löschen“ steht rot unten links in der Fußleiste.\n- Docker: „Stoppen & Container entfernen“ steht jetzt direkt links neben „Löschen“.",
+  "tag": "v4.16.0",
+  "date": 1796979786,
+  "notes": "### Neu\n- Partitionen (neuer Reiter unter Dateisysteme, ersetzt die Partitionsknöpfe der Datenträger-Seite): Aufbau je Platte mit freien Bereichen, Partition anlegen (auf Wunsch gleich mit Dateisystem und Einhängen), vergrößern und verkleinern (ext4 im Betrieb vergrößern, zum Verkleinern kurz aushängen; XFS nur vergrößern; Btrfs beides im Betrieb; Swap; leere Partitionen), löschen, Platte leeren mit neuer Partitionstabelle, ungenutzten Speicherplatz nutzen. Was nicht geht, steht mit Grund daneben.\n- Aushängen mit Prüfung: Vor dem Aushängen (auch beim Verkleinern und Löschen) zeigt KiNAS, was auf dem Dateisystem läuft – VMs, Container, Freigaben, Swapfiles, Programme. Gestoppt wird nur, was du auswählst; nach einer Größenänderung wird wieder eingehängt und alles Gestoppte wieder gestartet. Bricht etwas ab, meldet das die Funktionsprüfung und „Wiederherstellen“ holt es nach.\n- Schreibschutz für Einhängepunkte: Fehlt ein Datenträger, ist der leere Einhängepunkt schreibgeschützt (chattr +i) – Programme, Freigaben oder Container können nicht mehr versehentlich das Systemdateisystem füllen. Wird für alle von KiNAS eingehängten Dateisysteme gesetzt (auch bestehende, beim Update).\n\n### Geändert\n- RAID: Dateisystem anlegen, einhängen und aushängen nur noch unter Dateisysteme (Verweis auf der RAID-Seite).\n- Fortschrittsfenster (RAID anlegen, Platten, Dateisysteme, Swap, Updates, Docker, VMs … – alle Vorgänge mit Fenster): „Schließen“ ist erst möglich, wenn der Vorgang fertig oder fehlgeschlagen ist; die Seite darunter ist dann bereits aktualisiert. Oben steht deutlich „Läuft …“, „Erfolgreich abgeschlossen“ oder „Fehlgeschlagen“ mit dem Grund; die Befehle stehen eingeklappt unter „Details“ (bei Fehlern aufgeklappt). Lange Vorgänge lassen sich nach 20 Sekunden ausdrücklich im Hintergrund weiterlaufen lassen – die Seite aktualisiert sich trotzdem, sobald sie fertig sind.\n- MCP-Server: neue Werkzeuge für den Virenschutz (Zustand inkl. Echtzeit-Scan, Scan-Auftrag starten), für das Aktualisieren der Docker-Images eines Stacks und zum Lesen der Partitionen.",
   "debian": {},
   "debian2": {
-    "13": "4.15.0"
+    "13": "4.16.0"
   },
   "os_upgrade": {},
   "dist": {
     "13": {
-      "version": "4.15.0",
+      "version": "4.16.0",
       "assets": {
-        "py313-x86_64": "kinas-4.15.0-deb13-py313-x86_64.tar.gz"
+        "py313-x86_64": "kinas-4.16.0-deb13-py313-x86_64.tar.gz"
       }
     }
   }
