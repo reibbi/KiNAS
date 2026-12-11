@@ -3,6 +3,20 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 4.17.0 – 2026-12-11
+
+### Neu
+- **Partitionen auf RAID-Verbünden**: Der Reiter Dateisysteme → Partitionen zeigt RAID-Verbünde als eigene Datenträger. Darauf lassen sich eine Partitionstabelle anlegen und Partitionen anlegen, vergrößern, verkleinern und löschen wie auf einer Platte (z.B. md0p1, md0p2). Ein leerer Verbund bietet direkt „Dateisystem anlegen“ an – das ist weiterhin der übliche Weg.
+- Dateisysteme: Ist ein eingetragener Datenträger nicht mehr vorhanden, erscheint er als „Datenträger fehlt“ mit „Eintrag entfernen“.
+
+### Geändert
+- Platten, die zu einem RAID gehören, zeigen „Mitglied von mdX“ statt „nicht partitioniert“. Ein Dateisystem direkt auf einem Gerät wird mit Bezeichnung und Einhängestatus angezeigt.
+- Eingetragene, aber nicht eingehängte Dateisysteme heißen jetzt „nicht eingehängt“ (statt „nicht verfügbar“).
+
+### Behoben
+- RAID löschen ließ das Dateisystem des Verbunds in `/etc/fstab` stehen; ein neuer Verbund auf denselben Platten zeigte dann wieder das alte Dateisystem mit fehlerhaftem Inhalt. Jetzt werden der Eintrag und der leere Einhängepunkt entfernt und die Dateisystem-Kennung vor dem Löschen und nach dem Neuanlegen gelöscht. Dasselbe gilt für „Leeren + neue Tabelle“.
+- Doppelte Zeilen im Protokoll beim Anlegen und Löschen von Partitionen.
+
 ## 4.16.0 – 2026-12-11
 
 ### Neu
