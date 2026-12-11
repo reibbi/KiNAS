@@ -3,6 +3,12 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 4.20.0 – 2026-12-11
+
+### Neu
+- **Hilfe für jede Seite und jeden Reiter**: Das Fragezeichen oben erklärt jetzt die Seite **und den gerade offenen Reiter** Schritt für Schritt (z.B. Netzwerk → VPN & DDNS → Firewall). Neu erklärt sind unter anderem Ressourcenmonitor, Remote Monitoring, Projekt-Quotas, Fotos, USV, Geplante Aufgaben, Firewall, Werbeblocker, Virenschutz, MCP-Server, Mein Konto und die VM-Konsole.
+- Die Seite **Hilfe** listet alle Menüpunkte nach Bereichen mit kurzer Beschreibung, einem Knopf „Erklären“ und den Reitern zum direkten Ansprung.
+
 ## 4.19.1 – 2026-12-11
 
 ### Geändert
