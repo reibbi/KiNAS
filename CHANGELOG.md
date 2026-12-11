@@ -3,6 +3,17 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 4.19.0 – 2026-12-11
+
+### Neu
+- **Einhängeoptionen** je Dateisystem (Zahnrad-Knopf unter Dateisysteme): noatime, ro, noexec, nosuid, nodev, discard, Btrfs-Komprimierung, eigene Optionen und Prüfung beim Start (fsck). Die Zeile für `/etc/fstab` wird vorab angezeigt. Eingehängte Dateisysteme übernehmen die Optionen sofort; braucht es ein Aus- und Wiedereinhängen (z.B. Projekt-Quotas), zeigt KiNAS, was darauf läuft, und startet Gestopptes danach wieder.
+- **Abgleich mit `/etc/fstab`**: Änderungen von Hand im KiNAS-Block werden erkannt und oben unter Dateisysteme angezeigt – übernehmen oder verwerfen. Bis dahin überschreibt ein Update sie nicht. Doppelte Einträge außerhalb des Blocks (gleiches Dateisystem oder gleicher Einhängepunkt) werden gemeldet. Neue Funktionsprüfungen `fstab-sync` und `fstab-duplicate`.
+- Antippen einer Partition in der Leiste öffnet ihre Bearbeitung mit allen Knöpfen (wie bei freien Bereichen).
+- kinas-cli/Toolbox `einhaengepunkte` zeigen die Optionen und den fstab-Abgleich (`--fstab-uebernehmen`, `--fstab-verwerfen`).
+
+### Geändert
+- **Einhängepunkt umbenennen** warnt deutlich: KiNAS stellt nur seine eigenen Verweise um, nicht eigene Skripte, cron-Jobs, Programme oder andere Rechner. Umbenennen erst nach Bestätigung. Für den alten Pfad stehen zur Wahl: Verweis (empfohlen), gesperrt (leerer, schreibgeschützter Ordner – Zugriffe schlagen fehl, statt die Systemplatte zu füllen) oder entfernen.
+
 ## 4.18.1 – 2026-12-11
 
 ### Geändert

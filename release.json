@@ -1,20 +1,20 @@
 {
   "name": "KiNAS",
-  "version": "4.18.1",
+  "version": "4.19.0",
   "channel": "rc1",
-  "tag": "v4.18.1",
-  "date": 1796987504,
-  "notes": "### Geändert\n- Datenträger: kompakte Tabelle (Gerät, Art, Größe, Seriennummer, Verwendung wie System/RAID/Partitionen, SMART und Energie) statt großer Karten mit Partitionsleiste – Partitionen und Dateisysteme stehen unter Dateisysteme.\n- Dateisysteme: Partitionsleiste im aufgeklappten Gerät und Übersichtsleiste in der Gerätezeile dicker.",
+  "tag": "v4.19.0",
+  "date": 1796991328,
+  "notes": "### Neu\n- Einhängeoptionen je Dateisystem (Zahnrad-Knopf unter Dateisysteme): noatime, ro, noexec, nosuid, nodev, discard, Btrfs-Komprimierung, eigene Optionen und Prüfung beim Start (fsck). Die Zeile für /etc/fstab wird vorab angezeigt. Eingehängte Dateisysteme übernehmen die Optionen sofort; braucht es ein Aus- und Wiedereinhängen (z.B. Projekt-Quotas), zeigt KiNAS, was darauf läuft, und startet Gestopptes danach wieder.\n- Abgleich mit /etc/fstab: Änderungen von Hand im KiNAS-Block werden erkannt und oben unter Dateisysteme angezeigt – übernehmen oder verwerfen. Bis dahin überschreibt ein Update sie nicht. Doppelte Einträge außerhalb des Blocks (gleiches Dateisystem oder gleicher Einhängepunkt) werden gemeldet. Neue Funktionsprüfungen fstab-sync und fstab-duplicate.\n- Antippen einer Partition in der Leiste öffnet ihre Bearbeitung mit allen Knöpfen (wie bei freien Bereichen).\n- kinas-cli/Toolbox einhaengepunkte zeigen die Optionen und den fstab-Abgleich (--fstab-uebernehmen, --fstab-verwerfen).\n\n### Geändert\n- Einhängepunkt umbenennen warnt deutlich: KiNAS stellt nur seine eigenen Verweise um, nicht eigene Skripte, cron-Jobs, Programme oder andere Rechner. Umbenennen erst nach Bestätigung. Für den alten Pfad stehen zur Wahl: Verweis (empfohlen), gesperrt (leerer, schreibgeschützter Ordner – Zugriffe schlagen fehl, statt die Systemplatte zu füllen) oder entfernen.",
   "debian": {},
   "debian2": {
-    "13": "4.18.1"
+    "13": "4.19.0"
   },
   "os_upgrade": {},
   "dist": {
     "13": {
-      "version": "4.18.1",
+      "version": "4.19.0",
       "assets": {
-        "py313-x86_64": "kinas-4.18.1-deb13-py313-x86_64.tar.gz"
+        "py313-x86_64": "kinas-4.19.0-deb13-py313-x86_64.tar.gz"
       }
     }
   }
