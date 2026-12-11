@@ -3,6 +3,13 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 4.18.0 – 2026-12-11
+
+### Geändert
+- **Dateisysteme in einer Ansicht**: Der Reiter „Partitionen“ entfällt. Die Seite Dateisysteme zeigt je Gerät (Platte, RAID-Verbund) eine Zeile mit Inhalt, Größe, Belegung, Einhängepunkt und Status. Ein Tipp auf das Gerät klappt darunter die Partitionsleiste mit freien Bereichen und die Partitionen auf – mit allen Knöpfen: einhängen, aushängen, umbenennen, prüfen, formatieren, Größe ändern, löschen, Partition anlegen, Platte leeren. Der Aufklappzustand bleibt beim Neuladen erhalten. Die Systemplatte steht oben, RAID-Verbünde unten, darunter weitere Dateisysteme (LVM, verschlüsselt) und fehlende Datenträger.
+- Leere Partitionen haben einen eigenen Knopf „Dateisystem“.
+- Datenträger-Seite: Knopf „Partitionen“ entfernt – alles Weitere unter Dateisysteme.
+
 ## 4.17.1 – 2026-12-11
 
 ### Geändert

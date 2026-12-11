@@ -1,20 +1,20 @@
 {
   "name": "KiNAS",
-  "version": "4.17.1",
+  "version": "4.18.0",
   "channel": "rc1",
-  "tag": "v4.17.1",
-  "date": 1796982087,
-  "notes": "### Geändert\n- Dateisysteme → Partitionen: Platten, die ganz in einem RAID-Verbund stecken, werden nicht mehr einzeln angezeigt – sie stehen beim Verbund unter „Mitglieder“ (mit Größe und Modell). Übersichtlicher, da mit ihnen dort ohnehin nichts zu tun ist.\n- RAID-Seite: Knopf „Dateisystem anlegen …“ entfernt – Dateisysteme werden nur noch unter Dateisysteme angelegt.",
+  "tag": "v4.18.0",
+  "date": 1796983610,
+  "notes": "### Geändert\n- Dateisysteme in einer Ansicht: Der Reiter „Partitionen“ entfällt. Die Seite Dateisysteme zeigt je Gerät (Platte, RAID-Verbund) eine Zeile mit Inhalt, Größe, Belegung, Einhängepunkt und Status. Ein Tipp auf das Gerät klappt darunter die Partitionsleiste mit freien Bereichen und die Partitionen auf – mit allen Knöpfen: einhängen, aushängen, umbenennen, prüfen, formatieren, Größe ändern, löschen, Partition anlegen, Platte leeren. Der Aufklappzustand bleibt beim Neuladen erhalten. Die Systemplatte steht oben, RAID-Verbünde unten, darunter weitere Dateisysteme (LVM, verschlüsselt) und fehlende Datenträger.\n- Leere Partitionen haben einen eigenen Knopf „Dateisystem“.\n- Datenträger-Seite: Knopf „Partitionen“ entfernt – alles Weitere unter Dateisysteme.",
   "debian": {},
   "debian2": {
-    "13": "4.17.1"
+    "13": "4.18.0"
   },
   "os_upgrade": {},
   "dist": {
     "13": {
-      "version": "4.17.1",
+      "version": "4.18.0",
       "assets": {
-        "py313-x86_64": "kinas-4.17.1-deb13-py313-x86_64.tar.gz"
+        "py313-x86_64": "kinas-4.18.0-deb13-py313-x86_64.tar.gz"
       }
     }
   }
