@@ -1,20 +1,20 @@
 {
   "name": "KiNAS",
-  "version": "4.14.0",
+  "version": "4.15.0",
   "channel": "rc1",
-  "tag": "v4.14.0",
-  "date": 1796973890,
-  "notes": "### Neu\n- Docker: Images automatisch aktualisieren – je Stack einstellbar (täglich/wöchentlich/monatlich/cron, auf Wunsch alte Images danach löschen). Container werden nur neu erstellt, wenn es wirklich ein neues Image gibt; gestoppte Stacks bleiben gestoppt. Erscheint unter „Geplante Aufgaben“, mit Protokoll, Funktionsprüfung, kinas-cli docker-update und Toolbox (docker-update).\n- Docker: eigener Knopf „Stoppen“ (Container bleiben erhalten) neben „Stoppen & entfernen“ (docker compose down, mit Rückfrage).\n- Farbige Code-Hervorhebung beim Bearbeiten von compose.yaml und .env (Docker, App-Center) und im XML-Editor der VMs.\n\n### Geändert\n- Docker: „Images aktualisieren“ und „Konfiguration sichern“ haben jetzt unterschiedliche Symbole (Wolke bzw. Archivkiste) statt zweimal desselben Download-Pfeils.\n- VM-Einstellungen: „Speichern“ steht wie bei allen anderen Fenstern unten rechts in der Fußleiste statt mitten im Fenster.",
+  "tag": "v4.15.0",
+  "date": 1796975996,
+  "notes": "### Neu\n- Virenschutz: Echtzeit-Scan (eigener Reiter neben „Einstellungen“) – Dateien werden beim Öffnen und Speichern geprüft. Wahlweise ausgewählte Ordner (beliebig viele; ein Ordner, der schon in einem eingebundenen Ordner liegt, wird abgelehnt, ein übergeordneter ersetzt nach Rückfrage die darin liegenden) mit Ausnahmen und optionaler Sperre infizierter Dateien, oder alle Ordner auf allen Datenträgern. Bei Fund melden oder sofort in Quarantäne verschieben. Braucht dauerhaft etwa 1 GB RAM. In Funktionsprüfung, Protokollen, Laufende Aktivitäten, Konfig-Export, kinas-cli clamav-echtzeit und Toolbox (virenschutz --echtzeit-an|--echtzeit-aus).\n- Rückfrage bei ungespeicherten Änderungen: Wer auf einer Seite etwas ändert und ohne Speichern den Reiter oder die Seite wechselt (oder neu lädt), wird gefragt, ob die Änderungen verworfen werden sollen.\n\n### Geändert\n- VM-Einstellungen: Beim Reiterwechsel oder Schließen mit ungespeicherten Änderungen fragt der Dialog „Speichern / Verwerfen / Abbrechen“ (vorher gingen Änderungen beim Reiterwechsel still verloren). „VM löschen“ steht rot unten links in der Fußleiste.\n- Docker: „Stoppen & Container entfernen“ steht jetzt direkt links neben „Löschen“.",
   "debian": {},
   "debian2": {
-    "13": "4.14.0"
+    "13": "4.15.0"
   },
   "os_upgrade": {},
   "dist": {
     "13": {
-      "version": "4.14.0",
+      "version": "4.15.0",
       "assets": {
-        "py313-x86_64": "kinas-4.14.0-deb13-py313-x86_64.tar.gz"
+        "py313-x86_64": "kinas-4.15.0-deb13-py313-x86_64.tar.gz"
       }
     }
   }

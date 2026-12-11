@@ -3,6 +3,16 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 4.15.0 – 2026-12-11
+
+### Neu
+- Virenschutz: **Echtzeit-Scan** (eigener Reiter neben „Einstellungen“) – Dateien werden beim Öffnen und Speichern geprüft. Wahlweise **ausgewählte Ordner** (beliebig viele; ein Ordner, der schon in einem eingebundenen Ordner liegt, wird abgelehnt, ein übergeordneter ersetzt nach Rückfrage die darin liegenden) mit Ausnahmen und optionaler **Sperre infizierter Dateien**, oder **alle Ordner** auf allen Datenträgern. Bei Fund melden oder sofort in Quarantäne verschieben. Braucht dauerhaft etwa 1 GB RAM. In Funktionsprüfung, Protokollen, Laufende Aktivitäten, Konfig-Export, `kinas-cli clamav-echtzeit` und Toolbox (`virenschutz --echtzeit-an|--echtzeit-aus`).
+- **Rückfrage bei ungespeicherten Änderungen**: Wer auf einer Seite etwas ändert und ohne Speichern den Reiter oder die Seite wechselt (oder neu lädt), wird gefragt, ob die Änderungen verworfen werden sollen.
+
+### Geändert
+- VM-Einstellungen: Beim Reiterwechsel oder Schließen mit ungespeicherten Änderungen fragt der Dialog „Speichern / Verwerfen / Abbrechen“ (vorher gingen Änderungen beim Reiterwechsel still verloren). „VM löschen“ steht rot unten links in der Fußleiste.
+- Docker: „Stoppen & Container entfernen“ steht jetzt direkt links neben „Löschen“.
+
 ## 4.14.0 – 2026-12-11
 
 ### Neu
