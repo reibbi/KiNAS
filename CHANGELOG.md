@@ -3,6 +3,12 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 4.18.1 – 2026-12-11
+
+### Geändert
+- Datenträger: kompakte Tabelle (Gerät, Art, Größe, Seriennummer, Verwendung wie System/RAID/Partitionen, SMART und Energie) statt großer Karten mit Partitionsleiste – Partitionen und Dateisysteme stehen unter Dateisysteme.
+- Dateisysteme: Partitionsleiste im aufgeklappten Gerät und Übersichtsleiste in der Gerätezeile dicker.
+
 ## 4.18.0 – 2026-12-11
 
 ### Geändert
