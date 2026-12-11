@@ -3,6 +3,11 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 4.19.1 – 2026-12-11
+
+### Geändert
+- **Updates laufen schneller** (Installationsschritt etwa 50 statt 70 Sekunden): Paket-Schritte rufen apt nur noch auf, wenn eines ihrer Pakete fehlt oder nicht vollständig installiert ist – fehlende Pakete werden weiterhin immer installiert. Beim Anwenden der Einstellungen wird die Firewall nur noch einmal statt mehrfach neu geladen.
+
 ## 4.19.0 – 2026-12-11
 
 ### Neu
