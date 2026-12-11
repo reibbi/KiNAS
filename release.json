@@ -1,20 +1,20 @@
 {
   "name": "KiNAS",
-  "version": "4.13.0",
+  "version": "4.13.1",
   "channel": "rc1",
-  "tag": "v4.13.0",
-  "date": 1796937002,
-  "notes": "### Neu\n- Rundgang durch die Oberfläche: KiNAS hebt Menü, Symbole oben rechts und alles Wichtige unten links nacheinander hervor und erklärt sie in einer Sprechblase. Bedienung per Tippen, Pfeiltasten oder Esc, auch am Handy.\n- Der Rundgang startet nach dem Anmelden automatisch, bis du in der Sprechblase „Nicht mehr anzeigen“ wählst. Einschalten wieder unter „Hilfe“.\n- Neuer Menüpunkt „Hilfe“: Rundgang starten, Erklärungen zu jeder Seite, Einführung, Versionsinfo, Fehler melden und der Notfall-Werkzeugkasten an der Konsole.\n- Fragezeichen oben rechts: erklärt die Knöpfe und Bereiche der aktuellen Seite.\n\n### Geändert\n- Spenden: wählbar sind jetzt 5 bis 100 € (Vorauswahl 15 €).\n- Die Einführung bietet am Ende den Rundgang an, „Mein Konto“ ebenso.",
+  "tag": "v4.13.1",
+  "date": 1796962203,
+  "notes": "### Geändert\n- Die Vorabversion heißt jetzt kurz „RC“ statt „RC 1“ (Seitenleiste, Dashboard, Releases).",
   "debian": {},
   "debian2": {
-    "13": "4.13.0"
+    "13": "4.13.1"
   },
   "os_upgrade": {},
   "dist": {
     "13": {
-      "version": "4.13.0",
+      "version": "4.13.1",
       "assets": {
-        "py313-x86_64": "kinas-4.13.0-deb13-py313-x86_64.tar.gz"
+        "py313-x86_64": "kinas-4.13.1-deb13-py313-x86_64.tar.gz"
       }
     }
   }

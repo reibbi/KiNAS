@@ -3,6 +3,11 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 4.13.1 – 2026-12-11
+
+### Geändert
+- Die Vorabversion heißt jetzt kurz „RC“ statt „RC 1“ (Seitenleiste, Dashboard, Releases).
+
 ## 4.13.0 – 2026-12-10
 
 ### Neu
