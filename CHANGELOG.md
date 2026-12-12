@@ -3,6 +3,11 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 4.22.0 – 2026-12-12
+
+### Neu
+- **Automatische Abmeldung einstellbar**: Unter Mein Konto → Sitzung wählt jeder Benutzer, nach wie langer Inaktivität er abgemeldet wird (5 Minuten bis 8 Stunden). Als Administrator stellst du dort auch den Standard für alle ein. Auch mit `kinas-cli abmeldung MINUTEN` und in der Toolbox (`abmeldung`).
+
 ## 4.21.0 – 2026-12-12
 
 ### Neu
