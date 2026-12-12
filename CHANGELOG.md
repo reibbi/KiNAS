@@ -3,6 +3,14 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 4.23.1 – 2026-12-12
+
+### Behoben
+- **Erstinstallation auf frischem Debian**: Der Installer brach auf einem frisch installierten System ohne Meldung ab (Prüfung auf belegte Ports 80/443 fand nichts). Unerwartete Abbrüche nennen jetzt außerdem Zeile und Befehl.
+- needrestart-Regel für die Update-Dienste wird auch angelegt, wenn needrestart erst während der Installation dazukommt (Warnung in der Funktionsprüfung).
+- Systemsicherung per SFTP: Die Funktionsprüfung meldete den SSH-Schlüssel fälschlich als „beschädigte Zustandsdatei“; der Schlüssel entsteht jetzt nur noch beim Einrichten (nicht schon beim Anzeigen).
+- Fehlende Übersetzungen ergänzt (u.a. Sicherheitsbewertung, Meldungen von Werbeblocker, VPN, Router und Speicher); Warnungen der Funktionsprüfung werden auch in anderen Sprachen vollständig übersetzt.
+
 ## 4.23.0 – 2026-12-12
 
 ### Neu
