@@ -3,6 +3,13 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 4.23.0 – 2026-12-12
+
+### Neu
+- **Systemsicherung**: Unter Sicherung → Systemsicherung sicherst du die ganze Systemplatte im laufenden Betrieb – verschlüsselt (restic), jede Datei nur einmal gespeichert, mit mehreren Ständen (täglich, wöchentlich, monatlich). Ziel ist eine andere Platte, eine USB-Platte oder ein anderer Server per SFTP; Datenträger und Docker-Images auf Wunsch mit, die Fotos-Datenbank wird vorher sauber gesichert. Einzelne Dateien und Ordner holst du aus jedem Stand zurück – in einen eigenen Ordner oder an den Ursprungsort.
+- **Ganzes System zurückspielen**: Fällt die Platte aus, startest du von einem Debian-Live-Stick und rufst das Skript aus dem Sicherungsordner auf. Es legt die Partitionen neu an, spielt alles zurück und richtet den Bootloader ein (UEFI und BIOS, GRUB und systemd-boot). Auf neuer Hardware holt sich der Server notfalls per DHCP eine Adresse.
+- Zeitplan als geplante Aufgabe, Fortschritt unter Laufende Aktivitäten, dazu Funktionsprüfung, Protokolle, Konfig-Export, `kinas-cli systembackup` und Toolbox (`systemsicherung`).
+
 ## 4.22.0 – 2026-12-12
 
 ### Neu

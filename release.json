@@ -1,20 +1,20 @@
 {
   "name": "KiNAS",
-  "version": "4.22.0",
+  "version": "4.23.0",
   "channel": "rc1",
-  "tag": "v4.22.0",
-  "date": 1797086447,
-  "notes": "### Neu\n- Automatische Abmeldung einstellbar: Unter Mein Konto → Sitzung wählt jeder Benutzer, nach wie langer Inaktivität er abgemeldet wird (5 Minuten bis 8 Stunden). Als Administrator stellst du dort auch den Standard für alle ein. Auch mit kinas-cli abmeldung MINUTEN und in der Toolbox (abmeldung).",
+  "tag": "v4.23.0",
+  "date": 1797089652,
+  "notes": "### Neu\n- Systemsicherung: Unter Sicherung → Systemsicherung sicherst du die ganze Systemplatte im laufenden Betrieb – verschlüsselt (restic), jede Datei nur einmal gespeichert, mit mehreren Ständen (täglich, wöchentlich, monatlich). Ziel ist eine andere Platte, eine USB-Platte oder ein anderer Server per SFTP; Datenträger und Docker-Images auf Wunsch mit, die Fotos-Datenbank wird vorher sauber gesichert. Einzelne Dateien und Ordner holst du aus jedem Stand zurück – in einen eigenen Ordner oder an den Ursprungsort.\n- Ganzes System zurückspielen: Fällt die Platte aus, startest du von einem Debian-Live-Stick und rufst das Skript aus dem Sicherungsordner auf. Es legt die Partitionen neu an, spielt alles zurück und richtet den Bootloader ein (UEFI und BIOS, GRUB und systemd-boot). Auf neuer Hardware holt sich der Server notfalls per DHCP eine Adresse.\n- Zeitplan als geplante Aufgabe, Fortschritt unter Laufende Aktivitäten, dazu Funktionsprüfung, Protokolle, Konfig-Export, kinas-cli systembackup und Toolbox (systemsicherung).",
   "debian": {},
   "debian2": {
-    "13": "4.22.0"
+    "13": "4.23.0"
   },
   "os_upgrade": {},
   "dist": {
     "13": {
-      "version": "4.22.0",
+      "version": "4.23.0",
       "assets": {
-        "py313-x86_64": "kinas-4.22.0-deb13-py313-x86_64.tar.gz"
+        "py313-x86_64": "kinas-4.23.0-deb13-py313-x86_64.tar.gz"
       }
     }
   }
