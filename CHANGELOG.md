@@ -3,6 +3,16 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 4.21.0 – 2026-12-12
+
+### Neu
+- **SMB und NFS ein- und ausschalten**: Auf der Seite Freigaben gibt es je Reiter einen Schalter für den Dienst (statt des Lämpchens). Gibt es schon Freigaben, warnt KiNAS vor dem Ausschalten. Die Freigaben und Einstellungen bleiben gespeichert. Auch in der Toolbox (`freigaben --smb-aus` usw.) und mit `kinas-cli freigaben smb|nfs an|aus`.
+- **Geführte Toolbox**: `sudo kinas-toolbox` ohne Optionen öffnet ein Menü mit Bereichen (Status, Zugang & Sicherheit, Speicher & Freigaben, Apps/Docker/VMs, Netzwerk, KiNAS). Darunter liegen die Funktionen und ihre Optionen zur Auswahl per Zahl. Fehlende Angaben wie ein VM-Name werden abgefragt, riskante Schritte bestätigst du vorher. Zu jeder Option steht der passende Befehl für die Kommandozeile.
+
+### Geändert
+- **Freigaben** und **Dateien** stehen im Menü jetzt unter **Speicher**.
+- Updates starten einen ausgeschalteten SMB-Dienst nicht mehr.
+
 ## 4.20.0 – 2026-12-11
 
 ### Neu

@@ -1,20 +1,20 @@
 {
   "name": "KiNAS",
-  "version": "4.20.0",
+  "version": "4.21.0",
   "channel": "rc1",
-  "tag": "v4.20.0",
-  "date": 1797020078,
-  "notes": "### Neu\n- Hilfe für jede Seite und jeden Reiter: Das Fragezeichen oben erklärt jetzt die Seite und den gerade offenen Reiter Schritt für Schritt (z.B. Netzwerk → VPN & DDNS → Firewall). Neu erklärt sind unter anderem Ressourcenmonitor, Remote Monitoring, Projekt-Quotas, Fotos, USV, Geplante Aufgaben, Firewall, Werbeblocker, Virenschutz, MCP-Server, Mein Konto und die VM-Konsole.\n- Die Seite Hilfe listet alle Menüpunkte nach Bereichen mit kurzer Beschreibung, einem Knopf „Erklären“ und den Reitern zum direkten Ansprung.",
+  "tag": "v4.21.0",
+  "date": 1797082566,
+  "notes": "### Neu\n- SMB und NFS ein- und ausschalten: Auf der Seite Freigaben gibt es je Reiter einen Schalter für den Dienst (statt des Lämpchens). Gibt es schon Freigaben, warnt KiNAS vor dem Ausschalten. Die Freigaben und Einstellungen bleiben gespeichert. Auch in der Toolbox (freigaben --smb-aus usw.) und mit kinas-cli freigaben smb|nfs an|aus.\n- Geführte Toolbox: sudo kinas-toolbox ohne Optionen öffnet ein Menü mit Bereichen (Status, Zugang & Sicherheit, Speicher & Freigaben, Apps/Docker/VMs, Netzwerk, KiNAS). Darunter liegen die Funktionen und ihre Optionen zur Auswahl per Zahl. Fehlende Angaben wie ein VM-Name werden abgefragt, riskante Schritte bestätigst du vorher. Zu jeder Option steht der passende Befehl für die Kommandozeile.\n\n### Geändert\n- Freigaben und Dateien stehen im Menü jetzt unter Speicher.\n- Updates starten einen ausgeschalteten SMB-Dienst nicht mehr.",
   "debian": {},
   "debian2": {
-    "13": "4.20.0"
+    "13": "4.21.0"
   },
   "os_upgrade": {},
   "dist": {
     "13": {
-      "version": "4.20.0",
+      "version": "4.21.0",
       "assets": {
-        "py313-x86_64": "kinas-4.20.0-deb13-py313-x86_64.tar.gz"
+        "py313-x86_64": "kinas-4.21.0-deb13-py313-x86_64.tar.gz"
       }
     }
   }
