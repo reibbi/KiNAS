@@ -3,6 +3,11 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 4.23.2 – 2026-12-13
+
+**Behoben**
+- RAID: Löschen/Stoppen eines Verbunds mit eingehängter Partition wurde erst nach der Bestätigung abgelehnt. Die Seite zeigt jetzt gleich, was den Verbund noch belegt, und führt direkt zu den Dateisystemen (Verbund aufgeklappt) zum Aushängen.
+
 ## 4.23.1 – 2026-12-12
 
 ### Behoben
