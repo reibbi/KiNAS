@@ -8,6 +8,10 @@ Speicher, RAID und Freigaben · **Fotos wie Google Fotos** (eingebautes Immich) 
 Warnungen per E-Mail, SMS-Gateway oder Push, Weitergabe per UDP-JSON, SNMP und Syslog · Sicherung, signierte Updates,
 Funktionsprüfung und Werkzeugkasten für die Konsole.
 
+| 🇩🇪 Vorstellung (Deutsch) | 🇬🇧 Introduction (English) |
+|---|---|
+| [![KiNAS im Überblick – Video](docs/video/vorschau-de.jpg)](docs/video/KiNAS-Vorstellung-de.mp4) | [![KiNAS overview – video](docs/video/vorschau-en.jpg)](docs/video/KiNAS-intro-en.mp4) |
+
 <!-- BETA-START -->
 > [!WARNING]
 > **Vorabversion (Release Candidate) – nicht für den produktiven Einsatz.**
