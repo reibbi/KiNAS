@@ -1,20 +1,20 @@
 {
   "name": "KiNAS",
-  "version": "4.23.2",
+  "version": "4.23.3",
   "channel": "rc1",
-  "tag": "v4.23.2",
-  "date": 1797157085,
-  "notes": "Behoben\n- RAID: Löschen/Stoppen eines Verbunds mit eingehängter Partition wurde erst nach der Bestätigung abgelehnt. Die Seite zeigt jetzt gleich, was den Verbund noch belegt, und führt direkt zu den Dateisystemen (Verbund aufgeklappt) zum Aushängen.",
+  "tag": "v4.23.3",
+  "date": 1797162691,
+  "notes": "Behoben\n- VM-Konsole verband sich auf frisch installierten Systemen nicht („Verbindung getrennt – neuer Versuch …“): das Unterprotokoll für noVNC wurde nicht bestätigt, Chrome/Edge brachen ab.\n- Neue UEFI-VMs bekamen immer Secure Boot mit Microsoft-Schlüsseln – unsignierte Systeme wie Alpine, OPNsense oder pfSense starteten nicht („Access Denied“). Beim Anlegen gibt es jetzt die Auswahl Secure Boot automatisch (nur Windows/mit TPM) / an / aus.\n- Funktionsprüfung meldete „Konfig-Export erfasst nicht alle Einstellungen“ für Dateien, die KiNAS selbst erzeugt (Router, WireGuard, DNS-Umleitung, Werbeblocker-Filterprofile, SNMP).\n- Übersetzung: App-Kategorien im App-Center und Größenangaben in der VM-Übersicht waren in anderen Sprachen noch deutsch.\n- Funktionsprüfung erkennt eine TPM-Zertifizierungsstelle mit falschem Besitzer (neue TPM-VMs starten dann nicht) und nennt den Befehl zum Beheben.",
   "debian": {},
   "debian2": {
-    "13": "4.23.2"
+    "13": "4.23.3"
   },
   "os_upgrade": {},
   "dist": {
     "13": {
-      "version": "4.23.2",
+      "version": "4.23.3",
       "assets": {
-        "py313-x86_64": "kinas-4.23.2-deb13-py313-x86_64.tar.gz"
+        "py313-x86_64": "kinas-4.23.3-deb13-py313-x86_64.tar.gz"
       }
     }
   }

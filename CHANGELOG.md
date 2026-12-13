@@ -3,6 +3,15 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 4.23.3 – 2026-12-13
+
+**Behoben**
+- VM-Konsole verband sich auf frisch installierten Systemen nicht („Verbindung getrennt – neuer Versuch …“): das Unterprotokoll für noVNC wurde nicht bestätigt, Chrome/Edge brachen ab.
+- Neue UEFI-VMs bekamen immer Secure Boot mit Microsoft-Schlüsseln – unsignierte Systeme wie Alpine, OPNsense oder pfSense starteten nicht („Access Denied“). Beim Anlegen gibt es jetzt die Auswahl Secure Boot automatisch (nur Windows/mit TPM) / an / aus.
+- Funktionsprüfung meldete „Konfig-Export erfasst nicht alle Einstellungen“ für Dateien, die KiNAS selbst erzeugt (Router, WireGuard, DNS-Umleitung, Werbeblocker-Filterprofile, SNMP).
+- Übersetzung: App-Kategorien im App-Center und Größenangaben in der VM-Übersicht waren in anderen Sprachen noch deutsch.
+- Funktionsprüfung erkennt eine TPM-Zertifizierungsstelle mit falschem Besitzer (neue TPM-VMs starten dann nicht) und nennt den Befehl zum Beheben.
+
 ## 4.23.2 – 2026-12-13
 
 **Behoben**
