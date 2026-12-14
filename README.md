@@ -10,7 +10,8 @@ Funktionsprüfung und Werkzeugkasten für die Konsole.
 
 | 🇩🇪 Vorstellung (Deutsch) | 🇬🇧 Introduction (English) |
 |---|---|
-| [![KiNAS im Überblick – Video](docs/video/vorschau-de.jpg)](docs/video/KiNAS-Vorstellung-de.mp4) | [![KiNAS overview – video](docs/video/vorschau-en.jpg)](docs/video/KiNAS-intro-en.mp4) |
+| [![KiNAS im Überblick](docs/video/vorschau-de.webp)](docs/video/KiNAS-Vorstellung-de.mp4) | [![KiNAS overview](docs/video/vorschau-en.webp)](docs/video/KiNAS-intro-en.mp4) |
+| Klick aufs Bild = Video mit Musik | Click the image = video with music |
 
 <!-- BETA-START -->
 > [!WARNING]
