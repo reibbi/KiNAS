@@ -3,6 +3,16 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 4.26.1 – 2026-12-17
+
+**Geändert**
+- Erstinstallation: `apt install ./kinas-installer.deb` zeigt den Fortschritt der Installation gleich im selben Fenster bis zum Ende (mit der Adresse der Weboberfläche) – `kinas-install --folgen` ist nicht mehr nötig. Wird das Fenster geschlossen, läuft die Installation trotzdem weiter.
+
+**Behoben**
+- apt meldete bei jedem Lauf „Datei »20auto-upgrades.kinas-orig« … wird ignoriert“: Die Sicherung der ursprünglichen Datei liegt jetzt außerhalb von `/etc/apt/apt.conf.d` (unter `/var/lib/kinas/orig/`), eine vorhandene wird beim Update verschoben.
+- „KiNAS-Updates: GitHub nicht erreichbar“ blieb in der Funktionsprüfung und auf dem Dashboard stehen, obwohl „Jetzt prüfen“ unter Updates wieder alles in Ordnung meldete: Beide nutzen jetzt dieselbe Prüfung, jede Update-Prüfung gleicht Funktionsprüfung und Warnung sofort ab.
+- Nach einem Neustart (Netz noch nicht bereit) wird ein kurzer Ausfall nicht mehr gemeldet: KiNAS versucht es nach 10 Minuten erneut und warnt erst, wenn GitHub 30 Minuten lang nicht erreichbar ist.
+
 ## 4.26.0 – 2026-12-17
 
 **Neu**

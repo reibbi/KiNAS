@@ -35,7 +35,6 @@ su -                # oder: sudo -i
 apt install -y curl
 curl -fLO https://github.com/reibbi/KiNAS/raw/main/kinas-installer.deb
 apt install ./kinas-installer.deb
-kinas-install --folgen
 ```
 
 | Befehl | Was er tut |
@@ -43,8 +42,7 @@ kinas-install --folgen
 | `su -` oder `sudo -i` | wird root: `su -` mit dem root-Passwort aus dem Debian-Setup, `sudo -i` mit deinem eigenen Passwort (wenn beim Setup kein root-Passwort vergeben wurde) |
 | `apt install -y curl` | Download-Werkzeug installieren (falls noch nicht da) |
 | `curl -fLO …/kinas-installer.deb` | lädt den KiNAS-Installer (Debian-Paket, 32 KB) |
-| `apt install ./kinas-installer.deb` | installiert ihn – **das `./` ist wichtig**; die eigentliche Installation startet danach im Hintergrund (einige Minuten) |
-| `kinas-install --folgen` | zeigt den Fortschritt live und am Ende die Adresse |
+| `apt install ./kinas-installer.deb` | installiert ihn – **das `./` ist wichtig**; danach startet die eigentliche Installation sofort von selbst und zeigt ihren Fortschritt im selben Fenster (einige Minuten), am Ende steht die Adresse da |
 
 Danach im Browser **`https://<IP-des-Rechners>/`** öffnen und mit dem Benutzer anmelden, den der Debian-Installer angelegt hat
 (Linux-Passwort) – er wird Administrator von KiNAS. Das Zertifikat ist anfangs selbstsigniert, der Browser warnt deshalb einmalig.
@@ -55,10 +53,10 @@ angemeldete Benutzer, am Ende erscheint eine Meldung, im Startmenü öffnet der 
 
 > **Wichtig: Debian frisch installieren.** KiNAS richtet Freigaben, Firewall, Webserver und Dienste selbst ein und ersetzt
 > dabei vorhandene Einstellungen. Der Installer prüft das vorher und bricht bei Konflikten ab (z.B. andere Server-Verwaltung,
-> anderer Webserver auf Port 80/443, bestehende Samba-/NFS-Freigaben, ufw/firewalld). `kinas-install --folgen` zeigt dann den Grund;
+> anderer Webserver auf Port 80/443, bestehende Samba-/NFS-Freigaben, ufw/firewalld). Der Grund steht dann im Fenster (später nochmal ansehen: `kinas-install --folgen`);
 > bewusst trotzdem installieren: `kinas-install --force`.
 
-Fehlgeschlagen (z.B. Internet weg)? Erneut versuchen: `kinas-install`. Anderer Admin: `kinas-install --admin NAME`.
+Fehlgeschlagen (z.B. Internet weg)? Erneut versuchen: `kinas-install`. Fenster vorher geschlossen? Die Installation läuft trotzdem weiter, Fortschritt: `kinas-install --folgen`. Anderer Admin: `kinas-install --admin NAME`.
 
 ### Warum das sicher ist
 

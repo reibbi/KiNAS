@@ -1,20 +1,20 @@
 {
   "name": "KiNAS",
-  "version": "4.26.0",
+  "version": "4.26.1",
   "channel": "rc1",
-  "tag": "v4.26.0",
-  "date": 1797499871,
-  "notes": "Neu\n- Konfigurationsdateien des Systems frei bearbeitbar: KiNAS schreibt in /etc/samba/smb.conf, /etc/msmtprc, den USV-Dateien unter /etc/nut/, /etc/projects//etc/projid, /etc/resolv.conf und 20auto-upgrades nur noch in einem markierten KiNAS-Bereich. Eigene Zeilen außerhalb davon bleiben bei jedem Speichern, Update und jeder Wiederherstellung erhalten und gehen im Konfigurations-Export mit.\n- Samba prüft die eigenen Zeilen mit und nennt sie bei einem Fehler. Ist eine Markierung beschädigt, lässt KiNAS die Datei unverändert und meldet es in der Funktionsprüfung.\n- Übersicht aller Dateien, die KiNAS beschreibt, und wo eigene Einstellungen hingehören: kinas-cli konfig-dateien, Toolbox konfig-dateien, MCP-Werkzeug kinas_config_files.\n\nGeändert\n- Docker: eigene Einstellungen in /etc/docker/daemon.json bleiben, KiNAS ergänzt nur die Log-Begrenzung, wenn sie fehlt.\n- Zeitserver: von Hand eingetragene pool/server-Zeilen in chrony.conf werden nicht mehr auskommentiert.",
+  "tag": "v4.26.1",
+  "date": 1797525290,
+  "notes": "Geändert\n- Erstinstallation: apt install ./kinas-installer.deb zeigt den Fortschritt der Installation gleich im selben Fenster bis zum Ende (mit der Adresse der Weboberfläche) – kinas-install --folgen ist nicht mehr nötig. Wird das Fenster geschlossen, läuft die Installation trotzdem weiter.\n\nBehoben\n- apt meldete bei jedem Lauf „Datei »20auto-upgrades.kinas-orig« … wird ignoriert“: Die Sicherung der ursprünglichen Datei liegt jetzt außerhalb von /etc/apt/apt.conf.d (unter /var/lib/kinas/orig/), eine vorhandene wird beim Update verschoben.\n- „KiNAS-Updates: GitHub nicht erreichbar“ blieb in der Funktionsprüfung und auf dem Dashboard stehen, obwohl „Jetzt prüfen“ unter Updates wieder alles in Ordnung meldete: Beide nutzen jetzt dieselbe Prüfung, jede Update-Prüfung gleicht Funktionsprüfung und Warnung sofort ab.\n- Nach einem Neustart (Netz noch nicht bereit) wird ein kurzer Ausfall nicht mehr gemeldet: KiNAS versucht es nach 10 Minuten erneut und warnt erst, wenn GitHub 30 Minuten lang nicht erreichbar ist.",
   "debian": {},
   "debian2": {
-    "13": "4.26.0"
+    "13": "4.26.1"
   },
   "os_upgrade": {},
   "dist": {
     "13": {
-      "version": "4.26.0",
+      "version": "4.26.1",
       "assets": {
-        "py313-x86_64": "kinas-4.26.0-deb13-py313-x86_64.tar.gz"
+        "py313-x86_64": "kinas-4.26.1-deb13-py313-x86_64.tar.gz"
       }
     }
   }
