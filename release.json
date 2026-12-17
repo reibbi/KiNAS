@@ -1,20 +1,20 @@
 {
   "name": "KiNAS",
-  "version": "4.28.2",
+  "version": "4.28.3",
   "channel": "rc1",
-  "tag": "v4.28.2",
-  "date": 1797535181,
-  "notes": "Geändert\n- Medienzentrale: Die mitgelieferten Standard-Qualitätsprofile werden entfernt, es bleiben nur die gewählten Stufen; abgewählte Stufen verschwinden ebenfalls, betroffene Filme und Serien wechseln auf die Vorgabe-Stufe. Bestehende Installationen: einmal unter App-Center → Medienzentrale → Einstellungen „Übernehmen“.\n\nBehoben\n- Apps und Docker-Stacks: Hilfs-Container, die nur einmal laufen und sich ohne Fehler beenden, zählen nicht mehr als „läuft nicht“ (Anzeige „läuft“ statt z.B. 6/8); sie stehen als „fertig“ in der Liste, ein mit Fehler beendeter Helfer bleibt sichtbar.",
+  "tag": "v4.28.3",
+  "date": 1797536726,
+  "notes": "Geändert\n- Docker: Automatisches Aktualisieren je Stack ist jetzt ein Schalter direkt in der Liste (unter „Konfig sichern“); Zeitpunkt und „alte Images löschen“ gelten gemeinsam für alle Stacks (Knopf „Auto-Update“, Vorgabe täglich 4:30). Das Fenster „Aktualisieren“ aktualisiert nur noch sofort.\n- Medienzentrale: Sprache der Oberfläche folgt den bevorzugten Sprachen, die Region für Entdecken und Streaming-Anbieter folgt dem Land des NAS (aus der Zeitzone).\n\nBehoben\n- Medienzentrale: „Übernehmen“ in den Einstellungen führt die Einrichtung nach einem KiNAS-Update jetzt auch dann mit der neuen Fassung aus, wenn keine Einstellung geändert wurde (z.B. für das Entfernen der Standard-Qualitätsprofile aus 4.28.2).",
   "debian": {},
   "debian2": {
-    "13": "4.28.2"
+    "13": "4.28.3"
   },
   "os_upgrade": {},
   "dist": {
     "13": {
-      "version": "4.28.2",
+      "version": "4.28.3",
       "assets": {
-        "py313-x86_64": "kinas-4.28.2-deb13-py313-x86_64.tar.gz"
+        "py313-x86_64": "kinas-4.28.3-deb13-py313-x86_64.tar.gz"
       }
     }
   }

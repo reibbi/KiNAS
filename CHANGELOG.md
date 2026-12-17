@@ -3,6 +3,15 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 4.28.3 – 2026-12-17
+
+**Geändert**
+- Docker: Automatisches Aktualisieren je Stack ist jetzt ein Schalter direkt in der Liste (unter „Konfig sichern“); Zeitpunkt und „alte Images löschen“ gelten gemeinsam für alle Stacks (Knopf „Auto-Update“, Vorgabe täglich 4:30). Das Fenster „Aktualisieren“ aktualisiert nur noch sofort.
+- Medienzentrale: Sprache der Oberfläche folgt den bevorzugten Sprachen, die Region für Entdecken und Streaming-Anbieter folgt dem Land des NAS (aus der Zeitzone).
+
+**Behoben**
+- Medienzentrale: „Übernehmen“ in den Einstellungen führt die Einrichtung nach einem KiNAS-Update jetzt auch dann mit der neuen Fassung aus, wenn keine Einstellung geändert wurde (z.B. für das Entfernen der Standard-Qualitätsprofile aus 4.28.2).
+
 ## 4.28.2 – 2026-12-17
 
 **Geändert**
