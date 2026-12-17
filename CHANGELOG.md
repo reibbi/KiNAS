@@ -3,6 +3,17 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 4.24.0 – 2026-12-17
+
+**Neu**
+- HTTPS-Zertifikat: Ändert sich die IP-Adresse des NAS, stellt KiNAS sein selbstsigniertes Zertifikat nach etwa zwei Minuten automatisch neu aus (abschaltbar unter System → HTTPS-Zertifikat, dort auch „Jetzt anpassen“). Zusätzliche Namen bleiben erhalten, eigene und Let's-Encrypt-Zertifikate werden nie angefasst.
+- Das selbstsignierte Zertifikat enthält jetzt alle IP-Adressen des NAS im Netz (nicht mehr nur eine, beim Router-Betrieb ohne die WAN-Adresse).
+- Let's Encrypt über KeyHelp-DNS: Ist „A-Eintrag auf die LAN-Adresse setzen“ gewählt, folgen die A-Einträge in KeyHelp jetzt automatisch einer neuen LAN-Adresse des NAS (Anzeige unter System → HTTPS-Zertifikat, `kinas-cli acme-dns lan`, Toolbox `zertifikat --keyhelp-lan`).
+- Funktionsprüfung, Protokolle, `kinas-cli zertifikat-ip`, Toolbox (`zertifikat --ip-status|--ip-jetzt|--ip-an|--ip-aus`) und MCP-Werkzeug `kinas_tls`.
+
+**Geändert**
+- „Selbstsigniert erneuern“ schlägt die bisherigen zusätzlichen Namen vor.
+
 ## 4.23.3 – 2026-12-13
 
 **Behoben**
