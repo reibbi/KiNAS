@@ -1,20 +1,20 @@
 {
   "name": "KiNAS",
-  "version": "4.28.5",
+  "version": "4.28.6",
   "channel": "rc1",
-  "tag": "v4.28.5",
-  "date": 1797538501,
-  "notes": "Geändert\n- Medienzentrale: Alle Apps werden in der Sprache der bevorzugten Sprachen eingerichtet; bei Deutsch zusätzlich mit 24-Stunden-Uhr, deutschem Datum und Wochenbeginn Montag. Gesetzt wird das bei der Einrichtung und wenn du die bevorzugten Sprachen änderst – eigene Umstellungen in den Apps bleiben sonst erhalten.\n\nBehoben\n- Medienzentrale: Filmtitel und Beschreibungen kamen in der Filmverwaltung auf Englisch statt in der eingestellten Sprache.",
+  "tag": "v4.28.6",
+  "date": 1797542536,
+  "notes": "Behoben\n- Medienzentrale: Neu geladene Filme und Serien erschienen trotz 4.28.4 nicht in der Mediathek – die neue Version des Mediaservers lehnte die Benachrichtigung ab. Jetzt löst jeder Import ein sofortiges Neueinlesen aus (nach „Übernehmen“ in der Medienzentrale).\n- Medienzentrale: Ist bei den bevorzugten Sprachen nur Deutsch angehakt, werden Filme und Serien ohne deutsche Tonspur jetzt abgelehnt – bisher konnten trotzdem englische Fassungen geladen werden. Mit Deutsch und Englisch bleibt eine englische Fassung erlaubt, bis eine deutsche erscheint.",
   "debian": {},
   "debian2": {
-    "13": "4.28.5"
+    "13": "4.28.6"
   },
   "os_upgrade": {},
   "dist": {
     "13": {
-      "version": "4.28.5",
+      "version": "4.28.6",
       "assets": {
-        "py313-x86_64": "kinas-4.28.5-deb13-py313-x86_64.tar.gz"
+        "py313-x86_64": "kinas-4.28.6-deb13-py313-x86_64.tar.gz"
       }
     }
   }

@@ -3,6 +3,12 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 4.28.6 – 2026-12-17
+
+**Behoben**
+- Medienzentrale: Neu geladene Filme und Serien erschienen trotz 4.28.4 nicht in der Mediathek – die neue Version des Mediaservers lehnte die Benachrichtigung ab. Jetzt löst jeder Import ein sofortiges Neueinlesen aus (nach „Übernehmen“ in der Medienzentrale).
+- Medienzentrale: Ist bei den bevorzugten Sprachen nur Deutsch angehakt, werden Filme und Serien ohne deutsche Tonspur jetzt abgelehnt – bisher konnten trotzdem englische Fassungen geladen werden. Mit Deutsch und Englisch bleibt eine englische Fassung erlaubt, bis eine deutsche erscheint.
+
 ## 4.28.5 – 2026-12-17
 
 **Geändert**
