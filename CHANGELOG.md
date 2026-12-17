@@ -3,6 +3,17 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 4.26.0 – 2026-12-17
+
+**Neu**
+- Konfigurationsdateien des Systems frei bearbeitbar: KiNAS schreibt in `/etc/samba/smb.conf`, `/etc/msmtprc`, den USV-Dateien unter `/etc/nut/`, `/etc/projects`/`/etc/projid`, `/etc/resolv.conf` und `20auto-upgrades` nur noch in einem markierten **KiNAS-Bereich**. Eigene Zeilen außerhalb davon bleiben bei jedem Speichern, Update und jeder Wiederherstellung erhalten und gehen im Konfigurations-Export mit.
+- Samba prüft die eigenen Zeilen mit und nennt sie bei einem Fehler. Ist eine Markierung beschädigt, lässt KiNAS die Datei unverändert und meldet es in der Funktionsprüfung.
+- Übersicht aller Dateien, die KiNAS beschreibt, und wo eigene Einstellungen hingehören: `kinas-cli konfig-dateien`, Toolbox `konfig-dateien`, MCP-Werkzeug `kinas_config_files`.
+
+**Geändert**
+- Docker: eigene Einstellungen in `/etc/docker/daemon.json` bleiben, KiNAS ergänzt nur die Log-Begrenzung, wenn sie fehlt.
+- Zeitserver: von Hand eingetragene `pool`/`server`-Zeilen in `chrony.conf` werden nicht mehr auskommentiert.
+
 ## 4.25.0 – 2026-12-17
 
 **Neu**

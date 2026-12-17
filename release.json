@@ -1,20 +1,20 @@
 {
   "name": "KiNAS",
-  "version": "4.25.0",
+  "version": "4.26.0",
   "channel": "rc1",
-  "tag": "v4.25.0",
-  "date": 1797499077,
-  "notes": "Neu\n- Virtuelle Maschinen: KiNAS zeigt jetzt, ob in einer laufenden VM die Gasttools (QEMU-Gast-Agent) installiert sind – grün „Gasttools installiert“ (im VM-Dialog mit Version), rot „nicht installiert“ samt Anleitung für Linux und Windows. Fehlt einer VM der Kanal für den Gast-Agenten, lässt er sich mit einem Klick nachrüsten.\n- kinas-cli vm-gasttools [--kanal VM], Toolbox vms --gasttools|--kanal, Hinweis in der Funktionsprüfung; das MCP-Werkzeug kinas_vm_list liefert den Zustand mit.",
+  "tag": "v4.26.0",
+  "date": 1797499871,
+  "notes": "Neu\n- Konfigurationsdateien des Systems frei bearbeitbar: KiNAS schreibt in /etc/samba/smb.conf, /etc/msmtprc, den USV-Dateien unter /etc/nut/, /etc/projects//etc/projid, /etc/resolv.conf und 20auto-upgrades nur noch in einem markierten KiNAS-Bereich. Eigene Zeilen außerhalb davon bleiben bei jedem Speichern, Update und jeder Wiederherstellung erhalten und gehen im Konfigurations-Export mit.\n- Samba prüft die eigenen Zeilen mit und nennt sie bei einem Fehler. Ist eine Markierung beschädigt, lässt KiNAS die Datei unverändert und meldet es in der Funktionsprüfung.\n- Übersicht aller Dateien, die KiNAS beschreibt, und wo eigene Einstellungen hingehören: kinas-cli konfig-dateien, Toolbox konfig-dateien, MCP-Werkzeug kinas_config_files.\n\nGeändert\n- Docker: eigene Einstellungen in /etc/docker/daemon.json bleiben, KiNAS ergänzt nur die Log-Begrenzung, wenn sie fehlt.\n- Zeitserver: von Hand eingetragene pool/server-Zeilen in chrony.conf werden nicht mehr auskommentiert.",
   "debian": {},
   "debian2": {
-    "13": "4.25.0"
+    "13": "4.26.0"
   },
   "os_upgrade": {},
   "dist": {
     "13": {
-      "version": "4.25.0",
+      "version": "4.26.0",
       "assets": {
-        "py313-x86_64": "kinas-4.25.0-deb13-py313-x86_64.tar.gz"
+        "py313-x86_64": "kinas-4.26.0-deb13-py313-x86_64.tar.gz"
       }
     }
   }
