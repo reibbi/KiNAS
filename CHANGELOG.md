@@ -3,6 +3,18 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 5.0.0 – 2026-12-17
+
+KiNAS 5 – weiterhin als Release Candidate. Seit 4.0 dazugekommen u.a.: App-Center mit Medienzentrale, Systemsicherung mit Wiederherstellung auf neuer Hardware, Echtzeit-Virenschutz, Partitionen bearbeiten, Schreibschutz für Einhängepunkte, MCP-Server, Remote Monitoring mit Agenten, automatische Docker-Updates je Stack und eine geführte Konsolen-Toolbox.
+
+**Neu**
+- Hilfe: „Erste Schritte“ – vom frischen Server zur ersten Freigabe in acht Schritten, jeweils mit Sprung zur passenden Seite.
+- Hilfe: „Häufige Fragen“ mit Lösungen für typische Probleme (kein Zugang mehr, Zertifikatswarnung, fehlende Platte, App startet nicht, Medien erscheinen nicht, Update hängt, E-Mails kommen nicht an, Speicher knapp, Sicherung).
+
+**Geändert**
+- Hilfe: ausführlichere Erklärungen im App-Center (Installieren, Einstellungen ändern, Protokoll, Update, RAM), bei Docker-Containern und Volumes, im Virenschutz (Quarantäne, Fehlalarm, ausgelassene Läufe) und bei den VM-Speicherorten.
+- Warnhinweis im README und im Installer: „bis zur stabilen Version“ statt „bis Version 5.0“.
+
 ## 4.28.6 – 2026-12-17
 
 **Behoben**
