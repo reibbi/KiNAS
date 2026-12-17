@@ -3,6 +3,14 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 4.27.0 – 2026-12-17
+
+**Neu**
+- App-Center: neues Medien-Paket **Medienzentrale** – mehrere Apps in einem Schritt installiert, fertig eingerichtet und untereinander verbunden; alle Angaben werden bei der Installation eingetragen und lassen sich später unter Einstellungen ändern.
+
+**Geändert**
+- App-Center: Passwortfelder für Zugangsdaten anderer Dienste dürfen leer bleiben und Sonderzeichen enthalten.
+
 ## 4.26.1 – 2026-12-17
 
 **Geändert**

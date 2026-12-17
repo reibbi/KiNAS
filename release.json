@@ -1,20 +1,20 @@
 {
   "name": "KiNAS",
-  "version": "4.26.1",
+  "version": "4.27.0",
   "channel": "rc1",
-  "tag": "v4.26.1",
-  "date": 1797525290,
-  "notes": "Geändert\n- Erstinstallation: apt install ./kinas-installer.deb zeigt den Fortschritt der Installation gleich im selben Fenster bis zum Ende (mit der Adresse der Weboberfläche) – kinas-install --folgen ist nicht mehr nötig. Wird das Fenster geschlossen, läuft die Installation trotzdem weiter.\n\nBehoben\n- apt meldete bei jedem Lauf „Datei »20auto-upgrades.kinas-orig« … wird ignoriert“: Die Sicherung der ursprünglichen Datei liegt jetzt außerhalb von /etc/apt/apt.conf.d (unter /var/lib/kinas/orig/), eine vorhandene wird beim Update verschoben.\n- „KiNAS-Updates: GitHub nicht erreichbar“ blieb in der Funktionsprüfung und auf dem Dashboard stehen, obwohl „Jetzt prüfen“ unter Updates wieder alles in Ordnung meldete: Beide nutzen jetzt dieselbe Prüfung, jede Update-Prüfung gleicht Funktionsprüfung und Warnung sofort ab.\n- Nach einem Neustart (Netz noch nicht bereit) wird ein kurzer Ausfall nicht mehr gemeldet: KiNAS versucht es nach 10 Minuten erneut und warnt erst, wenn GitHub 30 Minuten lang nicht erreichbar ist.",
+  "tag": "v4.27.0",
+  "date": 1797527782,
+  "notes": "Neu\n- App-Center: neues Medien-Paket Medienzentrale – mehrere Apps in einem Schritt installiert, fertig eingerichtet und untereinander verbunden; alle Angaben werden bei der Installation eingetragen und lassen sich später unter Einstellungen ändern.\n\nGeändert\n- App-Center: Passwortfelder für Zugangsdaten anderer Dienste dürfen leer bleiben und Sonderzeichen enthalten.",
   "debian": {},
   "debian2": {
-    "13": "4.26.1"
+    "13": "4.27.0"
   },
   "os_upgrade": {},
   "dist": {
     "13": {
-      "version": "4.26.1",
+      "version": "4.27.0",
       "assets": {
-        "py313-x86_64": "kinas-4.26.1-deb13-py313-x86_64.tar.gz"
+        "py313-x86_64": "kinas-4.27.0-deb13-py313-x86_64.tar.gz"
       }
     }
   }
