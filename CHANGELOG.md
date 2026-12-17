@@ -3,6 +3,18 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 4.28.0 – 2026-12-17
+
+**Neu**
+- Medienzentrale: Qualitätsstufen, Höchstgröße je Auflösung und bevorzugte Sprachen werden bei der Installation per Häkchen und Auswahl festgelegt und lassen sich später unter Einstellungen ändern; bei gleicher Qualität gewinnt die kleinere Datei.
+
+**Geändert**
+- App-Center: Einstellungen können jetzt auch als Häkchen-Liste angeboten werden.
+- Apps und eigene Stacks: Ports werden vor dem Speichern immer auf Belegung geprüft – auch beim späteren Ändern, gegen gestoppte Container und doppelte Einträge; die Meldung schlägt einen freien Port vor, neue Installationen bekommen belegte Standard-Ports gleich durch freie ersetzt.
+
+**Behoben**
+- Überwachung: Ein Zeitplan, der gerade erst eingeschaltet oder geändert wurde, wird nicht mehr als „nicht ausgeführt“ oder „seit über einer Woche keine Sicherung“ gemeldet – gezählt wird erst ab dem Einschalten (Aufgaben, TRIM/SMART, Sicherungen, VM-Zeitpläne, Virenscans).
+
 ## 4.27.0 – 2026-12-17
 
 **Neu**
