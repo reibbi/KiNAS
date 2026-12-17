@@ -1,20 +1,20 @@
 {
   "name": "KiNAS",
-  "version": "4.28.0",
+  "version": "4.28.1",
   "channel": "rc1",
-  "tag": "v4.28.0",
-  "date": 1797531543,
-  "notes": "Neu\n- Medienzentrale: Qualitätsstufen, Höchstgröße je Auflösung und bevorzugte Sprachen werden bei der Installation per Häkchen und Auswahl festgelegt und lassen sich später unter Einstellungen ändern; bei gleicher Qualität gewinnt die kleinere Datei.\n\nGeändert\n- App-Center: Einstellungen können jetzt auch als Häkchen-Liste angeboten werden.\n- Apps und eigene Stacks: Ports werden vor dem Speichern immer auf Belegung geprüft – auch beim späteren Ändern, gegen gestoppte Container und doppelte Einträge; die Meldung schlägt einen freien Port vor, neue Installationen bekommen belegte Standard-Ports gleich durch freie ersetzt.\n\nBehoben\n- Überwachung: Ein Zeitplan, der gerade erst eingeschaltet oder geändert wurde, wird nicht mehr als „nicht ausgeführt“ oder „seit über einer Woche keine Sicherung“ gemeldet – gezählt wird erst ab dem Einschalten (Aufgaben, TRIM/SMART, Sicherungen, VM-Zeitpläne, Virenscans).",
+  "tag": "v4.28.1",
+  "date": 1797532525,
+  "notes": "Geändert\n- App-Center: Einstellungen umfangreicher Apps sind in Abschnitte gegliedert (z.B. Ports, Anmeldung, Qualitäten, Anbieter); Größenangaben werden als Zahl eingegeben.",
   "debian": {},
   "debian2": {
-    "13": "4.28.0"
+    "13": "4.28.1"
   },
   "os_upgrade": {},
   "dist": {
     "13": {
-      "version": "4.28.0",
+      "version": "4.28.1",
       "assets": {
-        "py313-x86_64": "kinas-4.28.0-deb13-py313-x86_64.tar.gz"
+        "py313-x86_64": "kinas-4.28.1-deb13-py313-x86_64.tar.gz"
       }
     }
   }
