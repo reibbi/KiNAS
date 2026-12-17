@@ -3,11 +3,19 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 4.28.5 – 2026-12-17
+
+**Geändert**
+- Medienzentrale: Alle Apps werden in der Sprache der bevorzugten Sprachen eingerichtet; bei Deutsch zusätzlich mit 24-Stunden-Uhr, deutschem Datum und Wochenbeginn Montag. Gesetzt wird das bei der Einrichtung und wenn du die bevorzugten Sprachen änderst – eigene Umstellungen in den Apps bleiben sonst erhalten.
+
+**Behoben**
+- Medienzentrale: Filmtitel und Beschreibungen kamen in der Filmverwaltung auf Englisch statt in der eingestellten Sprache.
+
 ## 4.28.4 – 2026-12-17
 
 **Geändert**
 - Docker: Zeitpunkt und „alte Images löschen“ der automatischen Aktualisierung stellst du wieder je Stack ein – direkt in der Liste (antippen unter dem Schalter); der gemeinsame Knopf „Auto-Update“ entfällt. Das Fenster „Aktualisieren“ hat nur noch „Jetzt starten“.
-- Medienzentrale: neues Feld „Servername in Jellyfin“ (vorbelegt mit dem Namen des NAS).
+- Medienzentrale: neues Feld für den Servernamen des Mediaservers (vorbelegt mit dem Namen des NAS).
 
 **Behoben**
 - Medienzentrale: Fertig geladene Filme und Serien erscheinen sofort in der Mediathek und spätestens eine Minute später als verfügbar in der Wunschliste – bisher erst nach dem nächsten Bibliotheks-Scan, oft Stunden später.

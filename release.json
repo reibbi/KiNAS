@@ -1,20 +1,20 @@
 {
   "name": "KiNAS",
-  "version": "4.28.4",
+  "version": "4.28.5",
   "channel": "rc1",
-  "tag": "v4.28.4",
-  "date": 1797538106,
-  "notes": "Geändert\n- Docker: Zeitpunkt und „alte Images löschen“ der automatischen Aktualisierung stellst du wieder je Stack ein – direkt in der Liste (antippen unter dem Schalter); der gemeinsame Knopf „Auto-Update“ entfällt. Das Fenster „Aktualisieren“ hat nur noch „Jetzt starten“.\n- Medienzentrale: neues Feld „Servername in Jellyfin“ (vorbelegt mit dem Namen des NAS).\n\nBehoben\n- Medienzentrale: Fertig geladene Filme und Serien erscheinen sofort in der Mediathek und spätestens eine Minute später als verfügbar in der Wunschliste – bisher erst nach dem nächsten Bibliotheks-Scan, oft Stunden später.\n- Medienzentrale: Der Mediaserver hieß nach einer Kennung des Containers (z.B. „6f3b…“).",
+  "tag": "v4.28.5",
+  "date": 1797538501,
+  "notes": "Geändert\n- Medienzentrale: Alle Apps werden in der Sprache der bevorzugten Sprachen eingerichtet; bei Deutsch zusätzlich mit 24-Stunden-Uhr, deutschem Datum und Wochenbeginn Montag. Gesetzt wird das bei der Einrichtung und wenn du die bevorzugten Sprachen änderst – eigene Umstellungen in den Apps bleiben sonst erhalten.\n\nBehoben\n- Medienzentrale: Filmtitel und Beschreibungen kamen in der Filmverwaltung auf Englisch statt in der eingestellten Sprache.",
   "debian": {},
   "debian2": {
-    "13": "4.28.4"
+    "13": "4.28.5"
   },
   "os_upgrade": {},
   "dist": {
     "13": {
-      "version": "4.28.4",
+      "version": "4.28.5",
       "assets": {
-        "py313-x86_64": "kinas-4.28.4-deb13-py313-x86_64.tar.gz"
+        "py313-x86_64": "kinas-4.28.5-deb13-py313-x86_64.tar.gz"
       }
     }
   }
