@@ -1,20 +1,20 @@
 {
   "name": "KiNAS",
-  "version": "4.24.0",
+  "version": "4.25.0",
   "channel": "rc1",
-  "tag": "v4.24.0",
-  "date": 1797498315,
-  "notes": "Neu\n- HTTPS-Zertifikat: Ändert sich die IP-Adresse des NAS, stellt KiNAS sein selbstsigniertes Zertifikat nach etwa zwei Minuten automatisch neu aus (abschaltbar unter System → HTTPS-Zertifikat, dort auch „Jetzt anpassen“). Zusätzliche Namen bleiben erhalten, eigene und Let's-Encrypt-Zertifikate werden nie angefasst.\n- Das selbstsignierte Zertifikat enthält jetzt alle IP-Adressen des NAS im Netz (nicht mehr nur eine, beim Router-Betrieb ohne die WAN-Adresse).\n- Let's Encrypt über KeyHelp-DNS: Ist „A-Eintrag auf die LAN-Adresse setzen“ gewählt, folgen die A-Einträge in KeyHelp jetzt automatisch einer neuen LAN-Adresse des NAS (Anzeige unter System → HTTPS-Zertifikat, kinas-cli acme-dns lan, Toolbox zertifikat --keyhelp-lan).\n- Funktionsprüfung, Protokolle, kinas-cli zertifikat-ip, Toolbox (zertifikat --ip-status|--ip-jetzt|--ip-an|--ip-aus) und MCP-Werkzeug kinas_tls.\n\nGeändert\n- „Selbstsigniert erneuern“ schlägt die bisherigen zusätzlichen Namen vor.",
+  "tag": "v4.25.0",
+  "date": 1797499077,
+  "notes": "Neu\n- Virtuelle Maschinen: KiNAS zeigt jetzt, ob in einer laufenden VM die Gasttools (QEMU-Gast-Agent) installiert sind – grün „Gasttools installiert“ (im VM-Dialog mit Version), rot „nicht installiert“ samt Anleitung für Linux und Windows. Fehlt einer VM der Kanal für den Gast-Agenten, lässt er sich mit einem Klick nachrüsten.\n- kinas-cli vm-gasttools [--kanal VM], Toolbox vms --gasttools|--kanal, Hinweis in der Funktionsprüfung; das MCP-Werkzeug kinas_vm_list liefert den Zustand mit.",
   "debian": {},
   "debian2": {
-    "13": "4.24.0"
+    "13": "4.25.0"
   },
   "os_upgrade": {},
   "dist": {
     "13": {
-      "version": "4.24.0",
+      "version": "4.25.0",
       "assets": {
-        "py313-x86_64": "kinas-4.24.0-deb13-py313-x86_64.tar.gz"
+        "py313-x86_64": "kinas-4.25.0-deb13-py313-x86_64.tar.gz"
       }
     }
   }

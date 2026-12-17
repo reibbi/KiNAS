@@ -3,6 +3,12 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 4.25.0 – 2026-12-17
+
+**Neu**
+- Virtuelle Maschinen: KiNAS zeigt jetzt, ob in einer laufenden VM die Gasttools (QEMU-Gast-Agent) installiert sind – grün „Gasttools installiert“ (im VM-Dialog mit Version), rot „nicht installiert“ samt Anleitung für Linux und Windows. Fehlt einer VM der Kanal für den Gast-Agenten, lässt er sich mit einem Klick nachrüsten.
+- `kinas-cli vm-gasttools [--kanal VM]`, Toolbox `vms --gasttools|--kanal`, Hinweis in der Funktionsprüfung; das MCP-Werkzeug `kinas_vm_list` liefert den Zustand mit.
+
 ## 4.24.0 – 2026-12-17
 
 **Neu**
