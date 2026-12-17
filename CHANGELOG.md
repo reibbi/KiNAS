@@ -3,6 +3,14 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 4.28.2 – 2026-12-17
+
+**Geändert**
+- Medienzentrale: Die mitgelieferten Standard-Qualitätsprofile werden entfernt, es bleiben nur die gewählten Stufen; abgewählte Stufen verschwinden ebenfalls, betroffene Filme und Serien wechseln auf die Vorgabe-Stufe. Bestehende Installationen: einmal unter App-Center → Medienzentrale → Einstellungen „Übernehmen“.
+
+**Behoben**
+- Apps und Docker-Stacks: Hilfs-Container, die nur einmal laufen und sich ohne Fehler beenden, zählen nicht mehr als „läuft nicht“ (Anzeige „läuft“ statt z.B. 6/8); sie stehen als „fertig“ in der Liste, ein mit Fehler beendeter Helfer bleibt sichtbar.
+
 ## 4.28.1 – 2026-12-17
 
 **Geändert**

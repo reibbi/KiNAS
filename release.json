@@ -1,20 +1,20 @@
 {
   "name": "KiNAS",
-  "version": "4.28.1",
+  "version": "4.28.2",
   "channel": "rc1",
-  "tag": "v4.28.1",
-  "date": 1797532525,
-  "notes": "Geändert\n- App-Center: Einstellungen umfangreicher Apps sind in Abschnitte gegliedert (z.B. Ports, Anmeldung, Qualitäten, Anbieter); Größenangaben werden als Zahl eingegeben.",
+  "tag": "v4.28.2",
+  "date": 1797535181,
+  "notes": "Geändert\n- Medienzentrale: Die mitgelieferten Standard-Qualitätsprofile werden entfernt, es bleiben nur die gewählten Stufen; abgewählte Stufen verschwinden ebenfalls, betroffene Filme und Serien wechseln auf die Vorgabe-Stufe. Bestehende Installationen: einmal unter App-Center → Medienzentrale → Einstellungen „Übernehmen“.\n\nBehoben\n- Apps und Docker-Stacks: Hilfs-Container, die nur einmal laufen und sich ohne Fehler beenden, zählen nicht mehr als „läuft nicht“ (Anzeige „läuft“ statt z.B. 6/8); sie stehen als „fertig“ in der Liste, ein mit Fehler beendeter Helfer bleibt sichtbar.",
   "debian": {},
   "debian2": {
-    "13": "4.28.1"
+    "13": "4.28.2"
   },
   "os_upgrade": {},
   "dist": {
     "13": {
-      "version": "4.28.1",
+      "version": "4.28.2",
       "assets": {
-        "py313-x86_64": "kinas-4.28.1-deb13-py313-x86_64.tar.gz"
+        "py313-x86_64": "kinas-4.28.2-deb13-py313-x86_64.tar.gz"
       }
     }
   }
