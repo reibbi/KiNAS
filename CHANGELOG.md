@@ -3,11 +3,16 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 5.0.3 – 2026-12-19
+
+**Neu**
+- Docker → Stacks, Spalte „Automatik“: Auswahl „Nach Neustart“ je Stack – aus, letzter Zustand (startet nur, wenn der Stack vor dem Neustart lief) oder immer starten. Gilt sofort, ohne die Container neu zu starten. Einmal-Helfer bleiben unberührt. Auch in Toolbox und Befehlszeile (`docker-autostart`).
+
 ## 5.0.2 – 2026-12-19
 
 **Behoben**
 - Medienzentrale: Wird im App-Center der Usenet-Anbieter oder ein Indexer gegen einen anderen getauscht (oder das Feld geleert), entfernt „Übernehmen“ jetzt den bisherigen Eintrag. Vorher blieb der alte zusätzlich aktiv. Von Hand angelegte Anbieter und Indexer bleiben unberührt.
-- Medienzentrale: Fehlt der Jellyfin-API-Schlüssel in Seerr oder wird er abgelehnt, trägt KiNAS beim Übernehmen einen gültigen ein. Vorher erkannte Seerr neue Filme und Serien dann nicht als verfügbar.
+- Medienzentrale: Fehlt der Anfrage-App der API-Schlüssel des Medienservers oder wird er abgelehnt, trägt KiNAS beim Übernehmen einen gültigen ein. Vorher wurden neue Filme und Serien dort nicht als verfügbar erkannt.
 
 ## 5.0.1 – 2026-12-19
 
