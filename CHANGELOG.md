@@ -3,6 +3,11 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 5.0.4 – 2026-12-19
+
+**Geändert**
+- Die Vorabversion trägt jetzt ihre Nummer (diese Version: „RC4“) – in Seitenleiste, Dashboard, Toolbox, Installer und Release-Titel.
+
 ## 5.0.3 – 2026-12-19
 
 **Neu**

@@ -1,20 +1,20 @@
 {
   "name": "KiNAS",
-  "version": "5.0.3",
-  "channel": "rc2",
-  "tag": "v5.0.3",
-  "date": 1797692531,
-  "notes": "Neu\n- Docker → Stacks, Spalte „Automatik“: Auswahl „Nach Neustart“ je Stack – aus, letzter Zustand (startet nur, wenn der Stack vor dem Neustart lief) oder immer starten. Gilt sofort, ohne die Container neu zu starten. Einmal-Helfer bleiben unberührt. Auch in Toolbox und Befehlszeile (docker-autostart).",
+  "version": "5.0.4",
+  "channel": "rc4",
+  "tag": "v5.0.4",
+  "date": 1797692928,
+  "notes": "Geändert\n- Die Vorabversion trägt jetzt ihre Nummer (diese Version: „RC4“) – in Seitenleiste, Dashboard, Toolbox, Installer und Release-Titel.",
   "debian": {},
   "debian2": {
-    "13": "5.0.3"
+    "13": "5.0.4"
   },
   "os_upgrade": {},
   "dist": {
     "13": {
-      "version": "5.0.3",
+      "version": "5.0.4",
       "assets": {
-        "py313-x86_64": "kinas-5.0.3-deb13-py313-x86_64.tar.gz"
+        "py313-x86_64": "kinas-5.0.4-deb13-py313-x86_64.tar.gz"
       }
     }
   }
