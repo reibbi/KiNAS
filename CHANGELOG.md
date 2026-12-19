@@ -3,6 +3,14 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 5.0.1 – 2026-12-19
+
+**Neu**
+- Updates → Automatik: Neustart nach Updates automatisch erlauben, mit Zeitfenster (z.B. 02:00–05:00). Der Server startet nur neu, wenn es wirklich nötig ist (z.B. neuer Kernel) und gerade keine Sicherung, kein RAID-Wiederaufbau, kein Update und kein Upload läuft. Laufende VMs werden vorher sauber heruntergefahren, höchstens ein automatischer Neustart pro Tag.
+
+**Geändert**
+- Ist der automatische Neustart an, meldet die Überwachung einen anstehenden Neustart nicht mehr als Warnung – nur noch, wenn er im Zeitfenster nicht möglich war oder danach weiterhin einer nötig ist.
+
 ## 5.0.0 – 2026-12-17
 
 KiNAS 5 – weiterhin als Release Candidate. Seit 4.0 dazugekommen u.a.: App-Center mit Medienzentrale, Systemsicherung mit Wiederherstellung auf neuer Hardware, Echtzeit-Virenschutz, Partitionen bearbeiten, Schreibschutz für Einhängepunkte, MCP-Server, Remote Monitoring mit Agenten, automatische Docker-Updates je Stack und eine geführte Konsolen-Toolbox.

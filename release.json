@@ -1,20 +1,20 @@
 {
   "name": "KiNAS",
-  "version": "5.0.0",
+  "version": "5.0.1",
   "channel": "rc2",
-  "tag": "v5.0.0",
-  "date": 1797545065,
-  "notes": "KiNAS 5 – weiterhin als Release Candidate. Seit 4.0 dazugekommen u.a.: App-Center mit Medienzentrale, Systemsicherung mit Wiederherstellung auf neuer Hardware, Echtzeit-Virenschutz, Partitionen bearbeiten, Schreibschutz für Einhängepunkte, MCP-Server, Remote Monitoring mit Agenten, automatische Docker-Updates je Stack und eine geführte Konsolen-Toolbox.\n\nNeu\n- Hilfe: „Erste Schritte“ – vom frischen Server zur ersten Freigabe in acht Schritten, jeweils mit Sprung zur passenden Seite.\n- Hilfe: „Häufige Fragen“ mit Lösungen für typische Probleme (kein Zugang mehr, Zertifikatswarnung, fehlende Platte, App startet nicht, Medien erscheinen nicht, Update hängt, E-Mails kommen nicht an, Speicher knapp, Sicherung).\n\nGeändert\n- Hilfe: ausführlichere Erklärungen im App-Center (Installieren, Einstellungen ändern, Protokoll, Update, RAM), bei Docker-Containern und Volumes, im Virenschutz (Quarantäne, Fehlalarm, ausgelassene Läufe) und bei den VM-Speicherorten.\n- Warnhinweis im README und im Installer: „bis zur stabilen Version“ statt „bis Version 5.0“.",
+  "tag": "v5.0.1",
+  "date": 1797665313,
+  "notes": "Neu\n- Updates → Automatik: Neustart nach Updates automatisch erlauben, mit Zeitfenster (z.B. 02:00–05:00). Der Server startet nur neu, wenn es wirklich nötig ist (z.B. neuer Kernel) und gerade keine Sicherung, kein RAID-Wiederaufbau, kein Update und kein Upload läuft. Laufende VMs werden vorher sauber heruntergefahren, höchstens ein automatischer Neustart pro Tag.\n\nGeändert\n- Ist der automatische Neustart an, meldet die Überwachung einen anstehenden Neustart nicht mehr als Warnung – nur noch, wenn er im Zeitfenster nicht möglich war oder danach weiterhin einer nötig ist.",
   "debian": {},
   "debian2": {
-    "13": "5.0.0"
+    "13": "5.0.1"
   },
   "os_upgrade": {},
   "dist": {
     "13": {
-      "version": "5.0.0",
+      "version": "5.0.1",
       "assets": {
-        "py313-x86_64": "kinas-5.0.0-deb13-py313-x86_64.tar.gz"
+        "py313-x86_64": "kinas-5.0.1-deb13-py313-x86_64.tar.gz"
       }
     }
   }
