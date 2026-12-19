@@ -1,20 +1,20 @@
 {
   "name": "KiNAS",
-  "version": "5.0.1",
+  "version": "5.0.2",
   "channel": "rc2",
-  "tag": "v5.0.1",
-  "date": 1797665313,
-  "notes": "Neu\n- Updates → Automatik: Neustart nach Updates automatisch erlauben, mit Zeitfenster (z.B. 02:00–05:00). Der Server startet nur neu, wenn es wirklich nötig ist (z.B. neuer Kernel) und gerade keine Sicherung, kein RAID-Wiederaufbau, kein Update und kein Upload läuft. Laufende VMs werden vorher sauber heruntergefahren, höchstens ein automatischer Neustart pro Tag.\n\nGeändert\n- Ist der automatische Neustart an, meldet die Überwachung einen anstehenden Neustart nicht mehr als Warnung – nur noch, wenn er im Zeitfenster nicht möglich war oder danach weiterhin einer nötig ist.",
+  "tag": "v5.0.2",
+  "date": 1797686196,
+  "notes": "Behoben\n- Medienzentrale: Wird im App-Center der Usenet-Anbieter oder ein Indexer gegen einen anderen getauscht (oder das Feld geleert), entfernt „Übernehmen“ jetzt den bisherigen Eintrag. Vorher blieb der alte zusätzlich aktiv. Von Hand angelegte Anbieter und Indexer bleiben unberührt.\n- Medienzentrale: Fehlt der Jellyfin-API-Schlüssel in Seerr oder wird er abgelehnt, trägt KiNAS beim Übernehmen einen gültigen ein. Vorher erkannte Seerr neue Filme und Serien dann nicht als verfügbar.",
   "debian": {},
   "debian2": {
-    "13": "5.0.1"
+    "13": "5.0.2"
   },
   "os_upgrade": {},
   "dist": {
     "13": {
-      "version": "5.0.1",
+      "version": "5.0.2",
       "assets": {
-        "py313-x86_64": "kinas-5.0.1-deb13-py313-x86_64.tar.gz"
+        "py313-x86_64": "kinas-5.0.2-deb13-py313-x86_64.tar.gz"
       }
     }
   }

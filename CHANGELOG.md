@@ -3,6 +3,12 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 5.0.2 – 2026-12-19
+
+**Behoben**
+- Medienzentrale: Wird im App-Center der Usenet-Anbieter oder ein Indexer gegen einen anderen getauscht (oder das Feld geleert), entfernt „Übernehmen“ jetzt den bisherigen Eintrag. Vorher blieb der alte zusätzlich aktiv. Von Hand angelegte Anbieter und Indexer bleiben unberührt.
+- Medienzentrale: Fehlt der Jellyfin-API-Schlüssel in Seerr oder wird er abgelehnt, trägt KiNAS beim Übernehmen einen gültigen ein. Vorher erkannte Seerr neue Filme und Serien dann nicht als verfügbar.
+
 ## 5.0.1 – 2026-12-19
 
 **Neu**
