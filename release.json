@@ -1,20 +1,20 @@
 {
   "name": "KiNAS",
-  "version": "5.0.4",
-  "channel": "rc4",
-  "tag": "v5.0.4",
-  "date": 1797692928,
-  "notes": "Geändert\n- Die Vorabversion trägt jetzt ihre Nummer (diese Version: „RC4“) – in Seitenleiste, Dashboard, Toolbox, Installer und Release-Titel.",
+  "version": "5.0.5",
+  "channel": "rc5",
+  "tag": "v5.0.5",
+  "date": 1798065093,
+  "notes": "Geändert\n- Installation noch einfacher: Der Installer wird mit wget geladen, das zu den Debian-Standard-Systemwerkzeugen gehört – ein vorheriges apt install curl entfällt.\n- Vorabversion „RC5“.",
   "debian": {},
   "debian2": {
-    "13": "5.0.4"
+    "13": "5.0.5"
   },
   "os_upgrade": {},
   "dist": {
     "13": {
-      "version": "5.0.4",
+      "version": "5.0.5",
       "assets": {
-        "py313-x86_64": "kinas-5.0.4-deb13-py313-x86_64.tar.gz"
+        "py313-x86_64": "kinas-5.0.5-deb13-py313-x86_64.tar.gz"
       }
     }
   }

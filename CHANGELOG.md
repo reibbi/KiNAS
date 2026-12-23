@@ -3,6 +3,12 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 5.0.5 – 2026-12-23
+
+**Geändert**
+- Installation noch einfacher: Der Installer wird mit `wget` geladen, das zu den Debian-Standard-Systemwerkzeugen gehört – ein vorheriges `apt install curl` entfällt.
+- Vorabversion „RC5“.
+
 ## 5.0.4 – 2026-12-19
 
 **Geändert**
