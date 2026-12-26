@@ -1,20 +1,20 @@
 {
   "name": "KiNAS",
-  "version": "5.0.5",
-  "channel": "rc5",
-  "tag": "v5.0.5",
-  "date": 1798065093,
-  "notes": "Geändert\n- Installation noch einfacher: Der Installer wird mit wget geladen, das zu den Debian-Standard-Systemwerkzeugen gehört – ein vorheriges apt install curl entfällt.\n- Vorabversion „RC5“.",
+  "version": "5.1.0",
+  "channel": "rc6",
+  "tag": "v5.1.0",
+  "date": 1798309735,
+  "notes": "Neu\n- Virtuelle Maschinen: Knopf „VM importieren“ – übernimmt Plattendateien (qcow2, raw, img), VMware/VirtualBox/Hyper-V (vmdk, vdi, vhd, vhdx, ova, ovf), libvirt-XML und Proxmox-Sicherungen (.vma, auch gepackt). Datei auf dem Server wählen oder hochladen, erkannte Werte anpassen, danach öffnen sich die Einstellungen der neuen VM. Das Original bleibt unverändert. Noch nicht umfassend getestet, bitte zuerst mit einer unwichtigen VM probieren.\n- Virtuelle Maschinen: Name direkt in den Einstellungen ändern (ausgeschaltet, ohne Snapshots) – auf Wunsch werden die Plattendateien mit umbenannt, Zeitpläne ziehen mit um. Ebenfalls noch in Erprobung, vorher sichern.\n- Terminal-Fenster oben rechts: bleibt beim Wechseln der Seiten offen, lässt sich verschieben, vergrößern und einklappen.\n- Docker: Protokolle von Stacks und Containern laufen jetzt live mit – mit Pause, Filter und automatischem Weiterlesen nach einem Neustart des Containers.\n- Dateisysteme: Alias-Pfade je Einhängepunkt, auch gleich beim Einhängen. Wird ein Alias gelöscht, stellt KiNAS ihn wieder her, die Daten bleiben unberührt.\n- Dateimanager zeigt eingehängte Datenträger automatisch an, auch außerhalb von /srv.\n\nGeändert\n- Dateisysteme: Einhängeoptionen wie „nur lesen“ stehen jetzt als Abzeichen in der Liste, unerwarteter Schreibschutz wird rot angezeigt. Ist eine ganze Platte ohne Partitionen formatiert, zeigt die aufgeklappte Ansicht auch dafür den Balken.\n- Netzwerk: Beim Verlassen der Seite kommt eine Warnung, wenn Änderungen (z.B. eine neue Bridge) noch nicht angewendet oder bestätigt sind.\n- System → „Name & Zertifikat“: Hostname, Name im Netzwerk, HTTPS-Zertifikat und Systeminfo stehen jetzt gemeinsam in einem Reiter.\n- Zertifikatswechsel: KiNAS meldet vorher den Browser-Helfer ab und sagt, dass der Browser einmal nachfragt.\n- Vorabversion „RC6“.",
   "debian": {},
   "debian2": {
-    "13": "5.0.5"
+    "13": "5.1.0"
   },
   "os_upgrade": {},
   "dist": {
     "13": {
-      "version": "5.0.5",
+      "version": "5.1.0",
       "assets": {
-        "py313-x86_64": "kinas-5.0.5-deb13-py313-x86_64.tar.gz"
+        "py313-x86_64": "kinas-5.1.0-deb13-py313-x86_64.tar.gz"
       }
     }
   }

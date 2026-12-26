@@ -3,6 +3,23 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 5.1.0 – 2026-12-26
+
+**Neu**
+- Virtuelle Maschinen: Knopf „VM importieren“ – übernimmt Plattendateien (qcow2, raw, img), VMware/VirtualBox/Hyper-V (vmdk, vdi, vhd, vhdx, ova, ovf), libvirt-XML und Proxmox-Sicherungen (.vma, auch gepackt). Datei auf dem Server wählen oder hochladen, erkannte Werte anpassen, danach öffnen sich die Einstellungen der neuen VM. Das Original bleibt unverändert. Noch nicht umfassend getestet, bitte zuerst mit einer unwichtigen VM probieren.
+- Virtuelle Maschinen: Name direkt in den Einstellungen ändern (ausgeschaltet, ohne Snapshots) – auf Wunsch werden die Plattendateien mit umbenannt, Zeitpläne ziehen mit um. Ebenfalls noch in Erprobung, vorher sichern.
+- Terminal-Fenster oben rechts: bleibt beim Wechseln der Seiten offen, lässt sich verschieben, vergrößern und einklappen.
+- Docker: Protokolle von Stacks und Containern laufen jetzt live mit – mit Pause, Filter und automatischem Weiterlesen nach einem Neustart des Containers.
+- Dateisysteme: Alias-Pfade je Einhängepunkt, auch gleich beim Einhängen. Wird ein Alias gelöscht, stellt KiNAS ihn wieder her, die Daten bleiben unberührt.
+- Dateimanager zeigt eingehängte Datenträger automatisch an, auch außerhalb von /srv.
+
+**Geändert**
+- Dateisysteme: Einhängeoptionen wie „nur lesen“ stehen jetzt als Abzeichen in der Liste, unerwarteter Schreibschutz wird rot angezeigt. Ist eine ganze Platte ohne Partitionen formatiert, zeigt die aufgeklappte Ansicht auch dafür den Balken.
+- Netzwerk: Beim Verlassen der Seite kommt eine Warnung, wenn Änderungen (z.B. eine neue Bridge) noch nicht angewendet oder bestätigt sind.
+- System → „Name & Zertifikat“: Hostname, Name im Netzwerk, HTTPS-Zertifikat und Systeminfo stehen jetzt gemeinsam in einem Reiter.
+- Zertifikatswechsel: KiNAS meldet vorher den Browser-Helfer ab und sagt, dass der Browser einmal nachfragt.
+- Vorabversion „RC6“.
+
 ## 5.0.5 – 2026-12-23
 
 **Geändert**
