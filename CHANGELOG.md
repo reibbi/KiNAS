@@ -3,6 +3,25 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 5.2.0 – 2026-12-26
+
+**Neu**
+- Docker: Die Konfig-Sicherung nimmt jetzt auch eingebundene Ordner, Volumes und Datenbanken mit. Je Stack wählbar, mit Einstufung (nötig, sinnvoll, Nutzdaten), Größe und einer Ampel, ob der Stack damit wieder laufen würde. Bereits eingerichtete Stacks bitte einmal ansehen.
+- Docker: „Prüfen“ testet einen gesicherten Stand, ohne den laufenden Stack anzufassen.
+- App-Center: Läuft eine App schon als eigener Stack, lässt sie sich übernehmen. Es wird nur verknüpft, nichts wird verändert oder neu gestartet.
+- App-Center: PiGallery2 (schlanke Fotogalerie auf vorhandenen Ordnern).
+- GitLab wird nur noch schrittweise entlang des offiziellen Upgrade-Pfads aktualisiert, mit Sicherung vorher. Noch nicht mit einer großen Installation getestet.
+- Eigene CA für das HTTPS-Zertifikat: Das CA-Zertifikat einmal auf den Geräten importieren, danach warnt der Browser auch bei neuem Namen oder neuer IP-Adresse nicht mehr.
+- Virtuelle Maschinen: Je Datenträger eine Grafik mit Belegung, möglichem Wachstum, freiem Platz und Überbuchung.
+- Dateisysteme: Alias-Pfade auch in den Einhängeoptionen.
+
+**Geändert**
+- Docker: Beim Wiederherstellen werden die Container gestoppt, der jetzige Stand gesichert, alles zurückgespielt und der Stack wieder gestartet. Archive sind nur noch für root lesbar.
+- GitLab im App-Center hat eine feste Version statt „latest“.
+
+**Behoben**
+- Nach einem neuen Zertifikat, Namen oder einer neuen IP-Adresse konnte der Browser ausgesperrt sein. Die Hinweisseite bietet jetzt „Verbindung neu aufbauen“ an.
+
 ## 5.1.1 – 2026-12-26
 
 **Neu**

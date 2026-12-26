@@ -1,20 +1,20 @@
 {
   "name": "KiNAS",
-  "version": "5.1.1",
-  "channel": "rc7",
-  "tag": "v5.1.1",
-  "date": 1798311076,
-  "notes": "Neu\n- Projekt-Quotas: Vorhandene Begrenzungen auf einer Platte (z.B. aus einem anderen Server) werden beim Einhängen eingelesen. Für bereits eingehängte Platten gibt es auf der Seite Projekt-Quotas den Knopf „Einlesen“.\n- Das Abzeichen „Quota“ bei den Dateisystemen führt direkt zur Seite Projekt-Quotas.\n\nBehoben\n- Die Seite Dateisysteme blieb in 5.1.0 bei „Lade …“ stehen.\n- Projekt-Quotas ließen sich auf ext4 nicht für Ordner anlegen, in denen schon Dateien lagen.\n- Auf XFS galt eine Projekt-Quota nicht, wenn der Ordnername ein Leerzeichen enthielt. Solche Begrenzungen bitte einmal löschen und neu anlegen.\n- Neue Projekt-Quotas verwenden keine Nummer mehr, die auf der Platte schon vergeben ist.",
+  "version": "5.2.0",
+  "channel": "rc8",
+  "tag": "v5.2.0",
+  "date": 1798312338,
+  "notes": "Neu\n- Docker: Die Konfig-Sicherung nimmt jetzt auch eingebundene Ordner, Volumes und Datenbanken mit. Je Stack wählbar, mit Einstufung (nötig, sinnvoll, Nutzdaten), Größe und einer Ampel, ob der Stack damit wieder laufen würde. Bereits eingerichtete Stacks bitte einmal ansehen.\n- Docker: „Prüfen“ testet einen gesicherten Stand, ohne den laufenden Stack anzufassen.\n- App-Center: Läuft eine App schon als eigener Stack, lässt sie sich übernehmen. Es wird nur verknüpft, nichts wird verändert oder neu gestartet.\n- App-Center: PiGallery2 (schlanke Fotogalerie auf vorhandenen Ordnern).\n- GitLab wird nur noch schrittweise entlang des offiziellen Upgrade-Pfads aktualisiert, mit Sicherung vorher. Noch nicht mit einer großen Installation getestet.\n- Eigene CA für das HTTPS-Zertifikat: Das CA-Zertifikat einmal auf den Geräten importieren, danach warnt der Browser auch bei neuem Namen oder neuer IP-Adresse nicht mehr.\n- Virtuelle Maschinen: Je Datenträger eine Grafik mit Belegung, möglichem Wachstum, freiem Platz und Überbuchung.\n- Dateisysteme: Alias-Pfade auch in den Einhängeoptionen.\n\nGeändert\n- Docker: Beim Wiederherstellen werden die Container gestoppt, der jetzige Stand gesichert, alles zurückgespielt und der Stack wieder gestartet. Archive sind nur noch für root lesbar.\n- GitLab im App-Center hat eine feste Version statt „latest“.\n\nBehoben\n- Nach einem neuen Zertifikat, Namen oder einer neuen IP-Adresse konnte der Browser ausgesperrt sein. Die Hinweisseite bietet jetzt „Verbindung neu aufbauen“ an.",
   "debian": {},
   "debian2": {
-    "13": "5.1.1"
+    "13": "5.2.0"
   },
   "os_upgrade": {},
   "dist": {
     "13": {
-      "version": "5.1.1",
+      "version": "5.2.0",
       "assets": {
-        "py313-x86_64": "kinas-5.1.1-deb13-py313-x86_64.tar.gz"
+        "py313-x86_64": "kinas-5.2.0-deb13-py313-x86_64.tar.gz"
       }
     }
   }
