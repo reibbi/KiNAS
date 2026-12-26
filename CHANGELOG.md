@@ -3,6 +3,18 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 5.1.1 – 2026-12-26
+
+**Neu**
+- Projekt-Quotas: Vorhandene Begrenzungen auf einer Platte (z.B. aus einem anderen Server) werden beim Einhängen eingelesen. Für bereits eingehängte Platten gibt es auf der Seite Projekt-Quotas den Knopf „Einlesen“.
+- Das Abzeichen „Quota“ bei den Dateisystemen führt direkt zur Seite Projekt-Quotas.
+
+**Behoben**
+- Die Seite Dateisysteme blieb in 5.1.0 bei „Lade …“ stehen.
+- Projekt-Quotas ließen sich auf ext4 nicht für Ordner anlegen, in denen schon Dateien lagen.
+- Auf XFS galt eine Projekt-Quota nicht, wenn der Ordnername ein Leerzeichen enthielt. Solche Begrenzungen bitte einmal löschen und neu anlegen.
+- Neue Projekt-Quotas verwenden keine Nummer mehr, die auf der Platte schon vergeben ist.
+
 ## 5.1.0 – 2026-12-26
 
 **Neu**
