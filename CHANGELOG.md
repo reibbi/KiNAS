@@ -3,6 +3,13 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 5.5.1 – 2026-12-26
+
+**Behoben**
+- Benutzer: Bei Konten, die es schon vor KiNAS gab, ließ sich „Dateifreigaben (SMB)“ nicht einschalten, weil dafür ein eigenes Passwort fehlte. Beim Administrator aus der Debian-Installation richtet KiNAS den Zugang jetzt bei der nächsten Anmeldung an der Weboberfläche selbst ein, mit dem Anmelde-Passwort. Nach dem Update also einmal ab- und wieder anmelden. Wurde SMB für ein Konto abgeschaltet, bleibt es aus.
+- Benutzer: SMB lässt sich ab- und wieder anhaken, ohne das Passwort neu einzugeben. Das Passwort ist immer dasselbe wie bei der Anmeldung. Nur wenn KiNAS für ein älteres Konto noch keines hat, fragt es beim Anhaken einmal danach.
+- Docker und Virtuelle Maschinen: Schnelles Wechseln der Reiter konnte die Seite mit einem Fehler abbrechen.
+
 ## 5.5.0 – 2026-12-26
 
 **Neu**
