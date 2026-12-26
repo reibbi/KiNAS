@@ -3,6 +3,21 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 5.5.0 – 2026-12-26
+
+**Neu**
+- Grafikkarten für VMs reservieren (System → Grafikkarten): Eine Karte wird schon beim Systemstart für VMs freigehalten, der Server benutzt sie dann gar nicht erst. Wählbar sind nur Karten, bei denen es technisch geht, sonst steht der Grund dabei. Zwei gleiche Karten werden unterschieden, zugehörige Teile wie der HDMI-Ton kommen mit.
+
+**Geändert**
+- VM-Einstellungen: Beim Durchreichen einer nicht reservierten Grafikkarte warnt KiNAS und führt zu System → Grafikkarten.
+- Netzwerk → VPN & DDNS: Die Reiter heißen jetzt „WireGuard-Server“ (Geräte von unterwegs) und „WireGuard-Client“ (Tunnel für Skripte), vorher „WireGuard“ und „Tunnel“.
+- Benachrichtigung: verständlicher beschriftet. Bei jedem Empfänger steht direkt, was er bekommt, statt „Wie allgemein“.
+- Geplante Aufgaben: Selbst angelegte Aufgaben stehen ganz oben, die von KiNAS angelegten in einem eigenen Abschnitt darunter. Die Übersicht aller Abläufe von KiNAS und System ist eingeklappt.
+
+**Behoben**
+- Benachrichtigung: Eine Entwarnung („Behoben: …“) bekommt nur noch, wer auch die Warnung bekommen hat. Vorher ging sie an alle Empfänger, auch bei abgewählten Themen.
+- Befehlszeile: `--help` zeigt bei jedem `kinas-cli`-Befehl nur noch die Hilfe. Bei der Docker-Sicherung galt es als Stack-Name und löste eine Warnung per E-Mail aus.
+
 ## 5.4.0 – 2026-12-26
 
 **Neu**
