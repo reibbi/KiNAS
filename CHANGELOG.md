@@ -3,6 +3,18 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 5.5.3 – 2026-12-26
+
+**Neu**
+- Docker: Oben steht jetzt der Arbeitsspeicher der Container als Balken, aufgeteilt nach Stack, dazu der Verbrauch bei jedem Stack und Container. Darunter steht, wie viel Platz Docker auf der Platte belegt und was davon ungenutzte Images sind.
+
+**Geändert**
+- Virtuelle Maschinen: Die Übersicht zeigt bei Platte und RAM, was in der VM wirklich belegt ist, so wie Windows oder Linux es selbst anzeigt. Der Verbrauch auf dem Server steht klein darunter. Für den Plattenwert müssen die Gasttools laufen, sonst steht dabei, dass es der Serverwert ist.
+- Geplante Aufgaben: Alles von KiNAS steht jetzt an einem Ort, „Automatisch durch KiNAS“. Darunter folgt „Vom Betriebssystem“. Beides ist eingeklappt, Fehler stehen schon in der Kopfzeile.
+
+**Behoben**
+- Virtuelle Maschinen: Bei Windows-VMs stand unter Netzwerk „ipv4, ipv6“ statt der IP-Adresse.
+
 ## 5.5.2 – 2026-12-26
 
 **Neu**

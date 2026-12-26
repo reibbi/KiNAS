@@ -15,12 +15,12 @@ Funktionsprüfung und Werkzeugkasten für die Konsole.
 
 <!-- BETA-START -->
 > [!WARNING]
-> **Vorabversion (Release Candidate RC13) – nicht für den produktiven Einsatz.**
+> **Vorabversion (Release Candidate RC14) – nicht für den produktiven Einsatz.**
 > KiNAS befindet sich in Entwicklung und ist noch nicht ausreichend getestet. **Bis zur ersten stabilen Version wird
 > ausdrücklich davon abgeraten, KiNAS operativ einzusetzen** oder wichtige Daten damit zu verwalten. Bitte nur zum Testen
 > verwenden, z.B. in einer virtuellen Maschine. Nutzung auf eigenes Risiko, ohne Gewähr (siehe [LICENSE](LICENSE)).
 >
-> *Pre-release (release candidate RC13) – not for production use. Not recommended for operational use before the first stable release.*
+> *Pre-release (release candidate RC14) – not for production use. Not recommended for operational use before the first stable release.*
 <!-- BETA-END -->
 
 ## Installation
