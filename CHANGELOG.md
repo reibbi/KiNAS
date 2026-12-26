@@ -3,6 +3,20 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 5.5.2 – 2026-12-26
+
+**Neu**
+- VM-Einstellungen → „Geräte & Freigaben“: eigener Bereich „Grafikkarten“. Er zeigt jede Grafikkarte des Servers, ob sie reserviert und welcher VM sie zugewiesen ist. Zuweisen und Entfernen geht direkt dort, der Ton der Karte geht mit.
+
+**Geändert**
+- Virtuelle Maschinen: Die Übersicht aktualisiert sich selbst. Startet eine VM oder ist sie heruntergefahren, siehst du es nach wenigen Sekunden, ohne neu zu laden. Nach „Herunterfahren“ steht dort „fährt herunter“, bis sie wirklich aus ist. Auch RAM, CPU und Platte werden laufend aufgefrischt.
+- SMB-Freigaben: Bei neuen Freigaben ist unter Papierkorb schon eingetragen, dass temporäre Dateien (`*.tmp *.temp ~$*`) nicht aufgehoben werden. Bei bestehenden Freigaben trägt ein Knopf sie ein.
+- SMB-Freigaben: Bei neuen Freigaben steht unter Erweitert `force group = users`. Neue Dateien gehören damit der gemeinsamen Gruppe aller Benutzer. Für bestehende Freigaben gibt es auch dafür einen Knopf.
+
+**Behoben**
+- Platten: Reißt die Verbindung einer USB-Platte kurz ab oder ist sie beim Hochfahren zu spät bereit, hängt KiNAS sie jetzt von selbst wieder ein und meldet es. Absichtlich ausgehängte Platten bleiben ausgehängt.
+- SMB-Papierkorb: Die Muster unter „Nicht in den Papierkorb“ hatten keine Wirkung, solche Dateien landeten trotzdem im Papierkorb. Schon eingetragene Muster gelten nach dem Update, passende Dateien werden dann beim Löschen sofort entfernt.
+
 ## 5.5.1 – 2026-12-26
 
 **Behoben**

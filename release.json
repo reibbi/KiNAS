@@ -1,20 +1,20 @@
 {
   "name": "KiNAS",
-  "version": "5.5.1",
-  "channel": "rc12",
-  "tag": "v5.5.1",
-  "date": 1798320778,
-  "notes": "Behoben\n- Benutzer: Bei Konten, die es schon vor KiNAS gab, ließ sich „Dateifreigaben (SMB)“ nicht einschalten, weil dafür ein eigenes Passwort fehlte. Beim Administrator aus der Debian-Installation richtet KiNAS den Zugang jetzt bei der nächsten Anmeldung an der Weboberfläche selbst ein, mit dem Anmelde-Passwort. Nach dem Update also einmal ab- und wieder anmelden. Wurde SMB für ein Konto abgeschaltet, bleibt es aus.\n- Benutzer: SMB lässt sich ab- und wieder anhaken, ohne das Passwort neu einzugeben. Das Passwort ist immer dasselbe wie bei der Anmeldung. Nur wenn KiNAS für ein älteres Konto noch keines hat, fragt es beim Anhaken einmal danach.\n- Docker und Virtuelle Maschinen: Schnelles Wechseln der Reiter konnte die Seite mit einem Fehler abbrechen.",
+  "version": "5.5.2",
+  "channel": "rc13",
+  "tag": "v5.5.2",
+  "date": 1798322816,
+  "notes": "Neu\n- VM-Einstellungen → „Geräte & Freigaben“: eigener Bereich „Grafikkarten“. Er zeigt jede Grafikkarte des Servers, ob sie reserviert und welcher VM sie zugewiesen ist. Zuweisen und Entfernen geht direkt dort, der Ton der Karte geht mit.\n\nGeändert\n- Virtuelle Maschinen: Die Übersicht aktualisiert sich selbst. Startet eine VM oder ist sie heruntergefahren, siehst du es nach wenigen Sekunden, ohne neu zu laden. Nach „Herunterfahren“ steht dort „fährt herunter“, bis sie wirklich aus ist. Auch RAM, CPU und Platte werden laufend aufgefrischt.\n- SMB-Freigaben: Bei neuen Freigaben ist unter Papierkorb schon eingetragen, dass temporäre Dateien (*.tmp *.temp ~$*) nicht aufgehoben werden. Bei bestehenden Freigaben trägt ein Knopf sie ein.\n- SMB-Freigaben: Bei neuen Freigaben steht unter Erweitert force group = users. Neue Dateien gehören damit der gemeinsamen Gruppe aller Benutzer. Für bestehende Freigaben gibt es auch dafür einen Knopf.\n\nBehoben\n- Platten: Reißt die Verbindung einer USB-Platte kurz ab oder ist sie beim Hochfahren zu spät bereit, hängt KiNAS sie jetzt von selbst wieder ein und meldet es. Absichtlich ausgehängte Platten bleiben ausgehängt.\n- SMB-Papierkorb: Die Muster unter „Nicht in den Papierkorb“ hatten keine Wirkung, solche Dateien landeten trotzdem im Papierkorb. Schon eingetragene Muster gelten nach dem Update, passende Dateien werden dann beim Löschen sofort entfernt.",
   "debian": {},
   "debian2": {
-    "13": "5.5.1"
+    "13": "5.5.2"
   },
   "os_upgrade": {},
   "dist": {
     "13": {
-      "version": "5.5.1",
+      "version": "5.5.2",
       "assets": {
-        "py313-x86_64": "kinas-5.5.1-deb13-py313-x86_64.tar.gz"
+        "py313-x86_64": "kinas-5.5.2-deb13-py313-x86_64.tar.gz"
       }
     }
   }
