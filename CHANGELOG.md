@@ -3,6 +3,21 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 5.3.0 – 2026-12-26
+
+**Neu**
+- Virtuelle Maschinen: USB-Geräte lassen sich beim Einstecken oder Einschalten automatisch mit einer VM verbinden und beim Ausstecken sauber lösen. Erkannt am Gerätetyp, an der Seriennummer oder am USB-Anschluss, auch mehrere Geräte zusammen als Gruppe mit Wartezeit.
+- Auch gerade nicht angesteckte USB-Geräte lassen sich zuordnen, aus der Liste der zuletzt gesehenen oder über ihre Nummern.
+- Eigene udev-Regeln, die USB-Geräte an eine VM geben, erkennt KiNAS und kann sie übernehmen.
+
+**Geändert**
+- Projekt-Quotas: Die Projekte stehen jetzt zum Aufklappen unter ihrem Dateisystem, wie auf der Seite Dateisysteme.
+- USB-Geräte, die der Server selbst benutzt (eingehängte Platten, RAID, USV), gibt KiNAS nie automatisch an eine VM.
+
+**Behoben**
+- Docker und App-Center: Während ein Stack startet oder seine Images lädt, ließ sich derselbe Vorgang ein zweites Mal starten. Jetzt läuft je Stack immer nur ein Vorgang, auch zusammen mit dem Auto-Update. Die Liste zeigt ihn an, „Fortschritt anzeigen“ öffnet das Fenster wieder.
+- Updates: Bei eingeschaltetem automatischem Neustart füllte das Ausschaltsymbol fast die ganze Karte „Automatik“.
+
 ## 5.2.0 – 2026-12-26
 
 **Neu**
