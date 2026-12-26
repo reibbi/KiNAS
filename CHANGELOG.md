@@ -3,6 +3,25 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 5.6.0 – 2026-12-27
+
+**Neu**
+- Fotos: Ein Immich von einem anderen System (OMV, Portainer, eigenes Compose) lässt sich übernehmen, mit Benutzern, Alben, Gesichtern und Partner-Freigaben. KiNAS prüft zuerst nur, kopiert dann die alte Datenbank und holt bei einem Fehler den alten Stand zurück. Fehlt der Datenbankordner, geht es auch aus einem Immich-Abzug. Das übernommene Verzeichnis und die Fotos löscht KiNAS nie.
+- Apps: neu gestaltete Seite. Jede App zeigt ihr echtes Symbol, ihren eigenen Namen, eine kurze Beschreibung und einen Punkt für den Zustand. Programme, die zusammengehören, stehen in einem eigenen Block. Gestoppte Apps verschwinden nicht mehr, sondern sind als „gestoppt“ gekennzeichnet. Eigene Namen, Bilder und deine Reihenfolge bleiben erhalten.
+- USV: Das Dashboard zeigt Zustand, Ladung, Auslastung und Restlaufzeit, sobald eine USV eingerichtet ist. Der Verlauf von Ladung und Auslastung steht im Ressourcenmonitor.
+- Neustart und Herunterfahren: Nach den VMs werden auch die Container sichtbar beendet, mit Fortschritt und den Namen, auf die noch gewartet wird.
+- Benachrichtigungen: Beim Herunterfahren und in den ersten 5 Minuten nach dem Start wird nichts verschickt. Was danach noch gestört ist, wird gemeldet. Die Zeit lässt sich unter Überwachung → Benachrichtigung verlängern. Ein Stromausfall an der USV wird weiterhin sofort gemeldet.
+
+**Geändert**
+- Virtuelle Maschinen: Darf der VM-Dienst einen ISO-Ordner oder Speicherort nicht betreten, bietet KiNAS an, das zu erlauben, statt nur abzulehnen.
+- Alle Diagramme stehen jetzt im Ressourcenmonitor, auch der Verlauf des Speicherplatzes. Unter Überwachung bleiben Warnungen, Ereignisse, Prüfregeln und Benachrichtigungen.
+- Docker: Container haben beim Beenden 60 statt 10 Sekunden Zeit, alle gleichzeitig. Das gilt für Stoppen, Neustart, Updates, Sicherungen und das Herunterfahren des Servers, auch bei bereits installierten Stacks.
+
+**Behoben**
+- Fotos: Ist der Datenbankordner leer, obwohl Immich hier schon lief oder die Fotobibliothek schon Immich-Daten enthält, legt KiNAS nicht mehr stillschweigend eine neue, leere Datenbank an. Es bricht ab oder fragt nach.
+- Virtuelle Maschinen: Bei vielen Windows-VMs war der RAM-Balken immer voll, weil nur der Wert des Servers bekannt war. KiNAS fragt den belegten Arbeitsspeicher jetzt über die Gasttools direkt in der VM ab.
+- Herunterfahren: Datenplatten wurden ausgehängt, während Container, VMs und Freigaben noch darauf zugriffen („Failed unmounting“). Diese Dienste enden jetzt vor den Platten und starten beim Hochfahren erst nach ihnen.
+
 ## 5.5.3 – 2026-12-26
 
 **Neu**
