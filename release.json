@@ -1,20 +1,20 @@
 {
   "name": "KiNAS",
-  "version": "5.3.0",
-  "channel": "rc9",
-  "tag": "v5.3.0",
-  "date": 1798314284,
-  "notes": "Neu\n- Virtuelle Maschinen: USB-Geräte lassen sich beim Einstecken oder Einschalten automatisch mit einer VM verbinden und beim Ausstecken sauber lösen. Erkannt am Gerätetyp, an der Seriennummer oder am USB-Anschluss, auch mehrere Geräte zusammen als Gruppe mit Wartezeit.\n- Auch gerade nicht angesteckte USB-Geräte lassen sich zuordnen, aus der Liste der zuletzt gesehenen oder über ihre Nummern.\n- Eigene udev-Regeln, die USB-Geräte an eine VM geben, erkennt KiNAS und kann sie übernehmen.\n\nGeändert\n- Projekt-Quotas: Die Projekte stehen jetzt zum Aufklappen unter ihrem Dateisystem, wie auf der Seite Dateisysteme.\n- USB-Geräte, die der Server selbst benutzt (eingehängte Platten, RAID, USV), gibt KiNAS nie automatisch an eine VM.\n\nBehoben\n- Docker und App-Center: Während ein Stack startet oder seine Images lädt, ließ sich derselbe Vorgang ein zweites Mal starten. Jetzt läuft je Stack immer nur ein Vorgang, auch zusammen mit dem Auto-Update. Die Liste zeigt ihn an, „Fortschritt anzeigen“ öffnet das Fenster wieder.\n- Updates: Bei eingeschaltetem automatischem Neustart füllte das Ausschaltsymbol fast die ganze Karte „Automatik“.",
+  "version": "5.4.0",
+  "channel": "rc10",
+  "tag": "v5.4.0",
+  "date": 1798317308,
+  "notes": "Neu\n- WireGuard-Tunnel für eigene Skripte (Netzwerk → VPN & DDNS → Tunnel): Der Server verbindet sich bei Bedarf mit anderen Netzen, mehrere Tunnel sind möglich, fertige WireGuard-Dateien lassen sich einlesen. Der Befehl kinas-tunnel prüft, ob die Gegenstelle wirklich antwortet, und meldet jeden Fehler mit einem eigenen Rückgabewert. wg-quick up geht ebenfalls. Nach dem Speichern zeigt KiNAS fertige Beispiele zum Kopieren.\n- E-Mails aus eigenen Skripten: Die Befehle mail und mailx verschicken über den in KiNAS eingestellten SMTP-Server, auch HTML und Anhänge, mit Rückgabewerten für Fehler. Beispiele unter System → E-Mail.\n- Konfiguration herunterladen: Eigene Ordner und Dateien (z.B. /scripts) lassen sich mitsichern, mit Rechten und Besitzer. Beim Wiederherstellen bleiben neuere Dateien auf dem Server erhalten.\n- Fotos: Immich 4. Vorhandene Installationen stellst du auf der Seite Fotos mit einem Klick um. Die Datenbank wird dabei gesichert und auf PostgreSQL 19 gebracht, bei einem Fehler kommt der alte Stand zurück. Vorher die Immich-App auf den Handys aktualisieren (mindestens Version 3).\n\nGeändert\n- Der SMTP-Server steht jetzt unter System → E-Mail, weil er nicht mehr nur für die Überwachung da ist. Vorhandene Einstellungen bleiben. Der Versand aus Skripten geht auch, wenn Benachrichtigungen ausgeschaltet sind. Empfänger und Stufen bleiben unter Überwachung → Benachrichtigung.\n- Docker-Konfig-Sicherung: „Jetzt sichern“ läuft sofort im Hintergrund und blockiert die Oberfläche nicht mehr. Fortschritt oben rechts und auf der Docker-Seite, dort lässt sie sich auch abbrechen.\n\nBehoben\n- Fotos: Scheiterte der Umstieg auf eine neue Immich-Hauptversion, wurde die alte Datenbank noch mit der neuen Version gestartet.",
   "debian": {},
   "debian2": {
-    "13": "5.3.0"
+    "13": "5.4.0"
   },
   "os_upgrade": {},
   "dist": {
     "13": {
-      "version": "5.3.0",
+      "version": "5.4.0",
       "assets": {
-        "py313-x86_64": "kinas-5.3.0-deb13-py313-x86_64.tar.gz"
+        "py313-x86_64": "kinas-5.4.0-deb13-py313-x86_64.tar.gz"
       }
     }
   }

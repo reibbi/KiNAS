@@ -3,6 +3,21 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 5.4.0 – 2026-12-26
+
+**Neu**
+- WireGuard-Tunnel für eigene Skripte (Netzwerk → VPN & DDNS → Tunnel): Der Server verbindet sich bei Bedarf mit anderen Netzen, mehrere Tunnel sind möglich, fertige WireGuard-Dateien lassen sich einlesen. Der Befehl `kinas-tunnel` prüft, ob die Gegenstelle wirklich antwortet, und meldet jeden Fehler mit einem eigenen Rückgabewert. `wg-quick up` geht ebenfalls. Nach dem Speichern zeigt KiNAS fertige Beispiele zum Kopieren.
+- E-Mails aus eigenen Skripten: Die Befehle `mail` und `mailx` verschicken über den in KiNAS eingestellten SMTP-Server, auch HTML und Anhänge, mit Rückgabewerten für Fehler. Beispiele unter System → E-Mail.
+- Konfiguration herunterladen: Eigene Ordner und Dateien (z.B. `/scripts`) lassen sich mitsichern, mit Rechten und Besitzer. Beim Wiederherstellen bleiben neuere Dateien auf dem Server erhalten.
+- Fotos: Immich 4. Vorhandene Installationen stellst du auf der Seite Fotos mit einem Klick um. Die Datenbank wird dabei gesichert und auf PostgreSQL 19 gebracht, bei einem Fehler kommt der alte Stand zurück. Vorher die Immich-App auf den Handys aktualisieren (mindestens Version 3).
+
+**Geändert**
+- Der SMTP-Server steht jetzt unter System → E-Mail, weil er nicht mehr nur für die Überwachung da ist. Vorhandene Einstellungen bleiben. Der Versand aus Skripten geht auch, wenn Benachrichtigungen ausgeschaltet sind. Empfänger und Stufen bleiben unter Überwachung → Benachrichtigung.
+- Docker-Konfig-Sicherung: „Jetzt sichern“ läuft sofort im Hintergrund und blockiert die Oberfläche nicht mehr. Fortschritt oben rechts und auf der Docker-Seite, dort lässt sie sich auch abbrechen.
+
+**Behoben**
+- Fotos: Scheiterte der Umstieg auf eine neue Immich-Hauptversion, wurde die alte Datenbank noch mit der neuen Version gestartet.
+
 ## 5.3.0 – 2026-12-26
 
 **Neu**
