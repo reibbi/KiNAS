@@ -1,20 +1,20 @@
 {
   "name": "KiNAS",
-  "version": "5.9.0",
-  "channel": "rc20",
-  "tag": "v5.9.0",
-  "date": 1798342303,
-  "notes": "Neu\n- Virenschutz: Filter zum Ankreuzen für Videos und Musik, Fotos, VM-Platten, Datenbanken, Sicherungsarchive und Docker-Images, dazu eigene Dateimuster. Ein Programm, das nur wie ein Video heißt, wird trotzdem geprüft.\n- Virenschutz: Umfang wählbar, alle Dateien oder nur gefährdete Dateitypen.\n- Virenschutz: Einstellbar, wie viele Dateien gleichzeitig geprüft werden. „Automatisch“ richtet sich nach Kernen und freiem Arbeitsspeicher.\n- Virenschutz: Der Knopf „Alles“ prüft auch unveränderte Dateien.\n\nGeändert\n- Virenscans prüfen mehrere Dateien gleichzeitig statt eine nach der anderen und sind dadurch deutlich schneller.\n- Unveränderte Dateien werden übersprungen, sobald sie eine Woche nach ihrer letzten Änderung noch sauber waren. Spätestens nach 30 Tagen wird jede Datei erneut geprüft. Beides lässt sich abschalten.\n- Die Filter sind nach dem Update eingeschaltet. Unter Virenschutz → Einstellungen kannst du sie ändern.",
+  "version": "5.10.0",
+  "channel": "rc21",
+  "tag": "v5.10.0",
+  "date": 1798363881,
+  "notes": "Neu\n- Virenschutz: Jeder Scan-Auftrag kann eigene Einstellungen haben: Kerne, Umfang, Filter, Überspringen, Archive, Priorität und Größen. Ohne eigene Einstellungen gelten die allgemeinen Werte.\n- Virenschutz: Ein laufender Scan zeigt die ungefähre Restzeit in Tagen, Stunden und Minuten und wie viele Dateien er pro Minute schafft. Die Restzeit steht auch oben rechts bei den laufenden Aktivitäten.\n\nGeändert\n- App-Center: Sind schon Apps installiert, öffnet es mit „Installiert“, sonst mit „Alle“. Die Suche findet weiterhin alle Apps.\n- Virtuelle Maschinen: Das Konsolen-Symbol oben rechts öffnet die gewählte VM in einem eigenen Fenster ohne Menü. Blockiert der Browser das Fenster, öffnet sie sich wie bisher auf der Seite.\n- Virenschutz: Die Einstellung „Gleichzeitig prüfen“ heißt jetzt „Kerne für den Scan“ und zeigt Kerne statt Dateien an.\n- Virenschutz: „Automatisch“ nimmt auf Servern mit vielen Kernen bis zu 16 statt 8 Kerne, wenn die Ordner des Auftrags nur auf SSD oder NVMe liegen. Bei Festplatten bleibt es bei höchstens 8.\n\nBehoben\n- Virenschutz: Die Auswahl bot auf Servern mit mehr als 32 Kernen Werte an, die sich nicht speichern ließen.\n- Virenschutz: Solange ein Scan oder die Aktualisierung der Signaturen lief, gingen Eingaben unter „Einstellungen“ und „Echtzeit-Scan“ alle drei Sekunden verloren.\n- Virenschutz: Lange Dateipfade schoben beim laufenden Scan die Prozentanzeige aus dem Fenster. Sie brechen jetzt um.\n- RAID, USV, WLAN-Controller und Fotos: Seiten, die sich selbst aktualisieren, überschreiben keine Eingaben mehr.",
   "debian": {},
   "debian2": {
-    "13": "5.9.0"
+    "13": "5.10.0"
   },
   "os_upgrade": {},
   "dist": {
     "13": {
-      "version": "5.9.0",
+      "version": "5.10.0",
       "assets": {
-        "py313-x86_64": "kinas-5.9.0-deb13-py313-x86_64.tar.gz"
+        "py313-x86_64": "kinas-5.10.0-deb13-py313-x86_64.tar.gz"
       }
     }
   }

@@ -3,6 +3,24 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 5.10.0 – 2026-12-27
+
+**Neu**
+- Virenschutz: Jeder Scan-Auftrag kann eigene Einstellungen haben: Kerne, Umfang, Filter, Überspringen, Archive, Priorität und Größen. Ohne eigene Einstellungen gelten die allgemeinen Werte.
+- Virenschutz: Ein laufender Scan zeigt die ungefähre Restzeit in Tagen, Stunden und Minuten und wie viele Dateien er pro Minute schafft. Die Restzeit steht auch oben rechts bei den laufenden Aktivitäten.
+
+**Geändert**
+- App-Center: Sind schon Apps installiert, öffnet es mit „Installiert“, sonst mit „Alle“. Die Suche findet weiterhin alle Apps.
+- Virtuelle Maschinen: Das Konsolen-Symbol oben rechts öffnet die gewählte VM in einem eigenen Fenster ohne Menü. Blockiert der Browser das Fenster, öffnet sie sich wie bisher auf der Seite.
+- Virenschutz: Die Einstellung „Gleichzeitig prüfen“ heißt jetzt „Kerne für den Scan“ und zeigt Kerne statt Dateien an.
+- Virenschutz: „Automatisch“ nimmt auf Servern mit vielen Kernen bis zu 16 statt 8 Kerne, wenn die Ordner des Auftrags nur auf SSD oder NVMe liegen. Bei Festplatten bleibt es bei höchstens 8.
+
+**Behoben**
+- Virenschutz: Die Auswahl bot auf Servern mit mehr als 32 Kernen Werte an, die sich nicht speichern ließen.
+- Virenschutz: Solange ein Scan oder die Aktualisierung der Signaturen lief, gingen Eingaben unter „Einstellungen“ und „Echtzeit-Scan“ alle drei Sekunden verloren.
+- Virenschutz: Lange Dateipfade schoben beim laufenden Scan die Prozentanzeige aus dem Fenster. Sie brechen jetzt um.
+- RAID, USV, WLAN-Controller und Fotos: Seiten, die sich selbst aktualisieren, überschreiben keine Eingaben mehr.
+
 ## 5.9.0 – 2026-12-27
 
 **Neu**
