@@ -1,20 +1,20 @@
 {
   "name": "KiNAS",
-  "version": "5.8.0",
-  "channel": "rc19",
-  "tag": "v5.8.0",
-  "date": 1798335334,
-  "notes": "Neu\n- Geplante Aufgaben: Ein Kalender ganz oben zeigt in Wochen- oder Monatsansicht, wann Sicherungen, Docker-Updates, Plattentests, VM-Snapshots, Virenscans, Updates und deine eigenen Aufgaben laufen, ohne die Abläufe von Debian. Überschneidungen sind markiert, die Zeitleiste des gewählten Tages zeigt, was gleichzeitig läuft.\n\nGeändert\n- Virtuelle Maschinen: Herunterfahren, Neustart und erzwungenes Ausschalten fragen immer nach, in der Liste und in der Konsole. Den Neustart gibt es jetzt auch in der Liste.\n- Virtuelle Maschinen: Solange der RAM-Wert aus der VM noch fehlt, steht dort „wird ermittelt“ statt des höheren Serverwerts. Ein kleiner Zähler zeigt, wann die Werte das nächste Mal aktualisiert werden.\n- Zurück-Taste (Maus, Tastatur, Wischgeste): Ist ein Fenster offen, schließt sie nur dieses, statt die Seite dahinter zu wechseln. Hast du darin schon etwas eingegeben, bleibt es offen.\n- Fotos: Updates und die Umstellung der Datenbank zeigen unter „Details“, welcher Schritt gerade läuft.\n\nBehoben\n- Ein KiNAS-Update, ein Betriebssystem-Update und der automatische Neustart warten jetzt, bis laufende Vorgänge aus der Oberfläche fertig sind. Bisher konnten sie zum Beispiel die Umstellung der Foto-Datenbank unterbrechen.",
+  "version": "5.9.0",
+  "channel": "rc20",
+  "tag": "v5.9.0",
+  "date": 1798342303,
+  "notes": "Neu\n- Virenschutz: Filter zum Ankreuzen für Videos und Musik, Fotos, VM-Platten, Datenbanken, Sicherungsarchive und Docker-Images, dazu eigene Dateimuster. Ein Programm, das nur wie ein Video heißt, wird trotzdem geprüft.\n- Virenschutz: Umfang wählbar, alle Dateien oder nur gefährdete Dateitypen.\n- Virenschutz: Einstellbar, wie viele Dateien gleichzeitig geprüft werden. „Automatisch“ richtet sich nach Kernen und freiem Arbeitsspeicher.\n- Virenschutz: Der Knopf „Alles“ prüft auch unveränderte Dateien.\n\nGeändert\n- Virenscans prüfen mehrere Dateien gleichzeitig statt eine nach der anderen und sind dadurch deutlich schneller.\n- Unveränderte Dateien werden übersprungen, sobald sie eine Woche nach ihrer letzten Änderung noch sauber waren. Spätestens nach 30 Tagen wird jede Datei erneut geprüft. Beides lässt sich abschalten.\n- Die Filter sind nach dem Update eingeschaltet. Unter Virenschutz → Einstellungen kannst du sie ändern.",
   "debian": {},
   "debian2": {
-    "13": "5.8.0"
+    "13": "5.9.0"
   },
   "os_upgrade": {},
   "dist": {
     "13": {
-      "version": "5.8.0",
+      "version": "5.9.0",
       "assets": {
-        "py313-x86_64": "kinas-5.8.0-deb13-py313-x86_64.tar.gz"
+        "py313-x86_64": "kinas-5.9.0-deb13-py313-x86_64.tar.gz"
       }
     }
   }

@@ -3,6 +3,19 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 5.9.0 – 2026-12-27
+
+**Neu**
+- Virenschutz: Filter zum Ankreuzen für Videos und Musik, Fotos, VM-Platten, Datenbanken, Sicherungsarchive und Docker-Images, dazu eigene Dateimuster. Ein Programm, das nur wie ein Video heißt, wird trotzdem geprüft.
+- Virenschutz: Umfang wählbar, alle Dateien oder nur gefährdete Dateitypen.
+- Virenschutz: Einstellbar, wie viele Dateien gleichzeitig geprüft werden. „Automatisch“ richtet sich nach Kernen und freiem Arbeitsspeicher.
+- Virenschutz: Der Knopf „Alles“ prüft auch unveränderte Dateien.
+
+**Geändert**
+- Virenscans prüfen mehrere Dateien gleichzeitig statt eine nach der anderen und sind dadurch deutlich schneller.
+- Unveränderte Dateien werden übersprungen, sobald sie eine Woche nach ihrer letzten Änderung noch sauber waren. Spätestens nach 30 Tagen wird jede Datei erneut geprüft. Beides lässt sich abschalten.
+- Die Filter sind nach dem Update eingeschaltet. Unter Virenschutz → Einstellungen kannst du sie ändern.
+
 ## 5.8.0 – 2026-12-27
 
 **Neu**
