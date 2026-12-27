@@ -3,6 +3,12 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 5.6.1 – 2026-12-27
+
+**Behoben**
+- Fotos, Apps, Docker und WLAN-Controller: Ist der Image-Server kurz überlastet („toomanyrequests“), bricht das Laden nicht mehr gleich ab. KiNAS versucht es gut drei Minuten lang weiter und zeigt das im Protokoll an.
+- Virtuelle Maschinen: Unter „Speicherplatz der VMs“ steht je VM jetzt derselbe Wert wie in der Liste darunter, also was in der VM wirklich belegt ist. Wie groß die Datei auf dem Server ist, steht klein darunter und als blasser Teil im Balken. Die Balken stehen wieder genau untereinander.
+
 ## 5.6.0 – 2026-12-27
 
 **Neu**
