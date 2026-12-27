@@ -1,20 +1,20 @@
 {
   "name": "KiNAS",
-  "version": "6.0",
+  "version": "6.0.1",
   "channel": "stable",
-  "tag": "v6.0",
-  "date": 1798365501,
-  "notes": "KiNAS 6 ist die erste fertige Version, der Zusatz „RC“ entfällt.\n\nNeu\n- Menü: Die Abschnitte lassen sich auf- und zuklappen, KiNAS merkt sich das für jeden Benutzer. „Dienste“, „Netz & Sicherheit“ und „System“ sind anfangs zu, der Abschnitt der aktuellen Seite klappt von selbst auf.\n- Menü: Ein Punkt zeigt, wo es offene Warnungen oder Updates gibt, auch bei zugeklappten Abschnitten.\n- Virenschutz: Jeder Scan-Auftrag kann nach dem Lauf eine E-Mail schicken, entweder nach jedem Lauf oder nur bei Funden. Die Adressen wählst du aus den Empfängern der Überwachung aus.\n\nGeändert\n- Terminal und VM-Konsole: Beim Öffnen fragt KiNAS, ob es in KiNAS oder in einem eigenen Fenster aufgehen soll. Das gilt für das Terminal-Symbol und die VMs oben rechts und für die Liste der virtuellen Maschinen.\n- Menü: „Apps & Virtualisierung“ steht jetzt weiter oben, „Hilfe“ unten bei deinem Konto.",
+  "tag": "v6.0.1",
+  "date": 1798409185,
+  "notes": "Geändert\n- Dateisysteme: Der Punkt aus dem Menü steht jetzt auch am Gerät, zu dem die Warnung gehört, und aufgeklappt an der betroffenen Partition. Du musst nicht mehr alle Geräte aufklappen.\n- Projekt-Quotas und Datenträger: Dort gibt es den Punkt ebenso, am Dateisystem und Quota-Ordner bzw. an der Platte mit SMART-Warnung.\n\nBehoben\n- Menü: Warnungen zu Quota-Ordnern setzen den Punkt jetzt bei „Projekt-Quotas“ statt bei „Dateisysteme“.",
   "debian": {},
   "debian2": {
-    "13": "6.0"
+    "13": "6.0.1"
   },
   "os_upgrade": {},
   "dist": {
     "13": {
-      "version": "6.0",
+      "version": "6.0.1",
       "assets": {
-        "py313-x86_64": "kinas-6.0-deb13-py313-x86_64.tar.gz"
+        "py313-x86_64": "kinas-6.0.1-deb13-py313-x86_64.tar.gz"
       }
     }
   }

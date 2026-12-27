@@ -3,6 +3,15 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 6.0.1 – 2026-12-27
+
+**Geändert**
+- Dateisysteme: Der Punkt aus dem Menü steht jetzt auch am Gerät, zu dem die Warnung gehört, und aufgeklappt an der betroffenen Partition. Du musst nicht mehr alle Geräte aufklappen.
+- Projekt-Quotas und Datenträger: Dort gibt es den Punkt ebenso, am Dateisystem und Quota-Ordner bzw. an der Platte mit SMART-Warnung.
+
+**Behoben**
+- Menü: Warnungen zu Quota-Ordnern setzen den Punkt jetzt bei „Projekt-Quotas“ statt bei „Dateisysteme“.
+
 ## 6.0 – 2026-12-27
 
 KiNAS 6 ist die erste fertige Version, der Zusatz „RC“ entfällt.
