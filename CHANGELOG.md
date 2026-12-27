@@ -3,6 +3,20 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 5.8.0 – 2026-12-27
+
+**Neu**
+- Geplante Aufgaben: Ein Kalender ganz oben zeigt in Wochen- oder Monatsansicht, wann Sicherungen, Docker-Updates, Plattentests, VM-Snapshots, Virenscans, Updates und deine eigenen Aufgaben laufen, ohne die Abläufe von Debian. Überschneidungen sind markiert, die Zeitleiste des gewählten Tages zeigt, was gleichzeitig läuft.
+
+**Geändert**
+- Virtuelle Maschinen: Herunterfahren, Neustart und erzwungenes Ausschalten fragen immer nach, in der Liste und in der Konsole. Den Neustart gibt es jetzt auch in der Liste.
+- Virtuelle Maschinen: Solange der RAM-Wert aus der VM noch fehlt, steht dort „wird ermittelt“ statt des höheren Serverwerts. Ein kleiner Zähler zeigt, wann die Werte das nächste Mal aktualisiert werden.
+- Zurück-Taste (Maus, Tastatur, Wischgeste): Ist ein Fenster offen, schließt sie nur dieses, statt die Seite dahinter zu wechseln. Hast du darin schon etwas eingegeben, bleibt es offen.
+- Fotos: Updates und die Umstellung der Datenbank zeigen unter „Details“, welcher Schritt gerade läuft.
+
+**Behoben**
+- Ein KiNAS-Update, ein Betriebssystem-Update und der automatische Neustart warten jetzt, bis laufende Vorgänge aus der Oberfläche fertig sind. Bisher konnten sie zum Beispiel die Umstellung der Foto-Datenbank unterbrechen.
+
 ## 5.7.1 – 2026-12-27
 
 **Neu**
