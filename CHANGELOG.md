@@ -3,6 +3,19 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 6.0 – 2026-12-27
+
+KiNAS 6 ist die erste fertige Version, der Zusatz „RC“ entfällt.
+
+**Neu**
+- Menü: Die Abschnitte lassen sich auf- und zuklappen, KiNAS merkt sich das für jeden Benutzer. „Dienste“, „Netz & Sicherheit“ und „System“ sind anfangs zu, der Abschnitt der aktuellen Seite klappt von selbst auf.
+- Menü: Ein Punkt zeigt, wo es offene Warnungen oder Updates gibt, auch bei zugeklappten Abschnitten.
+- Virenschutz: Jeder Scan-Auftrag kann nach dem Lauf eine E-Mail schicken, entweder nach jedem Lauf oder nur bei Funden. Die Adressen wählst du aus den Empfängern der Überwachung aus.
+
+**Geändert**
+- Terminal und VM-Konsole: Beim Öffnen fragt KiNAS, ob es in KiNAS oder in einem eigenen Fenster aufgehen soll. Das gilt für das Terminal-Symbol und die VMs oben rechts und für die Liste der virtuellen Maschinen.
+- Menü: „Apps & Virtualisierung“ steht jetzt weiter oben, „Hilfe“ unten bei deinem Konto.
+
 ## 5.10.0 – 2026-12-27
 
 **Neu**
