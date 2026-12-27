@@ -1,20 +1,20 @@
 {
   "name": "KiNAS",
-  "version": "5.7.0",
-  "channel": "rc17",
-  "tag": "v5.7.0",
-  "date": 1798331925,
-  "notes": "Neu\n- Plattenwartung: TRIM, SMART-Kurztest und SMART-Langtest lassen sich je Platte ein- und ausschalten und für eine einzelne Platte sofort starten. Neue Platten sind automatisch dabei.\n\nGeändert\n- Datenträger: Die Seite hat jetzt drei Reiter, „Datenträger“, „Plattenwartung“ und „Swap“.\n- RAID: Die Knöpfe eines Verbunds stehen in seiner Kopfzeile. Aufgeklappt zeigt er seine Platten mit Modell, Größe, Seriennummer und ihren Optionen. Fehlt eine Platte oder ist sie defekt, ist der Verbund von selbst offen.\n- Virenschutz: Statt „ClamAV-Programm veraltet“ steht dort jetzt, ob ein neueres Paket bereitliegt oder ob Debian noch keines anbietet.\n\nBehoben\n- Updates: Während eines KiNAS- oder Betriebssystem-Updates und 5 Minuten danach verschickt die Überwachung nichts mehr, weil dabei Dienste kurz neu starten. Was danach noch gestört ist, wird gemeldet.\n- Plattenwartung: Der geplante SMART-Kurztest weckt schlafende Platten nicht mehr auf.",
+  "version": "5.7.1",
+  "channel": "rc18",
+  "tag": "v5.7.1",
+  "date": 1798333934,
+  "notes": "Neu\n- Docker: Ist ein Image mit „@sha256“ auf einen Stand festgelegt, zeigt der Stack das an, denn solche Images werden nie aktualisiert. Die Festlegung lässt sich dort entfernen, bei Datenbanken mit Warnung.\n\nGeändert\n- Plattenwartung: Geplante SMART-Tests laufen nacheinander statt auf allen Platten gleichzeitig. Ist eine Platte fertig, startet die nächste von selbst. Wartende Platten sind gekennzeichnet.\n- Geplante Aufgaben: Docker-Updates und die Docker-Sicherung stehen in einem eigenen aufklappbaren Bereich „Docker“.\n- Systemsicherung: „Einrichten“ öffnet das Fenster sofort. Die Datenträger werden gleichzeitig gelesen und erscheinen darin mit Ladeanzeige. Beim Speichern steht dabei, was gerade passiert.\n- Knöpfe in Dialogen zeigen ein Drehsymbol, wenn etwas länger dauert. Mehrfaches Klicken öffnet dasselbe Fenster nicht mehr mehrfach.",
   "debian": {},
   "debian2": {
-    "13": "5.7.0"
+    "13": "5.7.1"
   },
   "os_upgrade": {},
   "dist": {
     "13": {
-      "version": "5.7.0",
+      "version": "5.7.1",
       "assets": {
-        "py313-x86_64": "kinas-5.7.0-deb13-py313-x86_64.tar.gz"
+        "py313-x86_64": "kinas-5.7.1-deb13-py313-x86_64.tar.gz"
       }
     }
   }

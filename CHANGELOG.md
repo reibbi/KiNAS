@@ -3,6 +3,17 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 5.7.1 – 2026-12-27
+
+**Neu**
+- Docker: Ist ein Image mit „@sha256“ auf einen Stand festgelegt, zeigt der Stack das an, denn solche Images werden nie aktualisiert. Die Festlegung lässt sich dort entfernen, bei Datenbanken mit Warnung.
+
+**Geändert**
+- Plattenwartung: Geplante SMART-Tests laufen nacheinander statt auf allen Platten gleichzeitig. Ist eine Platte fertig, startet die nächste von selbst. Wartende Platten sind gekennzeichnet.
+- Geplante Aufgaben: Docker-Updates und die Docker-Sicherung stehen in einem eigenen aufklappbaren Bereich „Docker“.
+- Systemsicherung: „Einrichten“ öffnet das Fenster sofort. Die Datenträger werden gleichzeitig gelesen und erscheinen darin mit Ladeanzeige. Beim Speichern steht dabei, was gerade passiert.
+- Knöpfe in Dialogen zeigen ein Drehsymbol, wenn etwas länger dauert. Mehrfaches Klicken öffnet dasselbe Fenster nicht mehr mehrfach.
+
 ## 5.7.0 – 2026-12-27
 
 **Neu**
