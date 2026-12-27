@@ -3,6 +3,20 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 5.7.0 – 2026-12-27
+
+**Neu**
+- Plattenwartung: TRIM, SMART-Kurztest und SMART-Langtest lassen sich je Platte ein- und ausschalten und für eine einzelne Platte sofort starten. Neue Platten sind automatisch dabei.
+
+**Geändert**
+- Datenträger: Die Seite hat jetzt drei Reiter, „Datenträger“, „Plattenwartung“ und „Swap“.
+- RAID: Die Knöpfe eines Verbunds stehen in seiner Kopfzeile. Aufgeklappt zeigt er seine Platten mit Modell, Größe, Seriennummer und ihren Optionen. Fehlt eine Platte oder ist sie defekt, ist der Verbund von selbst offen.
+- Virenschutz: Statt „ClamAV-Programm veraltet“ steht dort jetzt, ob ein neueres Paket bereitliegt oder ob Debian noch keines anbietet.
+
+**Behoben**
+- Updates: Während eines KiNAS- oder Betriebssystem-Updates und 5 Minuten danach verschickt die Überwachung nichts mehr, weil dabei Dienste kurz neu starten. Was danach noch gestört ist, wird gemeldet.
+- Plattenwartung: Der geplante SMART-Kurztest weckt schlafende Platten nicht mehr auf.
+
 ## 5.6.1 – 2026-12-27
 
 **Behoben**

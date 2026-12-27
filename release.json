@@ -1,20 +1,20 @@
 {
   "name": "KiNAS",
-  "version": "5.6.1",
-  "channel": "rc16",
-  "tag": "v5.6.1",
-  "date": 1798330872,
-  "notes": "Behoben\n- Fotos, Apps, Docker und WLAN-Controller: Ist der Image-Server kurz überlastet („toomanyrequests“), bricht das Laden nicht mehr gleich ab. KiNAS versucht es gut drei Minuten lang weiter und zeigt das im Protokoll an.\n- Virtuelle Maschinen: Unter „Speicherplatz der VMs“ steht je VM jetzt derselbe Wert wie in der Liste darunter, also was in der VM wirklich belegt ist. Wie groß die Datei auf dem Server ist, steht klein darunter und als blasser Teil im Balken. Die Balken stehen wieder genau untereinander.",
+  "version": "5.7.0",
+  "channel": "rc17",
+  "tag": "v5.7.0",
+  "date": 1798331925,
+  "notes": "Neu\n- Plattenwartung: TRIM, SMART-Kurztest und SMART-Langtest lassen sich je Platte ein- und ausschalten und für eine einzelne Platte sofort starten. Neue Platten sind automatisch dabei.\n\nGeändert\n- Datenträger: Die Seite hat jetzt drei Reiter, „Datenträger“, „Plattenwartung“ und „Swap“.\n- RAID: Die Knöpfe eines Verbunds stehen in seiner Kopfzeile. Aufgeklappt zeigt er seine Platten mit Modell, Größe, Seriennummer und ihren Optionen. Fehlt eine Platte oder ist sie defekt, ist der Verbund von selbst offen.\n- Virenschutz: Statt „ClamAV-Programm veraltet“ steht dort jetzt, ob ein neueres Paket bereitliegt oder ob Debian noch keines anbietet.\n\nBehoben\n- Updates: Während eines KiNAS- oder Betriebssystem-Updates und 5 Minuten danach verschickt die Überwachung nichts mehr, weil dabei Dienste kurz neu starten. Was danach noch gestört ist, wird gemeldet.\n- Plattenwartung: Der geplante SMART-Kurztest weckt schlafende Platten nicht mehr auf.",
   "debian": {},
   "debian2": {
-    "13": "5.6.1"
+    "13": "5.7.0"
   },
   "os_upgrade": {},
   "dist": {
     "13": {
-      "version": "5.6.1",
+      "version": "5.7.0",
       "assets": {
-        "py313-x86_64": "kinas-5.6.1-deb13-py313-x86_64.tar.gz"
+        "py313-x86_64": "kinas-5.7.0-deb13-py313-x86_64.tar.gz"
       }
     }
   }
