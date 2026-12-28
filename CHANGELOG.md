@@ -3,6 +3,17 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 6.3 – 2026-12-28
+
+**Neu**
+- Medienzentrale: Wird ein fertiger Film oder eine Serie nicht in die Bibliothek übernommen, meldet KiNAS das sofort per E-Mail, mit Titel, Grund und einem Knopf. Ein Klick darauf übernimmt den Download. Der Link gilt nur für diesen Download und 7 Tage lang.
+- Medienzentrale: Schlägt ein Download fehl und lädt kein Ersatz, oder verschwindet er spurlos, kommt ebenfalls eine E-Mail mit Grund und dem Knopf „Noch einmal suchen“.
+- App-Center: „Hängende Downloads“ zeigt bei der Medienzentrale alle Fälle mit Grund und passendem Knopf.
+- Medienzentrale: KiNAS lässt die Bibliothek zusätzlich alle 5 Minuten neu einlesen, damit neue Titel sicher erscheinen. Das Intervall ist einstellbar.
+
+**Geändert**
+- Adressen in Benachrichtigungen per E-Mail sind anklickbar.
+
 ## 6.2.2 – 2026-12-28
 
 **Neu**
