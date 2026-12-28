@@ -3,6 +3,11 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 6.2.1 – 2026-12-28
+
+**Geändert**
+- Benutzer & Gruppen → SSH: Hat root oder ein Benutzer schon einen Schlüssel, zum Beispiel einen alten RSA-Schlüssel, kannst du jetzt einen neuen ed25519-Schlüssel hinzufügen oder den alten ersetzen. Beim Ersetzen fragt KiNAS nach und legt den alten beiseite, statt ihn zu löschen.
+
 ## 6.2 – 2026-12-28
 
 **Neu**

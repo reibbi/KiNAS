@@ -1,20 +1,20 @@
 {
   "name": "KiNAS",
-  "version": "6.2",
+  "version": "6.2.1",
   "channel": "stable",
-  "tag": "v6.2",
-  "date": 1798440666,
-  "notes": "Neu\n- Benutzer & Gruppen → SSH: Hat root oder ein Benutzer noch keinen eigenen SSH-Schlüssel, erzeugst du ihn dort mit einem Klick. Danach zeigt KiNAS den öffentlichen Teil zum Kopieren für andere Server. Das können nur Administratoren, vorhandene Schlüssel werden nie überschrieben.\n- Benutzer: Das neue Recht „sudo (root werden)“ legt fest, wer auf der Kommandozeile alles als root ausführen darf. Es enthält „Administrator“.\n\nGeändert\n- Neuinstallation: Der Benutzer, der KiNAS installiert, darf von Anfang an sudo verwenden. Bestehende Installationen ändern sich nicht.",
+  "tag": "v6.2.1",
+  "date": 1798441557,
+  "notes": "Geändert\n- Benutzer & Gruppen → SSH: Hat root oder ein Benutzer schon einen Schlüssel, zum Beispiel einen alten RSA-Schlüssel, kannst du jetzt einen neuen ed25519-Schlüssel hinzufügen oder den alten ersetzen. Beim Ersetzen fragt KiNAS nach und legt den alten beiseite, statt ihn zu löschen.",
   "debian": {},
   "debian2": {
-    "13": "6.2"
+    "13": "6.2.1"
   },
   "os_upgrade": {},
   "dist": {
     "13": {
-      "version": "6.2",
+      "version": "6.2.1",
       "assets": {
-        "py313-x86_64": "kinas-6.2-deb13-py313-x86_64.tar.gz"
+        "py313-x86_64": "kinas-6.2.1-deb13-py313-x86_64.tar.gz"
       }
     }
   }
