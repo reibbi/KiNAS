@@ -3,6 +3,23 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 6.1 – 2026-12-28
+
+**Neu**
+- SSH: Nach der Anmeldung erscheint der Startbildschirm mit Logo, Adresse der Weboberfläche, Hostname und Netz, so wie am Bildschirm des Servers. Wer ihn nicht möchte, legt in seinem Home-Ordner die leere Datei `.hushlogin` an.
+- Kommandozeile: vim ist für alle Benutzer der voreingestellte Editor, mit dem Farbschema „desert“ und ohne Maus, damit Markieren nicht mehr in den visuellen Modus wechselt. Die Farben von `ls` passen dazu. Eigene Einstellungen im Home-Ordner und ein von Hand gewählter Standard-Editor gehen vor.
+
+- Benutzer & Gruppen: Der neue Reiter „SSH“ zeigt die öffentlichen SSH-Schlüssel von root und allen Benutzern, zum Ansehen und Kopieren. Dort schaltest du auch für jeden Benutzer ein oder aus, ob er sich per SSH anmelden darf.
+
+**Geändert**
+- Geplante Aufgaben: Alle Zeitpläne von KiNAS stehen jetzt mit ihrem Namen in `/etc/crontab` statt in einzelnen Dateien unter `/etc/cron.d`. KiNAS ändert dort nur seinen markierten Bereich, eigene Zeilen bleiben erhalten und erscheinen in der Übersicht unter „Vom Betriebssystem“.
+- Funktionsprüfung: Sie meldet Fehler in `/etc/crontab`, weil cron sonst die ganze Datei auslässt.
+
+**Behoben**
+- Geplante Aufgaben: Lief eine Aufgabe länger als 15 Minuten, zum Beispiel eine Systemsicherung, meldete KiNAS sie fälschlich als „nicht ausgeführt“. Jetzt wartet die Überwachung, bis sie fertig ist, und die Liste zeigt „läuft“ auch bei Starts nach Zeitplan. Bricht eine Aufgabe mittendrin ab, steht das jetzt so in der Meldung.
+- Geplante Aufgaben: Zeitpläne, die einen Tag wie `*/2` mit einem Wochentag kombinieren, wurden anders berechnet als von cron und konnten eine falsche Meldung auslösen.
+- Virtuelle Maschinen: Eine Sicherung, die länger als drei Stunden läuft, gilt nicht mehr als ausgeblieben.
+
 ## 6.0.1 – 2026-12-27
 
 **Geändert**
