@@ -1,20 +1,20 @@
 {
   "name": "KiNAS",
-  "version": "6.1",
+  "version": "6.2",
   "channel": "stable",
-  "tag": "v6.1",
-  "date": 1798440161,
-  "notes": "Neu\n- SSH: Nach der Anmeldung erscheint der Startbildschirm mit Logo, Adresse der Weboberfläche, Hostname und Netz, so wie am Bildschirm des Servers. Wer ihn nicht möchte, legt in seinem Home-Ordner die leere Datei .hushlogin an.\n- Kommandozeile: vim ist für alle Benutzer der voreingestellte Editor, mit dem Farbschema „desert“ und ohne Maus, damit Markieren nicht mehr in den visuellen Modus wechselt. Die Farben von ls passen dazu. Eigene Einstellungen im Home-Ordner und ein von Hand gewählter Standard-Editor gehen vor.\n\n- Benutzer & Gruppen: Der neue Reiter „SSH“ zeigt die öffentlichen SSH-Schlüssel von root und allen Benutzern, zum Ansehen und Kopieren. Dort schaltest du auch für jeden Benutzer ein oder aus, ob er sich per SSH anmelden darf.\n\nGeändert\n- Geplante Aufgaben: Alle Zeitpläne von KiNAS stehen jetzt mit ihrem Namen in /etc/crontab statt in einzelnen Dateien unter /etc/cron.d. KiNAS ändert dort nur seinen markierten Bereich, eigene Zeilen bleiben erhalten und erscheinen in der Übersicht unter „Vom Betriebssystem“.\n- Funktionsprüfung: Sie meldet Fehler in /etc/crontab, weil cron sonst die ganze Datei auslässt.\n\nBehoben\n- Geplante Aufgaben: Lief eine Aufgabe länger als 15 Minuten, zum Beispiel eine Systemsicherung, meldete KiNAS sie fälschlich als „nicht ausgeführt“. Jetzt wartet die Überwachung, bis sie fertig ist, und die Liste zeigt „läuft“ auch bei Starts nach Zeitplan. Bricht eine Aufgabe mittendrin ab, steht das jetzt so in der Meldung.\n- Geplante Aufgaben: Zeitpläne, die einen Tag wie */2 mit einem Wochentag kombinieren, wurden anders berechnet als von cron und konnten eine falsche Meldung auslösen.\n- Virtuelle Maschinen: Eine Sicherung, die länger als drei Stunden läuft, gilt nicht mehr als ausgeblieben.",
+  "tag": "v6.2",
+  "date": 1798440666,
+  "notes": "Neu\n- Benutzer & Gruppen → SSH: Hat root oder ein Benutzer noch keinen eigenen SSH-Schlüssel, erzeugst du ihn dort mit einem Klick. Danach zeigt KiNAS den öffentlichen Teil zum Kopieren für andere Server. Das können nur Administratoren, vorhandene Schlüssel werden nie überschrieben.\n- Benutzer: Das neue Recht „sudo (root werden)“ legt fest, wer auf der Kommandozeile alles als root ausführen darf. Es enthält „Administrator“.\n\nGeändert\n- Neuinstallation: Der Benutzer, der KiNAS installiert, darf von Anfang an sudo verwenden. Bestehende Installationen ändern sich nicht.",
   "debian": {},
   "debian2": {
-    "13": "6.1"
+    "13": "6.2"
   },
   "os_upgrade": {},
   "dist": {
     "13": {
-      "version": "6.1",
+      "version": "6.2",
       "assets": {
-        "py313-x86_64": "kinas-6.1-deb13-py313-x86_64.tar.gz"
+        "py313-x86_64": "kinas-6.2-deb13-py313-x86_64.tar.gz"
       }
     }
   }

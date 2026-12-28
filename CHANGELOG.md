@@ -3,6 +3,15 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 6.2 – 2026-12-28
+
+**Neu**
+- Benutzer & Gruppen → SSH: Hat root oder ein Benutzer noch keinen eigenen SSH-Schlüssel, erzeugst du ihn dort mit einem Klick. Danach zeigt KiNAS den öffentlichen Teil zum Kopieren für andere Server. Das können nur Administratoren, vorhandene Schlüssel werden nie überschrieben.
+- Benutzer: Das neue Recht „sudo (root werden)“ legt fest, wer auf der Kommandozeile alles als root ausführen darf. Es enthält „Administrator“.
+
+**Geändert**
+- Neuinstallation: Der Benutzer, der KiNAS installiert, darf von Anfang an sudo verwenden. Bestehende Installationen ändern sich nicht.
+
 ## 6.1 – 2026-12-28
 
 **Neu**
