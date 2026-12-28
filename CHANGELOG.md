@@ -3,6 +3,20 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 6.2.2 – 2026-12-28
+
+**Neu**
+- Geplante Aufgaben: Läuft eine Aufgabe gerade, zeigt „Mitlesen“ live, was sie ausgibt, auch wenn sie nach Zeitplan gestartet ist. Dasselbe geht oben rechts über „Laufende Aktivitäten“.
+
+**Geändert**
+- Geplante Aufgaben: Eine Aufgabe, die schon läuft, lässt sich mit „Jetzt“ nicht ein zweites Mal starten.
+
+**Behoben**
+- „Jetzt“ zeigt die Ausgabe unter „Details“ sofort und nicht erst am Ende.
+- „Abbrechen“ beendet ein eigenes Skript jetzt wirklich, samt allem, was es gestartet hat. Auch ein eingestelltes Zeitlimit beendet nun alles.
+- Aufgaben ohne Protokoll meldeten nach „Jetzt“ einen Fehler, obwohl alles geklappt hatte.
+- Bei Vorgängen mit mehr als 5000 Zeilen Ausgabe blieb die Anzeige im Fenster stehen.
+
 ## 6.2.1 – 2026-12-28
 
 **Geändert**

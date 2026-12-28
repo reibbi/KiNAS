@@ -1,20 +1,20 @@
 {
   "name": "KiNAS",
-  "version": "6.2.1",
+  "version": "6.2.2",
   "channel": "stable",
-  "tag": "v6.2.1",
-  "date": 1798441557,
-  "notes": "Geändert\n- Benutzer & Gruppen → SSH: Hat root oder ein Benutzer schon einen Schlüssel, zum Beispiel einen alten RSA-Schlüssel, kannst du jetzt einen neuen ed25519-Schlüssel hinzufügen oder den alten ersetzen. Beim Ersetzen fragt KiNAS nach und legt den alten beiseite, statt ihn zu löschen.",
+  "tag": "v6.2.2",
+  "date": 1798468717,
+  "notes": "Neu\n- Geplante Aufgaben: Läuft eine Aufgabe gerade, zeigt „Mitlesen“ live, was sie ausgibt, auch wenn sie nach Zeitplan gestartet ist. Dasselbe geht oben rechts über „Laufende Aktivitäten“.\n\nGeändert\n- Geplante Aufgaben: Eine Aufgabe, die schon läuft, lässt sich mit „Jetzt“ nicht ein zweites Mal starten.\n\nBehoben\n- „Jetzt“ zeigt die Ausgabe unter „Details“ sofort und nicht erst am Ende.\n- „Abbrechen“ beendet ein eigenes Skript jetzt wirklich, samt allem, was es gestartet hat. Auch ein eingestelltes Zeitlimit beendet nun alles.\n- Aufgaben ohne Protokoll meldeten nach „Jetzt“ einen Fehler, obwohl alles geklappt hatte.\n- Bei Vorgängen mit mehr als 5000 Zeilen Ausgabe blieb die Anzeige im Fenster stehen.",
   "debian": {},
   "debian2": {
-    "13": "6.2.1"
+    "13": "6.2.2"
   },
   "os_upgrade": {},
   "dist": {
     "13": {
-      "version": "6.2.1",
+      "version": "6.2.2",
       "assets": {
-        "py313-x86_64": "kinas-6.2.1-deb13-py313-x86_64.tar.gz"
+        "py313-x86_64": "kinas-6.2.2-deb13-py313-x86_64.tar.gz"
       }
     }
   }
