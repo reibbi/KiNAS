@@ -1,20 +1,20 @@
 {
   "name": "KiNAS",
-  "version": "6.7",
+  "version": "6.8",
   "channel": "stable",
-  "tag": "v6.7",
-  "date": 1798563132,
-  "notes": "Neu\n- KeyHelp-Backup: Einmal im Monat je Kunde eine 7z mit Webseiten, Mails und Datenbanken, auf Wunsch mit Passwort. Sie entsteht aus den vorhandenen Ständen, der Server wird dafür nicht gebraucht. Eine Anleitung zum Einspielen von Hand liegt dabei. Einstellbar sind Tag, Ordner und wie viele bleiben.\n- KeyHelp-Backup: Folgeauftrag nach jeder Sicherung. Startet ein eigenes Skript, eine geplante Aufgabe oder einen Sicherungsauftrag, zum Beispiel die Kopie auf USB. War eine 7z fällig, wartet er, bis sie fertig ist.",
+  "tag": "v6.8",
+  "date": 1798566806,
+  "notes": "Neu\n- Updates nehmen Rücksicht: Läuft eine Sicherung, ein Virenscan, eine geplante Aufgabe oder ein Upload, startet kein Update dazwischen. Das gilt für KiNAS und das Betriebssystem. Von Hand kannst du warten lassen („Danach starten“) oder nach einer Rückfrage trotzdem aktualisieren.\n- Automatische Updates holen den Termin nach, sobald nichts mehr läuft. Damit nichts dauerhaft hängen bleibt, zählt jeder Vorgang nur eine begrenzte Zeit. Wartet ein Update länger als drei Tage, meldet es die Funktionsprüfung.\n- Sicherungen und Aufgaben, die während eines Updates beginnen würden, warten kurz und starten danach von selbst.",
   "debian": {},
   "debian2": {
-    "13": "6.7"
+    "13": "6.8"
   },
   "os_upgrade": {},
   "dist": {
     "13": {
-      "version": "6.7",
+      "version": "6.8",
       "assets": {
-        "py313-x86_64": "kinas-6.7-deb13-py313-x86_64.tar.gz"
+        "py313-x86_64": "kinas-6.8-deb13-py313-x86_64.tar.gz"
       }
     }
   }

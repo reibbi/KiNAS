@@ -3,6 +3,13 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 6.8 – 2026-12-29
+
+**Neu**
+- Updates nehmen Rücksicht: Läuft eine Sicherung, ein Virenscan, eine geplante Aufgabe oder ein Upload, startet kein Update dazwischen. Das gilt für KiNAS und das Betriebssystem. Von Hand kannst du warten lassen („Danach starten“) oder nach einer Rückfrage trotzdem aktualisieren.
+- Automatische Updates holen den Termin nach, sobald nichts mehr läuft. Damit nichts dauerhaft hängen bleibt, zählt jeder Vorgang nur eine begrenzte Zeit. Wartet ein Update länger als drei Tage, meldet es die Funktionsprüfung.
+- Sicherungen und Aufgaben, die während eines Updates beginnen würden, warten kurz und starten danach von selbst.
+
 ## 6.7 – 2026-12-29
 
 **Neu**
