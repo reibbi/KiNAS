@@ -3,6 +3,15 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 6.3.1 – 2026-12-29
+
+**Geändert**
+- Netzwerk: Beim Umschalten von DHCP auf „Statisch“ trägt KiNAS die Adresse, das Präfix und das Gateway ein, die die Schnittstelle gerade per DHCP hat. Bisher waren die Felder leer oder zeigten einen alten Entwurf.
+
+**Behoben**
+- Netzwerk: Ein Gateway außerhalb des eingestellten Netzes (z.B. wegen eines falschen Präfixes) wird jetzt abgelehnt. Bisher war der Server danach unter Umständen nicht mehr erreichbar.
+- Netzwerk: Das Fenster zum Bearbeiten einer Schnittstelle war am Handy zu breit und schnitt die Felder rechts ab.
+
 ## 6.3 – 2026-12-28
 
 **Neu**

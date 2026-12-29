@@ -1,20 +1,20 @@
 {
   "name": "KiNAS",
-  "version": "6.3",
+  "version": "6.3.1",
   "channel": "stable",
-  "tag": "v6.3",
-  "date": 1798489931,
-  "notes": "Neu\n- Medienzentrale: Wird ein fertiger Film oder eine Serie nicht in die Bibliothek übernommen, meldet KiNAS das sofort per E-Mail, mit Titel, Grund und einem Knopf. Ein Klick darauf übernimmt den Download. Der Link gilt nur für diesen Download und 7 Tage lang.\n- Medienzentrale: Schlägt ein Download fehl und lädt kein Ersatz, oder verschwindet er spurlos, kommt ebenfalls eine E-Mail mit Grund und dem Knopf „Noch einmal suchen“.\n- App-Center: „Hängende Downloads“ zeigt bei der Medienzentrale alle Fälle mit Grund und passendem Knopf.\n- Medienzentrale: KiNAS lässt die Bibliothek zusätzlich alle 5 Minuten neu einlesen, damit neue Titel sicher erscheinen. Das Intervall ist einstellbar.\n\nGeändert\n- Adressen in Benachrichtigungen per E-Mail sind anklickbar.",
+  "tag": "v6.3.1",
+  "date": 1798543382,
+  "notes": "Geändert\n- Netzwerk: Beim Umschalten von DHCP auf „Statisch“ trägt KiNAS die Adresse, das Präfix und das Gateway ein, die die Schnittstelle gerade per DHCP hat. Bisher waren die Felder leer oder zeigten einen alten Entwurf.\n\nBehoben\n- Netzwerk: Ein Gateway außerhalb des eingestellten Netzes (z.B. wegen eines falschen Präfixes) wird jetzt abgelehnt. Bisher war der Server danach unter Umständen nicht mehr erreichbar.\n- Netzwerk: Das Fenster zum Bearbeiten einer Schnittstelle war am Handy zu breit und schnitt die Felder rechts ab.",
   "debian": {},
   "debian2": {
-    "13": "6.3"
+    "13": "6.3.1"
   },
   "os_upgrade": {},
   "dist": {
     "13": {
-      "version": "6.3",
+      "version": "6.3.1",
       "assets": {
-        "py313-x86_64": "kinas-6.3-deb13-py313-x86_64.tar.gz"
+        "py313-x86_64": "kinas-6.3.1-deb13-py313-x86_64.tar.gz"
       }
     }
   }
