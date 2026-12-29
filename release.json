@@ -1,20 +1,20 @@
 {
   "name": "KiNAS",
-  "version": "6.4",
+  "version": "6.5",
   "channel": "stable",
-  "tag": "v6.4",
-  "date": 1798553167,
-  "notes": "Neu\n- KeyHelp-Backup: KiNAS sichert entfernte KeyHelp-Server. Es holt Webseiten, Mails, Datenbanken und wichtige Systemordner per SSH ab und speichert sie verschlüsselt mit vielen Ständen. Übertragen wird nur, was sich geändert hat.\n- KeyHelp-Backup: Neue Domains, Postfächer und Datenbanken kommen von selbst dazu. Verschwindet oder schrumpft etwas auffällig, löscht KiNAS keine alten Stände und meldet sich.\n- KeyHelp-Backup: Jeder Stand lässt sich durchsuchen, als .zip oder .tar.gz herunterladen, in einen Ordner auf dem NAS zurückholen und prüfen. Datenbanken gibt es als .sql.gz.\n- KeyHelp-Backup: Ist der Server nur über WireGuard erreichbar, lässt sich ein angelegter Tunnel auswählen. KiNAS verbindet ihn für den Lauf und trennt ihn danach.\n- KeyHelp-Backup: Für die Datenbanken nutzt KiNAS auf Wunsch die Zugangsdatei, die KeyHelp bei der Installation am Server ablegt. Das Passwort bleibt dort.\n- Terminal: Markieren kopiert, Rechtsklick fügt ein. Für Handy und Tablet gibt es eigene Knöpfe.\n- VM-Konsole: Auch in Textkonsolen kopiert Markieren den Text und ein Rechtsklick fügt ihn ein. Bei grafischen Oberflächen fügt ein Knopf den Text ein.\n- Docker: Konsole direkt im Container, mit bash oder der einfachen Shell des Images, in KiNAS oder in einem eigenen Fenster. Nur für Administratoren.\n- WireGuard-Client: Tunnel lassen sich exportieren und auf einem anderen Server importieren, einzeln oder alle auf einmal, auf Wunsch mit Passwort.\n\nGeändert\n- WireGuard-Client: Am Handy sind alle Knöpfe eines Tunnels ohne seitliches Schieben erreichbar.\n\nBehoben\n- VM-Konsole: Eingetippter Text kam auf VMs mit deutscher Tastatur falsch an, zum Beispiel y statt z und falsche Sonderzeichen.",
+  "tag": "v6.5",
+  "date": 1798554691,
+  "notes": "Neu\n- kinas-toolbox: Netzwerk direkt am Server einstellen, per DHCP oder mit fester Adresse. Das hilft, wenn die Weboberfläche nach einer Änderung nicht mehr erreichbar ist. KiNAS prüft danach Adresse und Router. Klappt es nicht oder bestätigt niemand, gilt wieder die alte Einstellung.\n- kinas-toolbox: Verbindung testen. Prüft der Reihe nach Adresse, Router, Internet und DNS-Server.\n- kinas-toolbox: Server neu starten oder ausschalten. VMs und Container werden vorher sauber beendet.\n- kinas-toolbox: Dienste anzeigen, neu starten und schalten, auch SSH. Fehlgeschlagene Dienste stehen dabei.\n- kinas-toolbox: Passwort eines Benutzers neu setzen, für Anmeldung und Freigaben zugleich.\n- kinas-toolbox: Debian-Updates prüfen und installieren, Uhrzeit abgleichen, Hostname ändern.\n- kinas-toolbox: Zustand der Platten und Speicherplatz ansehen, auch die größten Ordner.\n- kinas-toolbox: Stacks, Container und VMs starten, stoppen und neu starten.\n- kinas-toolbox: KiNAS-Konfiguration verschlüsselt sichern und zurückspielen.",
   "debian": {},
   "debian2": {
-    "13": "6.4"
+    "13": "6.5"
   },
   "os_upgrade": {},
   "dist": {
     "13": {
-      "version": "6.4",
+      "version": "6.5",
       "assets": {
-        "py313-x86_64": "kinas-6.4-deb13-py313-x86_64.tar.gz"
+        "py313-x86_64": "kinas-6.5-deb13-py313-x86_64.tar.gz"
       }
     }
   }

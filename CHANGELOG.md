@@ -3,6 +3,19 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 6.5 – 2026-12-29
+
+**Neu**
+- kinas-toolbox: Netzwerk direkt am Server einstellen, per DHCP oder mit fester Adresse. Das hilft, wenn die Weboberfläche nach einer Änderung nicht mehr erreichbar ist. KiNAS prüft danach Adresse und Router. Klappt es nicht oder bestätigt niemand, gilt wieder die alte Einstellung.
+- kinas-toolbox: Verbindung testen. Prüft der Reihe nach Adresse, Router, Internet und DNS-Server.
+- kinas-toolbox: Server neu starten oder ausschalten. VMs und Container werden vorher sauber beendet.
+- kinas-toolbox: Dienste anzeigen, neu starten und schalten, auch SSH. Fehlgeschlagene Dienste stehen dabei.
+- kinas-toolbox: Passwort eines Benutzers neu setzen, für Anmeldung und Freigaben zugleich.
+- kinas-toolbox: Debian-Updates prüfen und installieren, Uhrzeit abgleichen, Hostname ändern.
+- kinas-toolbox: Zustand der Platten und Speicherplatz ansehen, auch die größten Ordner.
+- kinas-toolbox: Stacks, Container und VMs starten, stoppen und neu starten.
+- kinas-toolbox: KiNAS-Konfiguration verschlüsselt sichern und zurückspielen.
+
 ## 6.4 – 2026-12-29
 
 **Neu**
