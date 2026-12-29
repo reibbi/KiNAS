@@ -3,6 +3,11 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 6.5.1 – 2026-12-29
+
+**Geändert**
+- KeyHelp-Backup: Der Assistent erklärt jetzt Schritt für Schritt, wie die Zugangsdatei für die Datenbanken aussieht und wie du sie am Server anlegst.
+
 ## 6.5 – 2026-12-29
 
 **Neu**

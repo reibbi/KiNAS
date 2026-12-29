@@ -1,20 +1,20 @@
 {
   "name": "KiNAS",
-  "version": "6.5",
+  "version": "6.5.1",
   "channel": "stable",
-  "tag": "v6.5",
-  "date": 1798554691,
-  "notes": "Neu\n- kinas-toolbox: Netzwerk direkt am Server einstellen, per DHCP oder mit fester Adresse. Das hilft, wenn die Weboberfläche nach einer Änderung nicht mehr erreichbar ist. KiNAS prüft danach Adresse und Router. Klappt es nicht oder bestätigt niemand, gilt wieder die alte Einstellung.\n- kinas-toolbox: Verbindung testen. Prüft der Reihe nach Adresse, Router, Internet und DNS-Server.\n- kinas-toolbox: Server neu starten oder ausschalten. VMs und Container werden vorher sauber beendet.\n- kinas-toolbox: Dienste anzeigen, neu starten und schalten, auch SSH. Fehlgeschlagene Dienste stehen dabei.\n- kinas-toolbox: Passwort eines Benutzers neu setzen, für Anmeldung und Freigaben zugleich.\n- kinas-toolbox: Debian-Updates prüfen und installieren, Uhrzeit abgleichen, Hostname ändern.\n- kinas-toolbox: Zustand der Platten und Speicherplatz ansehen, auch die größten Ordner.\n- kinas-toolbox: Stacks, Container und VMs starten, stoppen und neu starten.\n- kinas-toolbox: KiNAS-Konfiguration verschlüsselt sichern und zurückspielen.",
+  "tag": "v6.5.1",
+  "date": 1798555909,
+  "notes": "Geändert\n- KeyHelp-Backup: Der Assistent erklärt jetzt Schritt für Schritt, wie die Zugangsdatei für die Datenbanken aussieht und wie du sie am Server anlegst.",
   "debian": {},
   "debian2": {
-    "13": "6.5"
+    "13": "6.5.1"
   },
   "os_upgrade": {},
   "dist": {
     "13": {
-      "version": "6.5",
+      "version": "6.5.1",
       "assets": {
-        "py313-x86_64": "kinas-6.5-deb13-py313-x86_64.tar.gz"
+        "py313-x86_64": "kinas-6.5.1-deb13-py313-x86_64.tar.gz"
       }
     }
   }
