@@ -3,6 +3,18 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 6.6 – 2026-12-29
+
+**Neu**
+- KeyHelp-Backup: Alle Stände eines Kunden in einer Liste. Webseiten, Mails und Datenbanken lassen sich gemeinsam prüfen, zurückholen und löschen, und ein Kunde lässt sich einzeln sichern.
+- KeyHelp-Backup: Stände direkt auf dem Server einspielen, für einen ganzen Kunden oder nur eine Webseite, Mail-Domain oder Datenbank. KiNAS sichert vorher den jetzigen Zustand. Schlägt eine Datenbank fehl, kommt er von selbst zurück.
+- KeyHelp-Backup: Mehrmals am Tag sichern, zu frei gewählten Stunden. Einstellbar ist, wie viele Tage dabei jeder Stand bleibt.
+- KeyHelp-Backup: Die Ordner für Abgleich und Archiv lassen sich nachträglich ändern, zum Beispiel nach einem Umzug auf einen neuen Server. Ein vorhandenes Archiv wird übernommen.
+- WireGuard-Client: KiNAS zeigt an, wenn zwei Tunnel dasselbe Ziel haben. Sie können nicht gleichzeitig verbunden sein. Das KeyHelp-Backup wartet dann, bis der andere fertig ist.
+
+**Behoben**
+- Terminal und Konsole im Container: Umlaute funktionieren jetzt richtig. Bisher löschte die Rücktaste nur ein halbes Zeichen, und Programme zeigten Umlaute falsch an.
+
 ## 6.5.1 – 2026-12-29
 
 **Geändert**
