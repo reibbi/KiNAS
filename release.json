@@ -1,20 +1,20 @@
 {
   "name": "KiNAS",
-  "version": "6.8",
+  "version": "6.8.1",
   "channel": "stable",
-  "tag": "v6.8",
-  "date": 1798566806,
-  "notes": "Neu\n- Updates nehmen Rücksicht: Läuft eine Sicherung, ein Virenscan, eine geplante Aufgabe oder ein Upload, startet kein Update dazwischen. Das gilt für KiNAS und das Betriebssystem. Von Hand kannst du warten lassen („Danach starten“) oder nach einer Rückfrage trotzdem aktualisieren.\n- Automatische Updates holen den Termin nach, sobald nichts mehr läuft. Damit nichts dauerhaft hängen bleibt, zählt jeder Vorgang nur eine begrenzte Zeit. Wartet ein Update länger als drei Tage, meldet es die Funktionsprüfung.\n- Sicherungen und Aufgaben, die während eines Updates beginnen würden, warten kurz und starten danach von selbst.",
+  "tag": "v6.8.1",
+  "date": 1798573862,
+  "notes": "Geändert\n- Geplante Aufgaben: Startet eine Aufgabe als Folgeauftrag nach dem KeyHelp-Backup, steht das jetzt in der Liste, mit dem Namen des Servers. Ohne eigenen Zeitplan heißt sie nicht mehr „deaktiviert“.\n\nBehoben\n- KeyHelp-Backup: Ging der API-Schlüssel beim Sichern nicht, standen Mails und Datenbanken ohne Kunden da und fehlten beim Einspielen. Mit API-Schlüssel sucht KiNAS die Zuordnung jetzt von selbst im Hintergrund, auch für ältere Stände. Klappt es nicht, warnt KiNAS vor dem Einspielen.",
   "debian": {},
   "debian2": {
-    "13": "6.8"
+    "13": "6.8.1"
   },
   "os_upgrade": {},
   "dist": {
     "13": {
-      "version": "6.8",
+      "version": "6.8.1",
       "assets": {
-        "py313-x86_64": "kinas-6.8-deb13-py313-x86_64.tar.gz"
+        "py313-x86_64": "kinas-6.8.1-deb13-py313-x86_64.tar.gz"
       }
     }
   }

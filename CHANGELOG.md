@@ -3,6 +3,14 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 6.8.1 – 2026-12-29
+
+**Geändert**
+- Geplante Aufgaben: Startet eine Aufgabe als Folgeauftrag nach dem KeyHelp-Backup, steht das jetzt in der Liste, mit dem Namen des Servers. Ohne eigenen Zeitplan heißt sie nicht mehr „deaktiviert“.
+
+**Behoben**
+- KeyHelp-Backup: Ging der API-Schlüssel beim Sichern nicht, standen Mails und Datenbanken ohne Kunden da und fehlten beim Einspielen. Mit API-Schlüssel sucht KiNAS die Zuordnung jetzt von selbst im Hintergrund, auch für ältere Stände. Klappt es nicht, warnt KiNAS vor dem Einspielen.
+
 ## 6.8 – 2026-12-29
 
 **Neu**
