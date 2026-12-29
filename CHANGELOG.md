@@ -3,6 +3,12 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 6.7 – 2026-12-29
+
+**Neu**
+- KeyHelp-Backup: Einmal im Monat je Kunde eine 7z mit Webseiten, Mails und Datenbanken, auf Wunsch mit Passwort. Sie entsteht aus den vorhandenen Ständen, der Server wird dafür nicht gebraucht. Eine Anleitung zum Einspielen von Hand liegt dabei. Einstellbar sind Tag, Ordner und wie viele bleiben.
+- KeyHelp-Backup: Folgeauftrag nach jeder Sicherung. Startet ein eigenes Skript, eine geplante Aufgabe oder einen Sicherungsauftrag, zum Beispiel die Kopie auf USB. War eine 7z fällig, wartet er, bis sie fertig ist.
+
 ## 6.6 – 2026-12-29
 
 **Neu**

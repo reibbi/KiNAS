@@ -1,20 +1,20 @@
 {
   "name": "KiNAS",
-  "version": "6.6",
+  "version": "6.7",
   "channel": "stable",
-  "tag": "v6.6",
-  "date": 1798560924,
-  "notes": "Neu\n- KeyHelp-Backup: Alle Stände eines Kunden in einer Liste. Webseiten, Mails und Datenbanken lassen sich gemeinsam prüfen, zurückholen und löschen, und ein Kunde lässt sich einzeln sichern.\n- KeyHelp-Backup: Stände direkt auf dem Server einspielen, für einen ganzen Kunden oder nur eine Webseite, Mail-Domain oder Datenbank. KiNAS sichert vorher den jetzigen Zustand. Schlägt eine Datenbank fehl, kommt er von selbst zurück.\n- KeyHelp-Backup: Mehrmals am Tag sichern, zu frei gewählten Stunden. Einstellbar ist, wie viele Tage dabei jeder Stand bleibt.\n- KeyHelp-Backup: Die Ordner für Abgleich und Archiv lassen sich nachträglich ändern, zum Beispiel nach einem Umzug auf einen neuen Server. Ein vorhandenes Archiv wird übernommen.\n- WireGuard-Client: KiNAS zeigt an, wenn zwei Tunnel dasselbe Ziel haben. Sie können nicht gleichzeitig verbunden sein. Das KeyHelp-Backup wartet dann, bis der andere fertig ist.\n\nBehoben\n- Terminal und Konsole im Container: Umlaute funktionieren jetzt richtig. Bisher löschte die Rücktaste nur ein halbes Zeichen, und Programme zeigten Umlaute falsch an.",
+  "tag": "v6.7",
+  "date": 1798563132,
+  "notes": "Neu\n- KeyHelp-Backup: Einmal im Monat je Kunde eine 7z mit Webseiten, Mails und Datenbanken, auf Wunsch mit Passwort. Sie entsteht aus den vorhandenen Ständen, der Server wird dafür nicht gebraucht. Eine Anleitung zum Einspielen von Hand liegt dabei. Einstellbar sind Tag, Ordner und wie viele bleiben.\n- KeyHelp-Backup: Folgeauftrag nach jeder Sicherung. Startet ein eigenes Skript, eine geplante Aufgabe oder einen Sicherungsauftrag, zum Beispiel die Kopie auf USB. War eine 7z fällig, wartet er, bis sie fertig ist.",
   "debian": {},
   "debian2": {
-    "13": "6.6"
+    "13": "6.7"
   },
   "os_upgrade": {},
   "dist": {
     "13": {
-      "version": "6.6",
+      "version": "6.7",
       "assets": {
-        "py313-x86_64": "kinas-6.6-deb13-py313-x86_64.tar.gz"
+        "py313-x86_64": "kinas-6.7-deb13-py313-x86_64.tar.gz"
       }
     }
   }
