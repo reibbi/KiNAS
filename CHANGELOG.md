@@ -3,6 +3,25 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 6.4 – 2026-12-29
+
+**Neu**
+- KeyHelp-Backup: KiNAS sichert entfernte KeyHelp-Server. Es holt Webseiten, Mails, Datenbanken und wichtige Systemordner per SSH ab und speichert sie verschlüsselt mit vielen Ständen. Übertragen wird nur, was sich geändert hat.
+- KeyHelp-Backup: Neue Domains, Postfächer und Datenbanken kommen von selbst dazu. Verschwindet oder schrumpft etwas auffällig, löscht KiNAS keine alten Stände und meldet sich.
+- KeyHelp-Backup: Jeder Stand lässt sich durchsuchen, als .zip oder .tar.gz herunterladen, in einen Ordner auf dem NAS zurückholen und prüfen. Datenbanken gibt es als .sql.gz.
+- KeyHelp-Backup: Ist der Server nur über WireGuard erreichbar, lässt sich ein angelegter Tunnel auswählen. KiNAS verbindet ihn für den Lauf und trennt ihn danach.
+- KeyHelp-Backup: Für die Datenbanken nutzt KiNAS auf Wunsch die Zugangsdatei, die KeyHelp bei der Installation am Server ablegt. Das Passwort bleibt dort.
+- Terminal: Markieren kopiert, Rechtsklick fügt ein. Für Handy und Tablet gibt es eigene Knöpfe.
+- VM-Konsole: Auch in Textkonsolen kopiert Markieren den Text und ein Rechtsklick fügt ihn ein. Bei grafischen Oberflächen fügt ein Knopf den Text ein.
+- Docker: Konsole direkt im Container, mit bash oder der einfachen Shell des Images, in KiNAS oder in einem eigenen Fenster. Nur für Administratoren.
+- WireGuard-Client: Tunnel lassen sich exportieren und auf einem anderen Server importieren, einzeln oder alle auf einmal, auf Wunsch mit Passwort.
+
+**Geändert**
+- WireGuard-Client: Am Handy sind alle Knöpfe eines Tunnels ohne seitliches Schieben erreichbar.
+
+**Behoben**
+- VM-Konsole: Eingetippter Text kam auf VMs mit deutscher Tastatur falsch an, zum Beispiel y statt z und falsche Sonderzeichen.
+
 ## 6.3.1 – 2026-12-29
 
 **Geändert**
