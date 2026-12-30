@@ -3,6 +3,20 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 6.12 – 2026-12-30
+
+**Neu**
+- KeyHelp: Neuer Menüpunkt „SSH-Zugang“. Dort stehen für jeden KeyHelp-Server Adresse, Schlüssel, Fingerabdruck und WireGuard-Tunnel an einer Stelle, mit Verbindungstest und Anzeige, wo der Zugang benutzt wird.
+- Neben dem Namen KiNAS steht jetzt „stable“, so wie früher „RC“ bei den Vorabversionen.
+
+**Geändert**
+- KeyHelp-Backup: Im Assistenten und in den Einstellungen wählst du den SSH-Zugang nur noch aus. Beide sind dadurch deutlich kürzer.
+- Domain-Zertifikate: Zum Ablegen bei einem Kunden auf dem KeyHelp-Server reicht jetzt ein SSH-Zugang, ein KeyHelp-Backup ist dafür nicht mehr nötig.
+- Vorhandene Zugänge zieht KiNAS beim Update selbst um. Schlüssel und Fingerabdruck bleiben gleich, am Server ist nichts zu ändern.
+
+**Behoben**
+- API-Zugang: „Benutzt von“ nannte das HTTPS-Zertifikat auch dann, wenn die Oberfläche ein selbstsigniertes Zertifikat verwendet. Ein solcher Zugang ließ sich deshalb nicht löschen.
+
 ## 6.11 – 2026-12-30
 
 **Neu**
