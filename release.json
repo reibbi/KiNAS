@@ -1,20 +1,20 @@
 {
   "name": "KiNAS",
-  "version": "7.0",
+  "version": "7.0.1",
   "channel": "stable",
-  "tag": "v7.0",
-  "date": 1798656435,
-  "notes": "### Neu\n- NEW Seerr: Neuer Reiter „Ansehen“ gleich neben der Übersicht mit allen fertigen Filmen und Serien. Ein Klick öffnet den Player und startet den Titel, angefangene laufen an der letzten Stelle weiter, Serien mit der nächsten Folge. Suchen, nach Genre filtern und auf Filme oder Serien beschränken geht auch dort, Kinder sehen nur, was ihre Altersgrenze erlaubt.\n- NEW Seerr am Fernseher: Nach dem Film kommt die App von selbst wieder nach vorne. Dafür die App einmal neu installieren (Fassung 1.1) und im Reiter „Ansehen“ auf „Erlauben“ gehen.\n\n### Geändert\n- Medienzentrale: Beim Wechseln der Reiter und beim Schließen fragt KiNAS nach, wenn etwas noch nicht gespeichert ist.\n\n### Behoben\n- Apps: NEW Seerr zeigt wieder das aktuelle Logo, bisher blieb nach einem Update bis zu sieben Tage das alte stehen.\n- NEW Seerr: Beim Scrollen in der Übersicht blitzen die Titelbilder nicht mehr auf, neue Titel werden nur noch angehängt.",
+  "tag": "v7.0.1",
+  "date": 1798660095,
+  "notes": "### Geändert\n- NEW Seerr: In „Übersicht“ und „Ansehen“ steht oben links auf jedem Titelbild „Film“ (blau) oder „Serie“ (rot).",
   "debian": {},
   "debian2": {
-    "13": "7.0"
+    "13": "7.0.1"
   },
   "os_upgrade": {},
   "dist": {
     "13": {
-      "version": "7.0",
+      "version": "7.0.1",
       "assets": {
-        "py313-x86_64": "kinas-7.0-deb13-py313-x86_64.tar.gz"
+        "py313-x86_64": "kinas-7.0.1-deb13-py313-x86_64.tar.gz"
       }
     }
   }
