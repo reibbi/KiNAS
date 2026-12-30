@@ -1,20 +1,20 @@
 {
   "name": "KiNAS",
-  "version": "6.13",
+  "version": "6.14",
   "channel": "stable",
-  "tag": "v6.13",
-  "date": 1798636851,
-  "notes": "Neu\n- Reverse Proxy (Netz & Sicherheit): Dienste und Geräte im Heimnetz öffnest du über eigene Namen wie https://fotos.home.example.at, ohne Zertifikatswarnung. Das Wildcard-Zertifikat liegt nur auf KiNAS, an den Geräten ist meist nichts einzustellen.\n- Dienste dieses Servers schlägt KiNAS zum Auswählen vor, bei anderen Geräten genügt die Adresse.\n- KiNAS zeigt genau, was im DNS des Routers stehen muss, und prüft den ganzen Weg: Name, Zertifikat, Gerät und Aufruf.\n- Ohne ausdrückliche Freigabe sind die Namen nur aus dem Heimnetz und über WireGuard erreichbar. Erneuerte Zertifikate übernimmt KiNAS von selbst.\n\nGeändert\n- Zertifikate über KeyHelp pflegst du nur noch an einer Stelle: unter Domain-Zertifikate ausstellen, unter System → Name & Zertifikat mit „Domain-Zertifikat“ für die Oberfläche auswählen. Verlängerungen übernimmt KiNAS von selbst. Ein dort schon über KeyHelp geholtes Zertifikat läuft weiter, bis du umstellst.\n- SSH-Zugang: Beim Tunnel steht jetzt, dass er im WireGuard-Client eingerichtet wird, mit einem Link dorthin.",
+  "tag": "v6.14",
+  "date": 1798640288,
+  "notes": "Neu\n- Reverse Proxy: Ein Eintrag kann mehrere Namen haben, alle führen zum selben Gerät. Die Adresse des Geräts selbst steht als Link daneben.\n- Reverse Proxy: „DNS & Restzeit“ zeigt, welche Adresse der DNS-Server im Netz gerade nennt und wie lange sie noch gemerkt wird. KiNAS erkennt dabei, ob ein alter Eintrag noch im Router steht oder nur zwischengespeichert ist.\n\nGeändert\n- Die Knöpfe „Öffnen“ bei Apps, App-Center, Docker, Fotos und WLAN-Controller führen über den Reverse Proxy, sobald es dort einen Namen für den Dienst gibt, sein Zertifikat gilt und das DNS auf KiNAS zeigt. Sonst öffnen sie wie bisher direkt.\n- Reverse Proxy: Jeder Eintrag steht in einer Zeile mit Ziel, Zugriff, Zertifikat und Knöpfen, weitere Einzelheiten klappst du auf. Ab acht Einträgen gibt es ein Suchfeld.",
   "debian": {},
   "debian2": {
-    "13": "6.13"
+    "13": "6.14"
   },
   "os_upgrade": {},
   "dist": {
     "13": {
-      "version": "6.13",
+      "version": "6.14",
       "assets": {
-        "py313-x86_64": "kinas-6.13-deb13-py313-x86_64.tar.gz"
+        "py313-x86_64": "kinas-6.14-deb13-py313-x86_64.tar.gz"
       }
     }
   }

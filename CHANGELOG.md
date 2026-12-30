@@ -3,6 +3,16 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 6.14 – 2026-12-30
+
+**Neu**
+- Reverse Proxy: Ein Eintrag kann mehrere Namen haben, alle führen zum selben Gerät. Die Adresse des Geräts selbst steht als Link daneben.
+- Reverse Proxy: „DNS & Restzeit“ zeigt, welche Adresse der DNS-Server im Netz gerade nennt und wie lange sie noch gemerkt wird. KiNAS erkennt dabei, ob ein alter Eintrag noch im Router steht oder nur zwischengespeichert ist.
+
+**Geändert**
+- Die Knöpfe „Öffnen“ bei Apps, App-Center, Docker, Fotos und WLAN-Controller führen über den Reverse Proxy, sobald es dort einen Namen für den Dienst gibt, sein Zertifikat gilt und das DNS auf KiNAS zeigt. Sonst öffnen sie wie bisher direkt.
+- Reverse Proxy: Jeder Eintrag steht in einer Zeile mit Ziel, Zugriff, Zertifikat und Knöpfen, weitere Einzelheiten klappst du auf. Ab acht Einträgen gibt es ein Suchfeld.
+
 ## 6.13 – 2026-12-30
 
 **Neu**
