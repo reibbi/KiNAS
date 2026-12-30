@@ -1,20 +1,20 @@
 {
   "name": "KiNAS",
-  "version": "6.9.2",
+  "version": "6.10",
   "channel": "stable",
-  "tag": "v6.9.2",
-  "date": 1798620213,
-  "notes": "Geändert\n- KeyHelp-Backup: „Verbindung testen“ steht jetzt auch oben neben „Jetzt sichern“.",
+  "tag": "v6.10",
+  "date": 1798627293,
+  "notes": "Neu\n- Menü: Eigener Abschnitt „KeyHelp“ mit dem KeyHelp-Backup und den Domain-Zertifikaten.\n- Domain-Zertifikate: Zertifikate von Let's Encrypt für beliebige Domains von KeyHelp-Servern, auch als Wildcard. Jedes Zertifikat hat seinen eigenen Zugang, es können also verschiedene Server sein. Die Domain muss nicht auf diesen Server zeigen, und er muss von außen nicht erreichbar sein.\n- Domain-Zertifikate: KiNAS verlängert sie von selbst und legt sie ab, wo du willst: beim Kunden auf dem KeyHelp-Server (mit SSH-Zugang), in einem Ordner auf diesem NAS, in einer Nextcloud (auf Wunsch als 7z mit Passwort), per E-Mail an mehrere Empfänger als 7z mit Passwort oder zum Herunterladen.\n- Domain-Zertifikate: Ein Testlauf spielt alles durch, ohne ein Zertifikat auszustellen.\n- Medienzentrale: Eigene E-Mail-Empfänger für hängende Downloads, auch mehrere.\n- E-Mail: „Mail-Qualität testen“ führt durch die Prüfung bei mail-tester.com, dazu eine Warnung, wenn der Absender nicht zum Benutzernamen passt.\n- WireGuard-Client: Deutliche Warnung, wenn ein Tunnel alles umleiten würde (0.0.0.0/0), mit Rückfrage beim Speichern und Hinweis in der Liste.\n- KeyHelp-Backup: Die Ausgabe des Folgeauftrags lässt sich direkt dort mitlesen, solange er läuft, und danach als Protokoll ansehen.\n\nBehoben\n- E-Mail: Die interne Kennung der Mails trägt jetzt die Domain des Absenders statt des kurzen Rechnernamens. Damit landen sie seltener im Spam.\n- KeyHelp-Zone: DDNS und Zertifikate ändern sie nicht mehr gleichzeitig.\n- KeyHelp-Backup: Beim Folgeauftrag stand das Ergebnis vom vorigen Mal, solange er noch lief. Jetzt steht dort „läuft gerade“ und danach immer der neueste Lauf, auch wenn die Aufgabe von Hand gestartet wurde.\n- KeyHelp-Backup: „Verbindung testen“ prüft die KeyHelp-API jetzt über den eingestellten Tunnel, so wie es auch die Sicherung macht.\n- Let's Encrypt und DDNS über KeyHelp: Lehnt KeyHelp den API-Schlüssel ab, nennt die Meldung jetzt auch die nicht erlaubte IP-Adresse als Grund.",
   "debian": {},
   "debian2": {
-    "13": "6.9.2"
+    "13": "6.10"
   },
   "os_upgrade": {},
   "dist": {
     "13": {
-      "version": "6.9.2",
+      "version": "6.10",
       "assets": {
-        "py313-x86_64": "kinas-6.9.2-deb13-py313-x86_64.tar.gz"
+        "py313-x86_64": "kinas-6.10-deb13-py313-x86_64.tar.gz"
       }
     }
   }

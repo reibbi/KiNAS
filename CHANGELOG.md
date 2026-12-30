@@ -3,6 +3,25 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 6.10 – 2026-12-30
+
+**Neu**
+- Menü: Eigener Abschnitt „KeyHelp“ mit dem KeyHelp-Backup und den Domain-Zertifikaten.
+- Domain-Zertifikate: Zertifikate von Let's Encrypt für beliebige Domains von KeyHelp-Servern, auch als Wildcard. Jedes Zertifikat hat seinen eigenen Zugang, es können also verschiedene Server sein. Die Domain muss nicht auf diesen Server zeigen, und er muss von außen nicht erreichbar sein.
+- Domain-Zertifikate: KiNAS verlängert sie von selbst und legt sie ab, wo du willst: beim Kunden auf dem KeyHelp-Server (mit SSH-Zugang), in einem Ordner auf diesem NAS, in einer Nextcloud (auf Wunsch als 7z mit Passwort), per E-Mail an mehrere Empfänger als 7z mit Passwort oder zum Herunterladen.
+- Domain-Zertifikate: Ein Testlauf spielt alles durch, ohne ein Zertifikat auszustellen.
+- Medienzentrale: Eigene E-Mail-Empfänger für hängende Downloads, auch mehrere.
+- E-Mail: „Mail-Qualität testen“ führt durch die Prüfung bei mail-tester.com, dazu eine Warnung, wenn der Absender nicht zum Benutzernamen passt.
+- WireGuard-Client: Deutliche Warnung, wenn ein Tunnel alles umleiten würde (0.0.0.0/0), mit Rückfrage beim Speichern und Hinweis in der Liste.
+- KeyHelp-Backup: Die Ausgabe des Folgeauftrags lässt sich direkt dort mitlesen, solange er läuft, und danach als Protokoll ansehen.
+
+**Behoben**
+- E-Mail: Die interne Kennung der Mails trägt jetzt die Domain des Absenders statt des kurzen Rechnernamens. Damit landen sie seltener im Spam.
+- KeyHelp-Zone: DDNS und Zertifikate ändern sie nicht mehr gleichzeitig.
+- KeyHelp-Backup: Beim Folgeauftrag stand das Ergebnis vom vorigen Mal, solange er noch lief. Jetzt steht dort „läuft gerade“ und danach immer der neueste Lauf, auch wenn die Aufgabe von Hand gestartet wurde.
+- KeyHelp-Backup: „Verbindung testen“ prüft die KeyHelp-API jetzt über den eingestellten Tunnel, so wie es auch die Sicherung macht.
+- Let's Encrypt und DDNS über KeyHelp: Lehnt KeyHelp den API-Schlüssel ab, nennt die Meldung jetzt auch die nicht erlaubte IP-Adresse als Grund.
+
 ## 6.9.2 – 2026-12-30
 
 **Geändert**
