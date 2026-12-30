@@ -3,6 +3,16 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 7.2 – 2026-12-30
+
+### Neu
+- NEW Seerr am Fernseher: eigener Player. Filme und Serien laufen direkt in der App, danach bist du wieder in NEW Seerr. Mit Spulen über Pfeiltasten, Spultasten und Zeitbalken, Auswahl von Ton und Untertiteln, Weiterschauen an der letzten Stelle und automatisch der nächsten Folge. Was der Fernseher selbst kann, läuft unverändert, sonst rechnet der Server um. Neue Fassung 1.3 der App.
+- NEW Seerr am Fernseher: Bei Serien lässt sich im eigenen Player die Folge aussuchen.
+- NEW Seerr: neuer Reiter „Einstellungen“. Am Fernseher wählst du dort den internen Player oder wie bisher die eigene Player-App, am Handy und PC verbindest du dort Fernseher und trennst sie wieder.
+
+### Geändert
+- NEW Seerr: „Fernseher verbinden“ steht nicht mehr am Seitenende, sondern in den Einstellungen. Dort ist jetzt auch „Abmelden“.
+
 ## 7.1.1 – 2026-12-30
 
 ### Neu

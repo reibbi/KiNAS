@@ -1,20 +1,20 @@
 {
   "name": "KiNAS",
-  "version": "7.1.1",
+  "version": "7.2",
   "channel": "stable",
-  "tag": "v7.1.1",
-  "date": 1798664491,
-  "notes": "### Neu\n- NEW Seerr: Bei einem Streamingdienst lässt sich jetzt nach „Beliebteste“, „Neueste“ und „Bestbewertet“ sortieren und auf Filme oder Serien eingrenzen. Die Sortierung gibt es auch bei „Filme“ und „Serien“ ohne Dienst.\n\n### Behoben\n- NEW Seerr: Der gewählte Streamingdienst bleibt beim Wechsel der Filter ausgewählt.\n- NEW Seerr am Fernseher: Beim Runterfahren springt die Bildschirmtastatur nicht mehr auf. Die Suche ist dort ein Knopf, das Eingabefeld kommt erst nach OK.\n- NEW Seerr am Fernseher: Der Hinweis „Über anderen Apps einblenden“ verschwindet von selbst, sobald Android die Freigabe meldet, und lässt sich dauerhaft ausblenden. Neue Fassung 1.2 der App.",
+  "tag": "v7.2",
+  "date": 1798667825,
+  "notes": "### Neu\n- NEW Seerr am Fernseher: eigener Player. Filme und Serien laufen direkt in der App, danach bist du wieder in NEW Seerr. Mit Spulen über Pfeiltasten, Spultasten und Zeitbalken, Auswahl von Ton und Untertiteln, Weiterschauen an der letzten Stelle und automatisch der nächsten Folge. Was der Fernseher selbst kann, läuft unverändert, sonst rechnet der Server um. Neue Fassung 1.3 der App.\n- NEW Seerr am Fernseher: Bei Serien lässt sich im eigenen Player die Folge aussuchen.\n- NEW Seerr: neuer Reiter „Einstellungen“. Am Fernseher wählst du dort den internen Player oder wie bisher die eigene Player-App, am Handy und PC verbindest du dort Fernseher und trennst sie wieder.\n\n### Geändert\n- NEW Seerr: „Fernseher verbinden“ steht nicht mehr am Seitenende, sondern in den Einstellungen. Dort ist jetzt auch „Abmelden“.",
   "debian": {},
   "debian2": {
-    "13": "7.1.1"
+    "13": "7.2"
   },
   "os_upgrade": {},
   "dist": {
     "13": {
-      "version": "7.1.1",
+      "version": "7.2",
       "assets": {
-        "py313-x86_64": "kinas-7.1.1-deb13-py313-x86_64.tar.gz"
+        "py313-x86_64": "kinas-7.2-deb13-py313-x86_64.tar.gz"
       }
     }
   }
