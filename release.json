@@ -1,20 +1,20 @@
 {
   "name": "KiNAS",
-  "version": "6.9.1",
+  "version": "6.9.2",
   "channel": "stable",
-  "tag": "v6.9.1",
-  "date": 1798617563,
-  "notes": "Geändert\n- WireGuard-Client: Jeder Tunnel hat einen Knopf „Beschreibung“ mit fertigen Befehlen, in denen sein Name schon steht. Das Fenster öffnet sich nicht mehr nach jedem Speichern.\n- Installation mit einem einzigen Befehl, für root und mit sudo.\n\nBehoben\n- Installation mit sudo -i apt install …: Der Fortschritt erscheint jetzt auch dabei im selben Fenster.",
+  "tag": "v6.9.2",
+  "date": 1798620213,
+  "notes": "Geändert\n- KeyHelp-Backup: „Verbindung testen“ steht jetzt auch oben neben „Jetzt sichern“.",
   "debian": {},
   "debian2": {
-    "13": "6.9.1"
+    "13": "6.9.2"
   },
   "os_upgrade": {},
   "dist": {
     "13": {
-      "version": "6.9.1",
+      "version": "6.9.2",
       "assets": {
-        "py313-x86_64": "kinas-6.9.1-deb13-py313-x86_64.tar.gz"
+        "py313-x86_64": "kinas-6.9.2-deb13-py313-x86_64.tar.gz"
       }
     }
   }
