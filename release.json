@@ -1,20 +1,20 @@
 {
   "name": "KiNAS",
-  "version": "6.19",
+  "version": "7.0",
   "channel": "stable",
-  "tag": "v6.19",
-  "date": 1798653595,
-  "notes": "### Neu\n- NEW Seerr: App für Google TV, ohne Play Store. Am Fernseher in der App „Downloader“ die Adresse öffnen, die im Zahnrad der Medienzentrale (Reiter „Nachrichten“) steht. Die App findet den Server im Heimnetz selbst.\n- NEW Seerr: Am Fernseher mit einem Code anmelden, den man am Handy oder PC eingibt („Fernseher verbinden“). Verbundene Geräte lassen sich dort auch wieder trennen.\n- NEW Seerr erkennt Downloads, die seit 30 Minuten nicht weiterladen, und zeigt sie unter „Braucht dich“.\n- NEW Seerr: laufende Downloads abbrechen. Diese Version wird gesperrt und gleich eine andere gesucht, auf Wunsch in anderer Qualität.\n- Domain-Zertifikate: Zu jedem Zertifikat lässt sich ein Kommentar eintragen, er steht in der Übersicht unter der Domain.\n\n### Geändert\n- NEW Seerr startet mit dem Wünschen („Übersicht“), danach kommen „Downloads“ mit allem, was hängt, und „Benutzer“. Neben „Downloads“ steht, wie viel auf dich wartet.\n- NEW Seerr: „Ansehen“ gibt es jetzt auch bei teilweise vorhandenen Serien und beim Aufruf über https. In der TV-App öffnet es den Titel direkt im Player.\n- Medienzentrale: Die drei Reiter im Zahnrad sind einheitlich aufgebaut, „Speichern“ und „Kinderprofil anlegen“ stehen jetzt unten neben „Schließen“.\n- NEW Seerr: Beim Suchen und Stöbern steht bei gewünschten Titeln jetzt der echte Stand, etwa „lädt 45 %“, „wird gesucht“, „hängt“ oder „vorhanden“.\n- App-Center: Der Hinweis auf hängende Downloads über der Liste ist weg, sie stehen in NEW Seerr und im Zahnrad der Medienzentrale.\n- NEW Seerr: Die Downloads passen sich an den Fernseher an, jede Zeile ist mit der Fernbedienung erreichbar.\n- Oben links steht jetzt der ganze Name, mit dem KiNAS aufgerufen wurde, zum Beispiel nas.beispiel.at. Beim Aufruf über die IP-Adresse steht dort wie bisher der Name des Servers.",
+  "tag": "v7.0",
+  "date": 1798656435,
+  "notes": "### Neu\n- NEW Seerr: Neuer Reiter „Ansehen“ gleich neben der Übersicht mit allen fertigen Filmen und Serien. Ein Klick öffnet den Player und startet den Titel, angefangene laufen an der letzten Stelle weiter, Serien mit der nächsten Folge. Suchen, nach Genre filtern und auf Filme oder Serien beschränken geht auch dort, Kinder sehen nur, was ihre Altersgrenze erlaubt.\n- NEW Seerr am Fernseher: Nach dem Film kommt die App von selbst wieder nach vorne. Dafür die App einmal neu installieren (Fassung 1.1) und im Reiter „Ansehen“ auf „Erlauben“ gehen.\n\n### Geändert\n- Medienzentrale: Beim Wechseln der Reiter und beim Schließen fragt KiNAS nach, wenn etwas noch nicht gespeichert ist.\n\n### Behoben\n- Apps: NEW Seerr zeigt wieder das aktuelle Logo, bisher blieb nach einem Update bis zu sieben Tage das alte stehen.\n- NEW Seerr: Beim Scrollen in der Übersicht blitzen die Titelbilder nicht mehr auf, neue Titel werden nur noch angehängt.",
   "debian": {},
   "debian2": {
-    "13": "6.19"
+    "13": "7.0"
   },
   "os_upgrade": {},
   "dist": {
     "13": {
-      "version": "6.19",
+      "version": "7.0",
       "assets": {
-        "py313-x86_64": "kinas-6.19-deb13-py313-x86_64.tar.gz"
+        "py313-x86_64": "kinas-7.0-deb13-py313-x86_64.tar.gz"
       }
     }
   }

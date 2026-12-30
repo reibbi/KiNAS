@@ -3,6 +3,19 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 7.0 – 2026-12-30
+
+### Neu
+- NEW Seerr: Neuer Reiter „Ansehen“ gleich neben der Übersicht mit allen fertigen Filmen und Serien. Ein Klick öffnet den Player und startet den Titel, angefangene laufen an der letzten Stelle weiter, Serien mit der nächsten Folge. Suchen, nach Genre filtern und auf Filme oder Serien beschränken geht auch dort, Kinder sehen nur, was ihre Altersgrenze erlaubt.
+- NEW Seerr am Fernseher: Nach dem Film kommt die App von selbst wieder nach vorne. Dafür die App einmal neu installieren (Fassung 1.1) und im Reiter „Ansehen“ auf „Erlauben“ gehen.
+
+### Geändert
+- Medienzentrale: Beim Wechseln der Reiter und beim Schließen fragt KiNAS nach, wenn etwas noch nicht gespeichert ist.
+
+### Behoben
+- Apps: NEW Seerr zeigt wieder das aktuelle Logo, bisher blieb nach einem Update bis zu sieben Tage das alte stehen.
+- NEW Seerr: Beim Scrollen in der Übersicht blitzen die Titelbilder nicht mehr auf, neue Titel werden nur noch angehängt.
+
 ## 6.19 – 2026-12-30
 
 ### Neu
