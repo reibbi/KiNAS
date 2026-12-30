@@ -1,20 +1,20 @@
 {
   "name": "KiNAS",
-  "version": "7.2.1",
+  "version": "7.3",
   "channel": "stable",
-  "tag": "v7.2.1",
-  "date": 1798668418,
-  "notes": "### Neu\n- Medienzentrale: neuer Reiter „TV-App“ im Zahnrad mit einer Anleitung, wie NEW Seerr auf den Fernseher kommt. Ist im Reverse Proxy ein Name dafür eingerichtet, steht dieser in der Anleitung, die direkte Adresse im Heimnetz steht zusätzlich dabei.",
+  "tag": "v7.3",
+  "date": 1798671855,
+  "notes": "Für die Neuerungen im Player muss am Fernseher einmal die neue Fassung 1.4 der App über die alte installiert werden (gleicher Weg wie beim ersten Mal).\n\n### Neu\n- NEW Seerr am Fernseher fragt beim Start, wer schaut. Kinderprofile öffnen sich ohne Passwort, das eigene Konto lässt sich mit einer PIN schützen. Es können auch mehrere Konten auf einem Fernseher verbunden sein.\n- NEW Seerr: Vorschau zu jedem Film und jeder Serie mit Hintergrundbild, Bild- und Tonformat, Regie, Laufzeit, Darstellern und Trailer. Dort lassen sich Titel als gesehen oder als Favorit markieren.\n- NEW Seerr: Der Reiter „Ansehen“ zeigt, wie weit man bei einem Titel ist und was man schon gesehen hat, dazu „Weiterschauen“, einen Filter für Favoriten und die Sortierung nach Titel, Jahr, Bewertung oder zuletzt dazugekommen.\n- NEW Seerr zeigt bei „Ansehen“ und „Downloads“, wie viel Platz für Filme und Serien noch frei ist.\n- Player der TV-App: Geschwindigkeit von 0,25x bis 2x und Bildformat Normal, Automatisches Zuschneiden oder Strecken.\n- Player der TV-App: Untertitel für fremdsprachige Stellen erscheinen von selbst. Auf Wunsch laufen Untertitel immer oder nie, Größe, Farbe und Hintergrund sind einstellbar.\n- Player der TV-App spielt Dolby TrueHD, DTS und Dolby Digital auch dann ab, wenn der Fernseher das nicht selbst kann.\n\n### Geändert\n- Player der TV-App: Der Server rechnet nichts mehr um, Filme laufen auch in 4K unverändert. Wer es doch möchte, erlaubt es in den Einstellungen am Fernseher und legt die Bitrate fest.\n- NEW Seerr: „Übersicht“ heißt jetzt „Suche“. Benutzer und Einstellungen sind Symbole oben rechts.\n- Medienzentrale, Anleitung „TV-App“: Schritt 3 erklärt jetzt genau, wo man am Fernseher das Installieren über „Downloader“ erlaubt.",
   "debian": {},
   "debian2": {
-    "13": "7.2.1"
+    "13": "7.3"
   },
   "os_upgrade": {},
   "dist": {
     "13": {
-      "version": "7.2.1",
+      "version": "7.3",
       "assets": {
-        "py313-x86_64": "kinas-7.2.1-deb13-py313-x86_64.tar.gz"
+        "py313-x86_64": "kinas-7.3-deb13-py313-x86_64.tar.gz"
       }
     }
   }

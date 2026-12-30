@@ -3,6 +3,24 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 7.3 – 2026-12-31
+
+Für die Neuerungen im Player muss am Fernseher einmal die neue Fassung 1.4 der App über die alte installiert werden (gleicher Weg wie beim ersten Mal).
+
+### Neu
+- NEW Seerr am Fernseher fragt beim Start, wer schaut. Kinderprofile öffnen sich ohne Passwort, das eigene Konto lässt sich mit einer PIN schützen. Es können auch mehrere Konten auf einem Fernseher verbunden sein.
+- NEW Seerr: Vorschau zu jedem Film und jeder Serie mit Hintergrundbild, Bild- und Tonformat, Regie, Laufzeit, Darstellern und Trailer. Dort lassen sich Titel als gesehen oder als Favorit markieren.
+- NEW Seerr: Der Reiter „Ansehen“ zeigt, wie weit man bei einem Titel ist und was man schon gesehen hat, dazu „Weiterschauen“, einen Filter für Favoriten und die Sortierung nach Titel, Jahr, Bewertung oder zuletzt dazugekommen.
+- NEW Seerr zeigt bei „Ansehen“ und „Downloads“, wie viel Platz für Filme und Serien noch frei ist.
+- Player der TV-App: Geschwindigkeit von 0,25x bis 2x und Bildformat Normal, Automatisches Zuschneiden oder Strecken.
+- Player der TV-App: Untertitel für fremdsprachige Stellen erscheinen von selbst. Auf Wunsch laufen Untertitel immer oder nie, Größe, Farbe und Hintergrund sind einstellbar.
+- Player der TV-App spielt Dolby TrueHD, DTS und Dolby Digital auch dann ab, wenn der Fernseher das nicht selbst kann.
+
+### Geändert
+- Player der TV-App: Der Server rechnet nichts mehr um, Filme laufen auch in 4K unverändert. Wer es doch möchte, erlaubt es in den Einstellungen am Fernseher und legt die Bitrate fest.
+- NEW Seerr: „Übersicht“ heißt jetzt „Suche“. Benutzer und Einstellungen sind Symbole oben rechts.
+- Medienzentrale, Anleitung „TV-App“: Schritt 3 erklärt jetzt genau, wo man am Fernseher das Installieren über „Downloader“ erlaubt.
+
 ## 7.2.1 – 2026-12-30
 
 ### Neu
