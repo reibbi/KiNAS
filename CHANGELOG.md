@@ -3,6 +3,24 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 6.19 – 2026-12-30
+
+### Neu
+- NEW Seerr: App für Google TV, ohne Play Store. Am Fernseher in der App „Downloader“ die Adresse öffnen, die im Zahnrad der Medienzentrale (Reiter „Nachrichten“) steht. Die App findet den Server im Heimnetz selbst.
+- NEW Seerr: Am Fernseher mit einem Code anmelden, den man am Handy oder PC eingibt („Fernseher verbinden“). Verbundene Geräte lassen sich dort auch wieder trennen.
+- NEW Seerr erkennt Downloads, die seit 30 Minuten nicht weiterladen, und zeigt sie unter „Braucht dich“.
+- NEW Seerr: laufende Downloads abbrechen. Diese Version wird gesperrt und gleich eine andere gesucht, auf Wunsch in anderer Qualität.
+- Domain-Zertifikate: Zu jedem Zertifikat lässt sich ein Kommentar eintragen, er steht in der Übersicht unter der Domain.
+
+### Geändert
+- NEW Seerr startet mit dem Wünschen („Übersicht“), danach kommen „Downloads“ mit allem, was hängt, und „Benutzer“. Neben „Downloads“ steht, wie viel auf dich wartet.
+- NEW Seerr: „Ansehen“ gibt es jetzt auch bei teilweise vorhandenen Serien und beim Aufruf über https. In der TV-App öffnet es den Titel direkt im Player.
+- Medienzentrale: Die drei Reiter im Zahnrad sind einheitlich aufgebaut, „Speichern“ und „Kinderprofil anlegen“ stehen jetzt unten neben „Schließen“.
+- NEW Seerr: Beim Suchen und Stöbern steht bei gewünschten Titeln jetzt der echte Stand, etwa „lädt 45 %“, „wird gesucht“, „hängt“ oder „vorhanden“.
+- App-Center: Der Hinweis auf hängende Downloads über der Liste ist weg, sie stehen in NEW Seerr und im Zahnrad der Medienzentrale.
+- NEW Seerr: Die Downloads passen sich an den Fernseher an, jede Zeile ist mit der Fernbedienung erreichbar.
+- Oben links steht jetzt der ganze Name, mit dem KiNAS aufgerufen wurde, zum Beispiel nas.beispiel.at. Beim Aufruf über die IP-Adresse steht dort wie bisher der Name des Servers.
+
 ## 6.18 – 2026-12-30
 
 ### Neu
