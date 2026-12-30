@@ -3,6 +3,11 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 7.2.1 – 2026-12-30
+
+### Neu
+- Medienzentrale: neuer Reiter „TV-App“ im Zahnrad mit einer Anleitung, wie NEW Seerr auf den Fernseher kommt. Ist im Reverse Proxy ein Name dafür eingerichtet, steht dieser in der Anleitung, die direkte Adresse im Heimnetz steht zusätzlich dabei.
+
 ## 7.2 – 2026-12-30
 
 ### Neu

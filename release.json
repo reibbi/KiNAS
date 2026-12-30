@@ -1,20 +1,20 @@
 {
   "name": "KiNAS",
-  "version": "7.2",
+  "version": "7.2.1",
   "channel": "stable",
-  "tag": "v7.2",
-  "date": 1798667825,
-  "notes": "### Neu\n- NEW Seerr am Fernseher: eigener Player. Filme und Serien laufen direkt in der App, danach bist du wieder in NEW Seerr. Mit Spulen über Pfeiltasten, Spultasten und Zeitbalken, Auswahl von Ton und Untertiteln, Weiterschauen an der letzten Stelle und automatisch der nächsten Folge. Was der Fernseher selbst kann, läuft unverändert, sonst rechnet der Server um. Neue Fassung 1.3 der App.\n- NEW Seerr am Fernseher: Bei Serien lässt sich im eigenen Player die Folge aussuchen.\n- NEW Seerr: neuer Reiter „Einstellungen“. Am Fernseher wählst du dort den internen Player oder wie bisher die eigene Player-App, am Handy und PC verbindest du dort Fernseher und trennst sie wieder.\n\n### Geändert\n- NEW Seerr: „Fernseher verbinden“ steht nicht mehr am Seitenende, sondern in den Einstellungen. Dort ist jetzt auch „Abmelden“.",
+  "tag": "v7.2.1",
+  "date": 1798668418,
+  "notes": "### Neu\n- Medienzentrale: neuer Reiter „TV-App“ im Zahnrad mit einer Anleitung, wie NEW Seerr auf den Fernseher kommt. Ist im Reverse Proxy ein Name dafür eingerichtet, steht dieser in der Anleitung, die direkte Adresse im Heimnetz steht zusätzlich dabei.",
   "debian": {},
   "debian2": {
-    "13": "7.2"
+    "13": "7.2.1"
   },
   "os_upgrade": {},
   "dist": {
     "13": {
-      "version": "7.2",
+      "version": "7.2.1",
       "assets": {
-        "py313-x86_64": "kinas-7.2-deb13-py313-x86_64.tar.gz"
+        "py313-x86_64": "kinas-7.2.1-deb13-py313-x86_64.tar.gz"
       }
     }
   }
