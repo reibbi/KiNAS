@@ -3,6 +3,23 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 6.18 – 2026-12-30
+
+### Neu
+- NEW Seerr: Ansicht für den Fernseher, komplett mit der Fernbedienung bedienbar. TV-Browser erkennt die Seite meist selbst, sonst die Adresse mit `/?tv=1` öffnen.
+- NEW Seerr: neues Logo.
+
+### Geändert
+- NEW Seerr: Beim Stöbern und Suchen lädt die Liste beim Scrollen von selbst weiter.
+- NEW Seerr: Die Seite nutzt die ganze Bildschirmbreite, die Größe der Titelbilder ist einstellbar und wird je Gerät gemerkt.
+- NEW Seerr: Streamingdienste und Filter brechen auf mehrere Zeilen um, statt seitlich zu scrollen.
+- Kinderprofil: Die Altersgrenze heißt jetzt eindeutig „bis 12 Jahre (einschließlich)“ statt „ab 12 Jahren“. An der Auswahl der Titel ändert sich nichts.
+- Medienzentrale: Die Benachrichtigungen haben einen eigenen Bereich mit Hauptschalter, ausgeschaltet verschwinden auch die E-Mail-Felder.
+- Medienzentrale: Das Zahnrad im App-Center hat drei Reiter: Einstellungen, Nachrichten und Kinder. Die eigenen Knöpfe dafür entfallen.
+
+### Behoben
+- Medienzentrale: Ohne Meldungen über hängende Downloads wurden sie auch nicht mehr aufgelistet.
+
 ## 6.17 – 2026-12-30
 
 ### Neu
