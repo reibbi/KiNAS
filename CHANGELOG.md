@@ -3,6 +3,21 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 6.11 – 2026-12-30
+
+**Neu**
+- KeyHelp: Neuer Menüpunkt „API-Zugang“. Dort trägst du jeden KeyHelp-Server einmal mit seinem API-Schlüssel ein. KiNAS prüft ihn und zeigt, wo er benutzt wird.
+
+**Geändert**
+- KeyHelp-Backup, Domain-Zertifikate, HTTPS-Zertifikat per DNS und DDNS über KeyHelp: Der API-Zugang wird nur noch ausgewählt. Ein neuer Schlüssel gilt damit sofort überall. Ist noch keiner angelegt, sagt KiNAS das an Ort und Stelle.
+- Vorhandene Schlüssel zieht KiNAS beim Update selbst an die neue Stelle um, du musst nichts neu eintragen.
+- Domain-Zertifikate: Das Fenster zeigt jetzt laufend, worauf KiNAS gerade wartet.
+
+**Behoben**
+- Domain-Zertifikate und HTTPS-Zertifikat per DNS: Beantwortet der Router oder eine Firewall im Netz alle DNS-Anfragen selbst, wartete KiNAS bis zu 10 Minuten je Name vergeblich auf den Prüf-Eintrag. KiNAS erkennt das jetzt und prüft über Cloudflare und Google.
+- Domain-Zertifikate: Nach einem Abbruch blieb der Prüf-Eintrag in KeyHelp stehen und die Meldung war nicht lesbar.
+- Die Menüs oben rechts klappen nicht mehr unter das offene Terminal-Fenster.
+
 ## 6.10 – 2026-12-30
 
 **Neu**

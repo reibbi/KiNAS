@@ -1,20 +1,20 @@
 {
   "name": "KiNAS",
-  "version": "6.10",
+  "version": "6.11",
   "channel": "stable",
-  "tag": "v6.10",
-  "date": 1798627293,
-  "notes": "Neu\n- Menü: Eigener Abschnitt „KeyHelp“ mit dem KeyHelp-Backup und den Domain-Zertifikaten.\n- Domain-Zertifikate: Zertifikate von Let's Encrypt für beliebige Domains von KeyHelp-Servern, auch als Wildcard. Jedes Zertifikat hat seinen eigenen Zugang, es können also verschiedene Server sein. Die Domain muss nicht auf diesen Server zeigen, und er muss von außen nicht erreichbar sein.\n- Domain-Zertifikate: KiNAS verlängert sie von selbst und legt sie ab, wo du willst: beim Kunden auf dem KeyHelp-Server (mit SSH-Zugang), in einem Ordner auf diesem NAS, in einer Nextcloud (auf Wunsch als 7z mit Passwort), per E-Mail an mehrere Empfänger als 7z mit Passwort oder zum Herunterladen.\n- Domain-Zertifikate: Ein Testlauf spielt alles durch, ohne ein Zertifikat auszustellen.\n- Medienzentrale: Eigene E-Mail-Empfänger für hängende Downloads, auch mehrere.\n- E-Mail: „Mail-Qualität testen“ führt durch die Prüfung bei mail-tester.com, dazu eine Warnung, wenn der Absender nicht zum Benutzernamen passt.\n- WireGuard-Client: Deutliche Warnung, wenn ein Tunnel alles umleiten würde (0.0.0.0/0), mit Rückfrage beim Speichern und Hinweis in der Liste.\n- KeyHelp-Backup: Die Ausgabe des Folgeauftrags lässt sich direkt dort mitlesen, solange er läuft, und danach als Protokoll ansehen.\n\nBehoben\n- E-Mail: Die interne Kennung der Mails trägt jetzt die Domain des Absenders statt des kurzen Rechnernamens. Damit landen sie seltener im Spam.\n- KeyHelp-Zone: DDNS und Zertifikate ändern sie nicht mehr gleichzeitig.\n- KeyHelp-Backup: Beim Folgeauftrag stand das Ergebnis vom vorigen Mal, solange er noch lief. Jetzt steht dort „läuft gerade“ und danach immer der neueste Lauf, auch wenn die Aufgabe von Hand gestartet wurde.\n- KeyHelp-Backup: „Verbindung testen“ prüft die KeyHelp-API jetzt über den eingestellten Tunnel, so wie es auch die Sicherung macht.\n- Let's Encrypt und DDNS über KeyHelp: Lehnt KeyHelp den API-Schlüssel ab, nennt die Meldung jetzt auch die nicht erlaubte IP-Adresse als Grund.",
+  "tag": "v6.11",
+  "date": 1798629243,
+  "notes": "Neu\n- KeyHelp: Neuer Menüpunkt „API-Zugang“. Dort trägst du jeden KeyHelp-Server einmal mit seinem API-Schlüssel ein. KiNAS prüft ihn und zeigt, wo er benutzt wird.\n\nGeändert\n- KeyHelp-Backup, Domain-Zertifikate, HTTPS-Zertifikat per DNS und DDNS über KeyHelp: Der API-Zugang wird nur noch ausgewählt. Ein neuer Schlüssel gilt damit sofort überall. Ist noch keiner angelegt, sagt KiNAS das an Ort und Stelle.\n- Vorhandene Schlüssel zieht KiNAS beim Update selbst an die neue Stelle um, du musst nichts neu eintragen.\n- Domain-Zertifikate: Das Fenster zeigt jetzt laufend, worauf KiNAS gerade wartet.\n\nBehoben\n- Domain-Zertifikate und HTTPS-Zertifikat per DNS: Beantwortet der Router oder eine Firewall im Netz alle DNS-Anfragen selbst, wartete KiNAS bis zu 10 Minuten je Name vergeblich auf den Prüf-Eintrag. KiNAS erkennt das jetzt und prüft über Cloudflare und Google.\n- Domain-Zertifikate: Nach einem Abbruch blieb der Prüf-Eintrag in KeyHelp stehen und die Meldung war nicht lesbar.\n- Die Menüs oben rechts klappen nicht mehr unter das offene Terminal-Fenster.",
   "debian": {},
   "debian2": {
-    "13": "6.10"
+    "13": "6.11"
   },
   "os_upgrade": {},
   "dist": {
     "13": {
-      "version": "6.10",
+      "version": "6.11",
       "assets": {
-        "py313-x86_64": "kinas-6.10-deb13-py313-x86_64.tar.gz"
+        "py313-x86_64": "kinas-6.11-deb13-py313-x86_64.tar.gz"
       }
     }
   }
