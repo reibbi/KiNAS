@@ -1,20 +1,20 @@
 {
   "name": "KiNAS",
-  "version": "6.8.1",
+  "version": "6.9",
   "channel": "stable",
-  "tag": "v6.8.1",
-  "date": 1798573862,
-  "notes": "Geändert\n- Geplante Aufgaben: Startet eine Aufgabe als Folgeauftrag nach dem KeyHelp-Backup, steht das jetzt in der Liste, mit dem Namen des Servers. Ohne eigenen Zeitplan heißt sie nicht mehr „deaktiviert“.\n\nBehoben\n- KeyHelp-Backup: Ging der API-Schlüssel beim Sichern nicht, standen Mails und Datenbanken ohne Kunden da und fehlten beim Einspielen. Mit API-Schlüssel sucht KiNAS die Zuordnung jetzt von selbst im Hintergrund, auch für ältere Stände. Klappt es nicht, warnt KiNAS vor dem Einspielen.",
+  "tag": "v6.9",
+  "date": 1798616909,
+  "notes": "Neu\n- WireGuard-Client: Ein Tunnel lässt sich nachträglich umbenennen. KiNAS warnt vorher und sucht den alten Namen in den geplanten Aufgaben und in den Skripten, die sie starten. Du siehst Datei, Zeile und Code und wählst, was KiNAS anpassen soll. Das KeyHelp-Backup zieht von selbst mit. Auf der Konsole: kinas-tunnel rename NAME NEU.\n\nGeändert\n- Netzwerk: Statt „VPN & DDNS“ gibt es jetzt die Reiter WireGuard (Server, Client, Firewall) und DDNS.\n- WireGuard-Client: Schlüssel und weitere Einstellungen sind immer sichtbar. Bei den Schlüsseln steht, welcher gemeint ist und wo er in der WireGuard-Datei steht.",
   "debian": {},
   "debian2": {
-    "13": "6.8.1"
+    "13": "6.9"
   },
   "os_upgrade": {},
   "dist": {
     "13": {
-      "version": "6.8.1",
+      "version": "6.9",
       "assets": {
-        "py313-x86_64": "kinas-6.8.1-deb13-py313-x86_64.tar.gz"
+        "py313-x86_64": "kinas-6.9-deb13-py313-x86_64.tar.gz"
       }
     }
   }

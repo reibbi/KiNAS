@@ -3,6 +3,15 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 6.9 – 2026-12-30
+
+**Neu**
+- WireGuard-Client: Ein Tunnel lässt sich nachträglich umbenennen. KiNAS warnt vorher und sucht den alten Namen in den geplanten Aufgaben und in den Skripten, die sie starten. Du siehst Datei, Zeile und Code und wählst, was KiNAS anpassen soll. Das KeyHelp-Backup zieht von selbst mit. Auf der Konsole: `kinas-tunnel rename NAME NEU`.
+
+**Geändert**
+- Netzwerk: Statt „VPN & DDNS“ gibt es jetzt die Reiter WireGuard (Server, Client, Firewall) und DDNS.
+- WireGuard-Client: Schlüssel und weitere Einstellungen sind immer sichtbar. Bei den Schlüsseln steht, welcher gemeint ist und wo er in der WireGuard-Datei steht.
+
 ## 6.8.1 – 2026-12-29
 
 **Geändert**
