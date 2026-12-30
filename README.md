@@ -19,18 +19,24 @@ Funktionsprüfung und Werkzeugkasten für die Konsole.
 Du brauchst einen Rechner oder eine VM mit **frisch installiertem Debian 13** (64 Bit, x86) und Internet. Netinstall genügt; bei der
 Softwareauswahl nur „SSH-Server“ und „Standard-Systemwerkzeuge“ wählen. Eine Desktop-Umgebung geht auch.
 
-**Am Debian-Rechner als root anmelden** (am Bildschirm oder per SSH) und diese Befehle eingeben:
+**Am Debian-Rechner anmelden** (am Bildschirm oder per SSH) und eingeben:
 
 ```bash
-su -                # oder: sudo -i
-wget -O kinas-installer.deb https://github.com/reibbi/KiNAS/raw/main/kinas-installer.deb
-apt install ./kinas-installer.deb
+su -
+wget -O kinas-installer.deb https://github.com/reibbi/KiNAS/raw/main/kinas-installer.deb && apt install ./kinas-installer.deb
 ```
 
-| Befehl | Was er tut |
+bzw.
+
+```bash
+sudo -i wget -O kinas-installer.deb https://github.com/reibbi/KiNAS/raw/main/kinas-installer.deb && sudo -i apt install ./kinas-installer.deb
+```
+
+| Teil | Was er tut |
 |---|---|
-| `su -` oder `sudo -i` | wird root: `su -` mit dem root-Passwort aus dem Debian-Setup, `sudo -i` mit deinem eigenen Passwort (wenn beim Setup kein root-Passwort vergeben wurde) |
+| `su -` oder `sudo -i` | gibt root-Rechte: `su -` mit dem root-Passwort aus dem Debian-Setup, `sudo -i` mit deinem eigenen Passwort (wenn beim Setup kein root-Passwort vergeben wurde) |
 | `wget -O kinas-installer.deb …` | lädt den KiNAS-Installer (Debian-Paket, 32 KB); `wget` gehört zu den Standard-Systemwerkzeugen (fehlt es: `apt install -y wget`) |
+| `&&` | macht nur weiter, wenn der Download geklappt hat |
 | `apt install ./kinas-installer.deb` | installiert ihn – **das `./` ist wichtig**; danach startet die eigentliche Installation sofort von selbst und zeigt ihren Fortschritt im selben Fenster (einige Minuten), am Ende steht die Adresse da |
 
 Danach im Browser **`https://<IP-des-Rechners>/`** öffnen und mit dem Benutzer anmelden, den der Debian-Installer angelegt hat
