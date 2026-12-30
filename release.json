@@ -1,20 +1,20 @@
 {
   "name": "KiNAS",
-  "version": "6.12",
+  "version": "6.13",
   "channel": "stable",
-  "tag": "v6.12",
-  "date": 1798633791,
-  "notes": "Neu\n- KeyHelp: Neuer Menüpunkt „SSH-Zugang“. Dort stehen für jeden KeyHelp-Server Adresse, Schlüssel, Fingerabdruck und WireGuard-Tunnel an einer Stelle, mit Verbindungstest und Anzeige, wo der Zugang benutzt wird.\n- Neben dem Namen KiNAS steht jetzt „stable“, so wie früher „RC“ bei den Vorabversionen.\n\nGeändert\n- KeyHelp-Backup: Im Assistenten und in den Einstellungen wählst du den SSH-Zugang nur noch aus. Beide sind dadurch deutlich kürzer.\n- Domain-Zertifikate: Zum Ablegen bei einem Kunden auf dem KeyHelp-Server reicht jetzt ein SSH-Zugang, ein KeyHelp-Backup ist dafür nicht mehr nötig.\n- Vorhandene Zugänge zieht KiNAS beim Update selbst um. Schlüssel und Fingerabdruck bleiben gleich, am Server ist nichts zu ändern.\n\nBehoben\n- API-Zugang: „Benutzt von“ nannte das HTTPS-Zertifikat auch dann, wenn die Oberfläche ein selbstsigniertes Zertifikat verwendet. Ein solcher Zugang ließ sich deshalb nicht löschen.",
+  "tag": "v6.13",
+  "date": 1798636851,
+  "notes": "Neu\n- Reverse Proxy (Netz & Sicherheit): Dienste und Geräte im Heimnetz öffnest du über eigene Namen wie https://fotos.home.example.at, ohne Zertifikatswarnung. Das Wildcard-Zertifikat liegt nur auf KiNAS, an den Geräten ist meist nichts einzustellen.\n- Dienste dieses Servers schlägt KiNAS zum Auswählen vor, bei anderen Geräten genügt die Adresse.\n- KiNAS zeigt genau, was im DNS des Routers stehen muss, und prüft den ganzen Weg: Name, Zertifikat, Gerät und Aufruf.\n- Ohne ausdrückliche Freigabe sind die Namen nur aus dem Heimnetz und über WireGuard erreichbar. Erneuerte Zertifikate übernimmt KiNAS von selbst.\n\nGeändert\n- Zertifikate über KeyHelp pflegst du nur noch an einer Stelle: unter Domain-Zertifikate ausstellen, unter System → Name & Zertifikat mit „Domain-Zertifikat“ für die Oberfläche auswählen. Verlängerungen übernimmt KiNAS von selbst. Ein dort schon über KeyHelp geholtes Zertifikat läuft weiter, bis du umstellst.\n- SSH-Zugang: Beim Tunnel steht jetzt, dass er im WireGuard-Client eingerichtet wird, mit einem Link dorthin.",
   "debian": {},
   "debian2": {
-    "13": "6.12"
+    "13": "6.13"
   },
   "os_upgrade": {},
   "dist": {
     "13": {
-      "version": "6.12",
+      "version": "6.13",
       "assets": {
-        "py313-x86_64": "kinas-6.12-deb13-py313-x86_64.tar.gz"
+        "py313-x86_64": "kinas-6.13-deb13-py313-x86_64.tar.gz"
       }
     }
   }

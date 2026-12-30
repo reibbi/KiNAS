@@ -3,6 +3,18 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 6.13 – 2026-12-30
+
+**Neu**
+- Reverse Proxy (Netz & Sicherheit): Dienste und Geräte im Heimnetz öffnest du über eigene Namen wie https://fotos.home.example.at, ohne Zertifikatswarnung. Das Wildcard-Zertifikat liegt nur auf KiNAS, an den Geräten ist meist nichts einzustellen.
+- Dienste dieses Servers schlägt KiNAS zum Auswählen vor, bei anderen Geräten genügt die Adresse.
+- KiNAS zeigt genau, was im DNS des Routers stehen muss, und prüft den ganzen Weg: Name, Zertifikat, Gerät und Aufruf.
+- Ohne ausdrückliche Freigabe sind die Namen nur aus dem Heimnetz und über WireGuard erreichbar. Erneuerte Zertifikate übernimmt KiNAS von selbst.
+
+**Geändert**
+- Zertifikate über KeyHelp pflegst du nur noch an einer Stelle: unter Domain-Zertifikate ausstellen, unter System → Name & Zertifikat mit „Domain-Zertifikat“ für die Oberfläche auswählen. Verlängerungen übernimmt KiNAS von selbst. Ein dort schon über KeyHelp geholtes Zertifikat läuft weiter, bis du umstellst.
+- SSH-Zugang: Beim Tunnel steht jetzt, dass er im WireGuard-Client eingerichtet wird, mit einem Link dorthin.
+
 ## 6.12 – 2026-12-30
 
 **Neu**
