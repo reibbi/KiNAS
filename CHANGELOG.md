@@ -3,6 +3,23 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 6.17 – 2026-12-30
+
+### Neu
+- Medienzentrale: Kinderprofile. Ein eigenes Konto für ein Kind mit Altersgrenze (FSK 0, 6, 12 oder 16) und auf Wunsch erlaubten Uhrzeiten, einzurichten im App-Center über den Knopf „Kinder“ oder gleich bei der Installation der Medienzentrale. Das Kind sieht nur passende Titel, beim Ansehen wie beim Wünschen, und jeder Wunsch braucht die Zustimmung eines Administrators.
+- Medienzentrale: Beim Wünschen lässt sich nach Streamingdiensten stöbern und suchen (Netflix, Prime Video, Disney+, Apple TV+ und weitere, je nach Land), dazu nach Genre, neuen Filmen im Kino und demnächst erscheinenden Titeln.
+- Medienzentrale: Titelseite mit Altersfreigabe, Laufzeit, Genres, Besetzung, Trailer und den Diensten, bei denen ein Titel läuft.
+- Medienzentrale: Administratoren stellen je Benutzer ein, wie viele Filme und Staffeln pro Woche erlaubt sind und ob Wünsche ohne Zustimmung geladen werden.
+- Medienzentrale: Nachricht, wenn ein Wunsch auf Zustimmung wartet, und auf Wunsch auch, wenn ein gewünschter Titel fertig ist.
+- Medienzentrale: Administratoren wählen beim Wünschen die Qualität aus und können sie später ändern.
+
+### Geändert
+- „Seerr Download Solver“ heißt jetzt „NEW Seerr“. Adresse und Port bleiben gleich, der Name steht auch oben auf der Seite.
+
+### Behoben
+- NEW Seerr: Benutzer, die sich zum ersten Mal anmelden, kommen zuverlässig hinein.
+- NEW Seerr: Antwortet die Medienzentrale gerade nicht, zählen richtige Passwörter nicht mehr als Fehlversuche.
+
 ## 6.16 – 2026-12-30
 
 ### Neu

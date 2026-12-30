@@ -1,20 +1,20 @@
 {
   "name": "KiNAS",
-  "version": "6.16",
+  "version": "6.17",
   "channel": "stable",
-  "tag": "v6.16",
-  "date": 1798644027,
-  "notes": "### Neu\n- Seerr Download Solver: eigene, schlanke Webseite der Medienzentrale zum Wünschen und Verfolgen, auch als App am Handy. Du siehst zu jedem Titel, ob er\n  gesucht wird, lädt (mit Prozent und Restzeit), hängt oder fertig ist, und erledigst hängende Downloads mit einem Knopf. Anmelden wie in der\n  Medienzentrale, auch für die Familie: Jeder sieht nur seine eigenen Wünsche, eingreifen dürfen nur Administratoren.\n- Bestehende Installationen bekommen das Portal von selbst, auf dem nächsten freien Port. Die übrigen Container werden dabei nicht neu gestartet, und\n  klappt etwas nicht, bleibt alles wie vorher. Öffnen, Port ändern und ausschalten: App-Center → Medienzentrale → „Hängende Downloads“.\n- Reverse Proxy: KiNAS leert beim Ändern eines Eintrags und bei „DNS & Restzeit“ seinen eigenen DNS-Zwischenspeicher. Dort\n  stehen jetzt auch die Befehle, mit denen Windows, Mac, Linux und Browser ihre gemerkten Adressen samt Restzeit zeigen und löschen.\n\n### Behoben\n- DNS & Restzeit: Feste Einträge im Router mit nur wenigen Sekunden Merkzeit (z.B. UniFi) galten als zwischengespeichert.",
+  "tag": "v6.17",
+  "date": 1798648090,
+  "notes": "### Neu\n- Medienzentrale: Kinderprofile. Ein eigenes Konto für ein Kind mit Altersgrenze (FSK 0, 6, 12 oder 16) und auf Wunsch erlaubten Uhrzeiten, einzurichten im App-Center über den Knopf „Kinder“ oder gleich bei der Installation der Medienzentrale. Das Kind sieht nur passende Titel, beim Ansehen wie beim Wünschen, und jeder Wunsch braucht die Zustimmung eines Administrators.\n- Medienzentrale: Beim Wünschen lässt sich nach Streamingdiensten stöbern und suchen (Netflix, Prime Video, Disney+, Apple TV+ und weitere, je nach Land), dazu nach Genre, neuen Filmen im Kino und demnächst erscheinenden Titeln.\n- Medienzentrale: Titelseite mit Altersfreigabe, Laufzeit, Genres, Besetzung, Trailer und den Diensten, bei denen ein Titel läuft.\n- Medienzentrale: Administratoren stellen je Benutzer ein, wie viele Filme und Staffeln pro Woche erlaubt sind und ob Wünsche ohne Zustimmung geladen werden.\n- Medienzentrale: Nachricht, wenn ein Wunsch auf Zustimmung wartet, und auf Wunsch auch, wenn ein gewünschter Titel fertig ist.\n- Medienzentrale: Administratoren wählen beim Wünschen die Qualität aus und können sie später ändern.\n\n### Geändert\n- „Seerr Download Solver“ heißt jetzt „NEW Seerr“. Adresse und Port bleiben gleich, der Name steht auch oben auf der Seite.\n\n### Behoben\n- NEW Seerr: Benutzer, die sich zum ersten Mal anmelden, kommen zuverlässig hinein.\n- NEW Seerr: Antwortet die Medienzentrale gerade nicht, zählen richtige Passwörter nicht mehr als Fehlversuche.",
   "debian": {},
   "debian2": {
-    "13": "6.16"
+    "13": "6.17"
   },
   "os_upgrade": {},
   "dist": {
     "13": {
-      "version": "6.16",
+      "version": "6.17",
       "assets": {
-        "py313-x86_64": "kinas-6.16-deb13-py313-x86_64.tar.gz"
+        "py313-x86_64": "kinas-6.17-deb13-py313-x86_64.tar.gz"
       }
     }
   }
