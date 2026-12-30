@@ -3,6 +3,27 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 6.16 – 2026-12-30
+
+### Neu
+- **Seerr Download Solver**: eigene, schlanke Webseite der Medienzentrale zum Wünschen und Verfolgen, auch als App am Handy. Du siehst zu jedem Titel, ob er
+  gesucht wird, lädt (mit Prozent und Restzeit), hängt oder fertig ist, und erledigst hängende Downloads mit einem Knopf. Anmelden wie in der
+  Medienzentrale, auch für die Familie: Jeder sieht nur seine eigenen Wünsche, eingreifen dürfen nur Administratoren.
+- Bestehende Installationen bekommen das Portal von selbst, auf dem nächsten freien Port. Die übrigen Container werden dabei nicht neu gestartet, und
+  klappt etwas nicht, bleibt alles wie vorher. Öffnen, Port ändern und ausschalten: App-Center → Medienzentrale → „Hängende Downloads“.
+- **Reverse Proxy**: KiNAS leert beim Ändern eines Eintrags und bei „DNS & Restzeit“ seinen eigenen DNS-Zwischenspeicher. Dort
+  stehen jetzt auch die Befehle, mit denen Windows, Mac, Linux und Browser ihre gemerkten Adressen samt Restzeit zeigen und löschen.
+
+### Behoben
+- **DNS & Restzeit**: Feste Einträge im Router mit nur wenigen Sekunden Merkzeit (z.B. UniFi) galten als zwischengespeichert.
+
+## 6.15 – 2026-12-30
+
+### Neu
+- **Medienzentrale – drei Knöpfe für hängende Downloads**: „Übernehmen“, „Andere Version suchen“ (löscht den Download, sperrt diese Version und
+  sucht gleich eine andere) und „Löschen“ (Download, Eintrag in der Suchliste und Anfrage). Was schon in der Bibliothek ist, bleibt immer erhalten.
+- Alle drei stehen auch als Link in der E-Mail. Vor dem Löschen fragt die Seite nach.
+
 ## 6.14 – 2026-12-30
 
 **Neu**
