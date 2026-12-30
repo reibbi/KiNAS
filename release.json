@@ -1,20 +1,20 @@
 {
   "name": "KiNAS",
-  "version": "7.1",
+  "version": "7.1.1",
   "channel": "stable",
-  "tag": "v7.1",
-  "date": 1798661721,
-  "notes": "### Neu\n- KeyHelp-Backup: Wie oft die 7z je Kunde entsteht, ist jetzt einstellbar: jeden Tag, alle 2 bis 6 Tage, jede Woche, alle 2 Wochen oder wie bisher einmal im Monat. Behalten lassen sich bis zu 366 Stück, der ungefähre Platzbedarf steht im Fenster dabei.\n- Geplante Aufgaben: Die 7z je Kunde steht jetzt unter „Automatisch durch KiNAS“ und im Kalender, mit nächstem Termin und Dauer.",
+  "tag": "v7.1.1",
+  "date": 1798664491,
+  "notes": "### Neu\n- NEW Seerr: Bei einem Streamingdienst lässt sich jetzt nach „Beliebteste“, „Neueste“ und „Bestbewertet“ sortieren und auf Filme oder Serien eingrenzen. Die Sortierung gibt es auch bei „Filme“ und „Serien“ ohne Dienst.\n\n### Behoben\n- NEW Seerr: Der gewählte Streamingdienst bleibt beim Wechsel der Filter ausgewählt.\n- NEW Seerr am Fernseher: Beim Runterfahren springt die Bildschirmtastatur nicht mehr auf. Die Suche ist dort ein Knopf, das Eingabefeld kommt erst nach OK.\n- NEW Seerr am Fernseher: Der Hinweis „Über anderen Apps einblenden“ verschwindet von selbst, sobald Android die Freigabe meldet, und lässt sich dauerhaft ausblenden. Neue Fassung 1.2 der App.",
   "debian": {},
   "debian2": {
-    "13": "7.1"
+    "13": "7.1.1"
   },
   "os_upgrade": {},
   "dist": {
     "13": {
-      "version": "7.1",
+      "version": "7.1.1",
       "assets": {
-        "py313-x86_64": "kinas-7.1-deb13-py313-x86_64.tar.gz"
+        "py313-x86_64": "kinas-7.1.1-deb13-py313-x86_64.tar.gz"
       }
     }
   }

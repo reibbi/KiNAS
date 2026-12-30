@@ -3,6 +3,16 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 7.1.1 – 2026-12-30
+
+### Neu
+- NEW Seerr: Bei einem Streamingdienst lässt sich jetzt nach „Beliebteste“, „Neueste“ und „Bestbewertet“ sortieren und auf Filme oder Serien eingrenzen. Die Sortierung gibt es auch bei „Filme“ und „Serien“ ohne Dienst.
+
+### Behoben
+- NEW Seerr: Der gewählte Streamingdienst bleibt beim Wechsel der Filter ausgewählt.
+- NEW Seerr am Fernseher: Beim Runterfahren springt die Bildschirmtastatur nicht mehr auf. Die Suche ist dort ein Knopf, das Eingabefeld kommt erst nach OK.
+- NEW Seerr am Fernseher: Der Hinweis „Über anderen Apps einblenden“ verschwindet von selbst, sobald Android die Freigabe meldet, und lässt sich dauerhaft ausblenden. Neue Fassung 1.2 der App.
+
 ## 7.1 – 2026-12-30
 
 ### Neu
