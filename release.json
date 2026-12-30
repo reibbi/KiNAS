@@ -1,20 +1,20 @@
 {
   "name": "KiNAS",
-  "version": "7.0.1",
+  "version": "7.1",
   "channel": "stable",
-  "tag": "v7.0.1",
-  "date": 1798660095,
-  "notes": "### Geändert\n- NEW Seerr: In „Übersicht“ und „Ansehen“ steht oben links auf jedem Titelbild „Film“ (blau) oder „Serie“ (rot).",
+  "tag": "v7.1",
+  "date": 1798661721,
+  "notes": "### Neu\n- KeyHelp-Backup: Wie oft die 7z je Kunde entsteht, ist jetzt einstellbar: jeden Tag, alle 2 bis 6 Tage, jede Woche, alle 2 Wochen oder wie bisher einmal im Monat. Behalten lassen sich bis zu 366 Stück, der ungefähre Platzbedarf steht im Fenster dabei.\n- Geplante Aufgaben: Die 7z je Kunde steht jetzt unter „Automatisch durch KiNAS“ und im Kalender, mit nächstem Termin und Dauer.",
   "debian": {},
   "debian2": {
-    "13": "7.0.1"
+    "13": "7.1"
   },
   "os_upgrade": {},
   "dist": {
     "13": {
-      "version": "7.0.1",
+      "version": "7.1",
       "assets": {
-        "py313-x86_64": "kinas-7.0.1-deb13-py313-x86_64.tar.gz"
+        "py313-x86_64": "kinas-7.1-deb13-py313-x86_64.tar.gz"
       }
     }
   }

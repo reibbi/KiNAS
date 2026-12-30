@@ -3,6 +3,12 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 7.1 – 2026-12-30
+
+### Neu
+- KeyHelp-Backup: Wie oft die 7z je Kunde entsteht, ist jetzt einstellbar: jeden Tag, alle 2 bis 6 Tage, jede Woche, alle 2 Wochen oder wie bisher einmal im Monat. Behalten lassen sich bis zu 366 Stück, der ungefähre Platzbedarf steht im Fenster dabei.
+- Geplante Aufgaben: Die 7z je Kunde steht jetzt unter „Automatisch durch KiNAS“ und im Kalender, mit nächstem Termin und Dauer.
+
 ## 7.0.1 – 2026-12-30
 
 ### Geändert
