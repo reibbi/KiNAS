@@ -3,6 +3,15 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 6.9.1 – 2026-12-30
+
+**Geändert**
+- WireGuard-Client: Jeder Tunnel hat einen Knopf „Beschreibung“ mit fertigen Befehlen, in denen sein Name schon steht. Das Fenster öffnet sich nicht mehr nach jedem Speichern.
+- Installation mit einem einzigen Befehl, für root und mit sudo.
+
+**Behoben**
+- Installation mit `sudo -i apt install …`: Der Fortschritt erscheint jetzt auch dabei im selben Fenster.
+
 ## 6.9 – 2026-12-30
 
 **Neu**
