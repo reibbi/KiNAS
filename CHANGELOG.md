@@ -3,6 +3,14 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 7.3.1 – 2026-12-31
+
+### Behoben
+- KeyHelp-Backup: E-Mails einer Domain wurden nicht gesichert, Meldung „got a block match with no basis file“. Auslöser waren liegengebliebene Teilstücke gleichnamiger Dateien aus verschiedenen Mailordnern.
+- KeyHelp-Backup: Scheitert der Vergleich mit den vorhandenen Dateien, holt KiNAS die geänderten Dateien im selben Lauf noch einmal vollständig, statt das Objekt auszulassen.
+- KeyHelp-Backup: Mit einer älteren Fassung des Kopierprogramms rsync konnten in diesem Fall einzelne Dateien veraltet bleiben, gemeldet wurde nur „0 Dateien nicht lesbar“.
+- Benachrichtigungen: Nach einem fehlerhaften KeyHelp-Backup kam keine E-Mail, weil sich das Programm vor dem Versand beendet hat. Das betraf auch Meldungen anderer Hintergrundaufgaben.
+
 ## 7.3 – 2026-12-31
 
 Für die Neuerungen im Player muss am Fernseher einmal die neue Fassung 1.4 der App über die alte installiert werden (gleicher Weg wie beim ersten Mal).
