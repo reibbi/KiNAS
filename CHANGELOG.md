@@ -3,6 +3,22 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 7.3.3 – 2026-12-31
+
+### Neu
+- NEW Seerr am Fernseher: Beim Abspielen springen die Zifferntasten der Fernbedienung, 3, 6 und 9 vor, 1, 4 und 7 zurück, jeweils um 10 Sekunden, 1 Minute und 5 Minuten. Dafür braucht es die neue Fassung 1.6 der TV-App.
+- NEW Seerr: Favoriten tragen unter „Ansehen“ ein rotes Herz auf dem Bild.
+
+### Geändert
+- NEW Seerr am Fernseher: Ein Konto mit PIN fragt nach 5 Minuten ohne Bedienung wieder nach der PIN, bisher nach 30. Das gilt auch nach der Home-Taste und nach dem Standby. Solange ein Film oder Trailer läuft, wird nie gefragt.
+- NEW Seerr am Fernseher: Knöpfe und die Einträge unter „Downloads“ sind kleiner, es passen deutlich mehr auf den Schirm. Der Auswahlrahmen im Menü oben berührt die Nachbarn nicht mehr.
+- NEW Seerr am Fernseher: Der ausgewählte Film wird deutlich größer als seine Nachbarn.
+- NEW Seerr am Fernseher: Die PIN wird nach der letzten Ziffer gleich geprüft, ohne OK. Stimmt sie nicht, bleibt das Ziffernfeld für den nächsten Versuch offen. Bei einer schon vorhandenen PIN braucht es beim ersten Mal noch OK, danach nicht mehr.
+
+### Behoben
+- NEW Seerr: Trailer kommen zuerst in der Sprache, die in der Medienzentrale für Titel und Beschreibungen eingestellt ist. Englische nur noch, wenn es dort keinen gibt.
+- NEW Seerr am Fernseher: Ein Konto mit PIN blieb oft stundenlang offen, weil die Seite im Hintergrund von selbst neue Daten geholt hat. Jetzt zählt nur noch, ob jemand etwas drückt oder ein Film läuft.
+
 ## 7.3.2 – 2026-12-31
 
 ### Neu

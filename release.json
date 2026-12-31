@@ -1,20 +1,20 @@
 {
   "name": "KiNAS",
-  "version": "7.3.2",
+  "version": "7.3.3",
   "channel": "stable",
-  "tag": "v7.3.2",
-  "date": 1798709208,
-  "notes": "### Neu\n- NEW Seerr am Fernseher: Kann der Fernseher einen Film nicht direkt abspielen, rechnet ihn der Server jetzt von selbst um, und ein kurzer Hinweis sagt es. Bild in 4K bleibt davon ausgenommen. In den Einstellungen unter „Umrechnen“ gibt es Automatisch, Nie und feste Grenzen.\n- NEW Seerr: Steht in der Suche ein Titel auf „vorhanden“, lässt er sich dort gleich abspielen. Administratoren können außerdem eine andere Qualität wählen.\n- Trailer laufen am Fernseher in der App und nicht mehr in der YouTube-App. „Zurück“ führt wieder zum Titel.\n\n### Geändert\n- NEW Seerr: Unter „Downloads“ ist alles, was länger als 30 Tage fertig ist, eingeklappt. Ein Knopf zeigt es an.\n- NEW Seerr: Die Bildgröße steht jetzt in den Einstellungen und gilt für alle Seiten samt „Downloads“ und Filminfos.\n- NEW Seerr am Fernseher: Die Bilder in Suche und „Ansehen“ sind von Haus aus kleiner und lassen sich noch weiter verkleinern.\n- Neue Fassung 1.5 der TV-App. Der Hinweis beim Umrechnen und die Trailer in der App brauchen sie, alles andere geht auch mit der bisherigen.\n\n### Behoben\n- NEW Seerr: Filme mit Untertiteln von einer DVD wurden abgelehnt („kann dein Fernseher nicht direkt abspielen“), obwohl Bild und Ton passen. Sie laufen jetzt direkt.",
+  "tag": "v7.3.3",
+  "date": 1798722647,
+  "notes": "### Neu\n- NEW Seerr am Fernseher: Beim Abspielen springen die Zifferntasten der Fernbedienung, 3, 6 und 9 vor, 1, 4 und 7 zurück, jeweils um 10 Sekunden, 1 Minute und 5 Minuten. Dafür braucht es die neue Fassung 1.6 der TV-App.\n- NEW Seerr: Favoriten tragen unter „Ansehen“ ein rotes Herz auf dem Bild.\n\n### Geändert\n- NEW Seerr am Fernseher: Ein Konto mit PIN fragt nach 5 Minuten ohne Bedienung wieder nach der PIN, bisher nach 30. Das gilt auch nach der Home-Taste und nach dem Standby. Solange ein Film oder Trailer läuft, wird nie gefragt.\n- NEW Seerr am Fernseher: Knöpfe und die Einträge unter „Downloads“ sind kleiner, es passen deutlich mehr auf den Schirm. Der Auswahlrahmen im Menü oben berührt die Nachbarn nicht mehr.\n- NEW Seerr am Fernseher: Der ausgewählte Film wird deutlich größer als seine Nachbarn.\n- NEW Seerr am Fernseher: Die PIN wird nach der letzten Ziffer gleich geprüft, ohne OK. Stimmt sie nicht, bleibt das Ziffernfeld für den nächsten Versuch offen. Bei einer schon vorhandenen PIN braucht es beim ersten Mal noch OK, danach nicht mehr.\n\n### Behoben\n- NEW Seerr: Trailer kommen zuerst in der Sprache, die in der Medienzentrale für Titel und Beschreibungen eingestellt ist. Englische nur noch, wenn es dort keinen gibt.\n- NEW Seerr am Fernseher: Ein Konto mit PIN blieb oft stundenlang offen, weil die Seite im Hintergrund von selbst neue Daten geholt hat. Jetzt zählt nur noch, ob jemand etwas drückt oder ein Film läuft.",
   "debian": {},
   "debian2": {
-    "13": "7.3.2"
+    "13": "7.3.3"
   },
   "os_upgrade": {},
   "dist": {
     "13": {
-      "version": "7.3.2",
+      "version": "7.3.3",
       "assets": {
-        "py313-x86_64": "kinas-7.3.2-deb13-py313-x86_64.tar.gz"
+        "py313-x86_64": "kinas-7.3.3-deb13-py313-x86_64.tar.gz"
       }
     }
   }
