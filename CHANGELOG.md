@@ -3,6 +3,15 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 7.4.1 – 2026-12-31
+
+### Geändert
+- NEW Seerr am Fernseher: Filme und Serien werden bei gleicher oder kleinerer Höhe breiter angezeigt. Titel, Jahr und Zustand brauchen darunter nur noch zwei Zeilen.
+
+### Behoben
+- NEW Seerr am Fernseher: Unter „Ansehen“ sprang die Auswahl mit den Pfeiltasten links und rechts manchmal eine Zeile nach oben.
+- NEW Seerr am Fernseher: „Downloads“ bleibt auch bei größer eingestellten Bildern zweispaltig.
+
 ## 7.4 – 2026-12-31
 
 ### Neu

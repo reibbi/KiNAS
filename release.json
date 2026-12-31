@@ -1,20 +1,20 @@
 {
   "name": "KiNAS",
-  "version": "7.4",
+  "version": "7.4.1",
   "channel": "stable",
-  "tag": "v7.4",
-  "date": 1798723737,
-  "notes": "### Neu\n- NEW Seerr am Fernseher: Die TV-App aktualisiert sich selbst. Gibt es eine neue Fassung, fragt sie beim Öffnen nach, holt sie vom eigenen Server und installiert sie. Beim ersten Mal muss man das in Android einmal erlauben. Dafür braucht es die Fassung 1.7, die noch einmal über „Downloader“ installiert wird.\n\n### Geändert\n- NEW Seerr: Eine neue PIN hat immer 4 Ziffern und wird am Fernseher nach der vierten sofort geprüft, auch beim ersten Mal. Vorhandene längere PINs gelten weiter.",
+  "tag": "v7.4.1",
+  "date": 1798725001,
+  "notes": "### Geändert\n- NEW Seerr am Fernseher: Filme und Serien werden bei gleicher oder kleinerer Höhe breiter angezeigt. Titel, Jahr und Zustand brauchen darunter nur noch zwei Zeilen.\n\n### Behoben\n- NEW Seerr am Fernseher: Unter „Ansehen“ sprang die Auswahl mit den Pfeiltasten links und rechts manchmal eine Zeile nach oben.\n- NEW Seerr am Fernseher: „Downloads“ bleibt auch bei größer eingestellten Bildern zweispaltig.",
   "debian": {},
   "debian2": {
-    "13": "7.4"
+    "13": "7.4.1"
   },
   "os_upgrade": {},
   "dist": {
     "13": {
-      "version": "7.4",
+      "version": "7.4.1",
       "assets": {
-        "py313-x86_64": "kinas-7.4-deb13-py313-x86_64.tar.gz"
+        "py313-x86_64": "kinas-7.4.1-deb13-py313-x86_64.tar.gz"
       }
     }
   }
