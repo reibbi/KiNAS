@@ -1,20 +1,20 @@
 {
   "name": "KiNAS",
-  "version": "7.3.3",
+  "version": "7.4",
   "channel": "stable",
-  "tag": "v7.3.3",
-  "date": 1798722647,
-  "notes": "### Neu\n- NEW Seerr am Fernseher: Beim Abspielen springen die Zifferntasten der Fernbedienung, 3, 6 und 9 vor, 1, 4 und 7 zurück, jeweils um 10 Sekunden, 1 Minute und 5 Minuten. Dafür braucht es die neue Fassung 1.6 der TV-App.\n- NEW Seerr: Favoriten tragen unter „Ansehen“ ein rotes Herz auf dem Bild.\n\n### Geändert\n- NEW Seerr am Fernseher: Ein Konto mit PIN fragt nach 5 Minuten ohne Bedienung wieder nach der PIN, bisher nach 30. Das gilt auch nach der Home-Taste und nach dem Standby. Solange ein Film oder Trailer läuft, wird nie gefragt.\n- NEW Seerr am Fernseher: Knöpfe und die Einträge unter „Downloads“ sind kleiner, es passen deutlich mehr auf den Schirm. Der Auswahlrahmen im Menü oben berührt die Nachbarn nicht mehr.\n- NEW Seerr am Fernseher: Der ausgewählte Film wird deutlich größer als seine Nachbarn.\n- NEW Seerr am Fernseher: Die PIN wird nach der letzten Ziffer gleich geprüft, ohne OK. Stimmt sie nicht, bleibt das Ziffernfeld für den nächsten Versuch offen. Bei einer schon vorhandenen PIN braucht es beim ersten Mal noch OK, danach nicht mehr.\n\n### Behoben\n- NEW Seerr: Trailer kommen zuerst in der Sprache, die in der Medienzentrale für Titel und Beschreibungen eingestellt ist. Englische nur noch, wenn es dort keinen gibt.\n- NEW Seerr am Fernseher: Ein Konto mit PIN blieb oft stundenlang offen, weil die Seite im Hintergrund von selbst neue Daten geholt hat. Jetzt zählt nur noch, ob jemand etwas drückt oder ein Film läuft.",
+  "tag": "v7.4",
+  "date": 1798723737,
+  "notes": "### Neu\n- NEW Seerr am Fernseher: Die TV-App aktualisiert sich selbst. Gibt es eine neue Fassung, fragt sie beim Öffnen nach, holt sie vom eigenen Server und installiert sie. Beim ersten Mal muss man das in Android einmal erlauben. Dafür braucht es die Fassung 1.7, die noch einmal über „Downloader“ installiert wird.\n\n### Geändert\n- NEW Seerr: Eine neue PIN hat immer 4 Ziffern und wird am Fernseher nach der vierten sofort geprüft, auch beim ersten Mal. Vorhandene längere PINs gelten weiter.",
   "debian": {},
   "debian2": {
-    "13": "7.3.3"
+    "13": "7.4"
   },
   "os_upgrade": {},
   "dist": {
     "13": {
-      "version": "7.3.3",
+      "version": "7.4",
       "assets": {
-        "py313-x86_64": "kinas-7.3.3-deb13-py313-x86_64.tar.gz"
+        "py313-x86_64": "kinas-7.4-deb13-py313-x86_64.tar.gz"
       }
     }
   }

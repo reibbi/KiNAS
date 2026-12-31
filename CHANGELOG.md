@@ -3,6 +3,14 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 7.4 – 2026-12-31
+
+### Neu
+- NEW Seerr am Fernseher: Die TV-App aktualisiert sich selbst. Gibt es eine neue Fassung, fragt sie beim Öffnen nach, holt sie vom eigenen Server und installiert sie. Beim ersten Mal muss man das in Android einmal erlauben. Dafür braucht es die Fassung 1.7, die noch einmal über „Downloader“ installiert wird.
+
+### Geändert
+- NEW Seerr: Eine neue PIN hat immer 4 Ziffern und wird am Fernseher nach der vierten sofort geprüft, auch beim ersten Mal. Vorhandene längere PINs gelten weiter.
+
 ## 7.3.3 – 2026-12-31
 
 ### Neu
