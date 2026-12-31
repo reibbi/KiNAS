@@ -3,6 +3,22 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 7.3.2 – 2026-12-31
+
+### Neu
+- NEW Seerr am Fernseher: Kann der Fernseher einen Film nicht direkt abspielen, rechnet ihn der Server jetzt von selbst um, und ein kurzer Hinweis sagt es. Bild in 4K bleibt davon ausgenommen. In den Einstellungen unter „Umrechnen“ gibt es Automatisch, Nie und feste Grenzen.
+- NEW Seerr: Steht in der Suche ein Titel auf „vorhanden“, lässt er sich dort gleich abspielen. Administratoren können außerdem eine andere Qualität wählen.
+- Trailer laufen am Fernseher in der App und nicht mehr in der YouTube-App. „Zurück“ führt wieder zum Titel.
+
+### Geändert
+- NEW Seerr: Unter „Downloads“ ist alles, was länger als 30 Tage fertig ist, eingeklappt. Ein Knopf zeigt es an.
+- NEW Seerr: Die Bildgröße steht jetzt in den Einstellungen und gilt für alle Seiten samt „Downloads“ und Filminfos.
+- NEW Seerr am Fernseher: Die Bilder in Suche und „Ansehen“ sind von Haus aus kleiner und lassen sich noch weiter verkleinern.
+- Neue Fassung 1.5 der TV-App. Der Hinweis beim Umrechnen und die Trailer in der App brauchen sie, alles andere geht auch mit der bisherigen.
+
+### Behoben
+- NEW Seerr: Filme mit Untertiteln von einer DVD wurden abgelehnt („kann dein Fernseher nicht direkt abspielen“), obwohl Bild und Ton passen. Sie laufen jetzt direkt.
+
 ## 7.3.1 – 2026-12-31
 
 ### Behoben

@@ -1,20 +1,20 @@
 {
   "name": "KiNAS",
-  "version": "7.3.1",
+  "version": "7.3.2",
   "channel": "stable",
-  "tag": "v7.3.1",
-  "date": 1798704599,
-  "notes": "### Behoben\n- KeyHelp-Backup: E-Mails einer Domain wurden nicht gesichert, Meldung „got a block match with no basis file“. Auslöser waren liegengebliebene Teilstücke gleichnamiger Dateien aus verschiedenen Mailordnern.\n- KeyHelp-Backup: Scheitert der Vergleich mit den vorhandenen Dateien, holt KiNAS die geänderten Dateien im selben Lauf noch einmal vollständig, statt das Objekt auszulassen.\n- KeyHelp-Backup: Mit einer älteren Fassung des Kopierprogramms rsync konnten in diesem Fall einzelne Dateien veraltet bleiben, gemeldet wurde nur „0 Dateien nicht lesbar“.\n- Benachrichtigungen: Nach einem fehlerhaften KeyHelp-Backup kam keine E-Mail, weil sich das Programm vor dem Versand beendet hat. Das betraf auch Meldungen anderer Hintergrundaufgaben.",
+  "tag": "v7.3.2",
+  "date": 1798709208,
+  "notes": "### Neu\n- NEW Seerr am Fernseher: Kann der Fernseher einen Film nicht direkt abspielen, rechnet ihn der Server jetzt von selbst um, und ein kurzer Hinweis sagt es. Bild in 4K bleibt davon ausgenommen. In den Einstellungen unter „Umrechnen“ gibt es Automatisch, Nie und feste Grenzen.\n- NEW Seerr: Steht in der Suche ein Titel auf „vorhanden“, lässt er sich dort gleich abspielen. Administratoren können außerdem eine andere Qualität wählen.\n- Trailer laufen am Fernseher in der App und nicht mehr in der YouTube-App. „Zurück“ führt wieder zum Titel.\n\n### Geändert\n- NEW Seerr: Unter „Downloads“ ist alles, was länger als 30 Tage fertig ist, eingeklappt. Ein Knopf zeigt es an.\n- NEW Seerr: Die Bildgröße steht jetzt in den Einstellungen und gilt für alle Seiten samt „Downloads“ und Filminfos.\n- NEW Seerr am Fernseher: Die Bilder in Suche und „Ansehen“ sind von Haus aus kleiner und lassen sich noch weiter verkleinern.\n- Neue Fassung 1.5 der TV-App. Der Hinweis beim Umrechnen und die Trailer in der App brauchen sie, alles andere geht auch mit der bisherigen.\n\n### Behoben\n- NEW Seerr: Filme mit Untertiteln von einer DVD wurden abgelehnt („kann dein Fernseher nicht direkt abspielen“), obwohl Bild und Ton passen. Sie laufen jetzt direkt.",
   "debian": {},
   "debian2": {
-    "13": "7.3.1"
+    "13": "7.3.2"
   },
   "os_upgrade": {},
   "dist": {
     "13": {
-      "version": "7.3.1",
+      "version": "7.3.2",
       "assets": {
-        "py313-x86_64": "kinas-7.3.1-deb13-py313-x86_64.tar.gz"
+        "py313-x86_64": "kinas-7.3.2-deb13-py313-x86_64.tar.gz"
       }
     }
   }
