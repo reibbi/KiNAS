@@ -3,6 +3,18 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 7.4.2 – 2026-12-31
+
+### Neu
+- NEW Seerr am Fernseher: Kinder können Trailer ansehen, nur zu Titeln innerhalb ihrer Altersgrenze. Lässt sich ein Trailer in der App nicht abspielen, kommt ein Hinweis, YouTube öffnet sich bei Kindern nie. Dafür braucht es die neue Fassung 1.8 der TV-App. Ist 1.7 installiert, bietet die App das Update selbst an, sobald ein Erwachsener sie öffnet.
+- NEW Seerr am Fernseher: Klickgeräusch beim Bewegen und bei OK, ein- und ausschaltbar in den Einstellungen unter „Tastentöne“. Auch das braucht die Fassung 1.8. Es richtet sich nach den Systemtönen des Fernsehers.
+
+### Geändert
+- NEW Seerr am Fernseher: Die Fenster beim Wünschen haben kleinere Schrift. Qualität und „Wünschen“ stehen immer sichtbar unten, bei Filmen ist „Wünschen“ gleich ausgewählt.
+
+### Behoben
+- NEW Seerr am Fernseher: Nach dem Auswählen der Qualität sprang die Auswahl unsichtbar nach oben. Auswahlfelder öffnen jetzt eine eigene kleine Liste, danach steht die Auswahl auf „Wünschen“ oder „Ändern und suchen“.
+
 ## 7.4.1 – 2026-12-31
 
 ### Geändert
