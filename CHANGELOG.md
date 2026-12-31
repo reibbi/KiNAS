@@ -3,6 +3,11 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 7.4.3 – 2026-12-31
+
+### Behoben
+- NEW Seerr: Unter „Downloads“ fehlte bei manchen fertigen Titeln der Knopf „Ansehen“. NEW Seerr sucht sie jetzt selbst in der Bibliothek. Ist ein Titel dort wirklich noch nicht zu finden, steht das dabei.
+
 ## 7.4.2 – 2026-12-31
 
 ### Neu
