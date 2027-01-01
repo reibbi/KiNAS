@@ -3,6 +3,17 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 7.7.2 – 2027-01-01
+
+### Neu
+- KeyHelp-Backup: Bei „7z je Kunde“ gibt es eine Anleitung, wie du eine 7z öffnest und von Hand einspielst. Die Befehle sind für den gewählten Kunden schon fertig ausgefüllt.
+
+### Geändert
+- App-Center: Die Apps zeigen jetzt ihr richtiges Logo statt nur eines Buchstabens.
+
+### Behoben
+- KeyHelp-Backup: Der Befehl in der LIESMICH.txt fragte unsichtbar nach dem Passwort, es sah aus, als ob er hängt.
+
 ## 7.7.1 – 2027-01-01
 
 ### Geändert

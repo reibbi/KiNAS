@@ -1,20 +1,20 @@
 {
   "name": "KiNAS",
-  "version": "7.7.1",
+  "version": "7.7.2",
   "channel": "stable",
-  "tag": "v7.7.1",
-  "date": 1798814574,
-  "notes": "### Geändert\n- Oben links steht neben der Version, wie lange der Server schon läuft. Ein Tipp darauf zeigt, wann er gestartet ist.\n- Docker: Beim Arbeitsspeicher steht jetzt „höchstens“ vor der Obergrenze, damit sie nicht wie Verbrauch aussieht.",
+  "tag": "v7.7.2",
+  "date": 1798817383,
+  "notes": "### Neu\n- KeyHelp-Backup: Bei „7z je Kunde“ gibt es eine Anleitung, wie du eine 7z öffnest und von Hand einspielst. Die Befehle sind für den gewählten Kunden schon fertig ausgefüllt.\n\n### Geändert\n- App-Center: Die Apps zeigen jetzt ihr richtiges Logo statt nur eines Buchstabens.\n\n### Behoben\n- KeyHelp-Backup: Der Befehl in der LIESMICH.txt fragte unsichtbar nach dem Passwort, es sah aus, als ob er hängt.",
   "debian": {},
   "debian2": {
-    "13": "7.7.1"
+    "13": "7.7.2"
   },
   "os_upgrade": {},
   "dist": {
     "13": {
-      "version": "7.7.1",
+      "version": "7.7.2",
       "assets": {
-        "py313-x86_64": "kinas-7.7.1-deb13-py313-x86_64.tar.gz"
+        "py313-x86_64": "kinas-7.7.2-deb13-py313-x86_64.tar.gz"
       }
     }
   }
