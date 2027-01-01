@@ -3,6 +3,11 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 7.7.4 – 2027-01-01
+
+### Geändert
+- Docker am Handy und Tablet: Stacks, Container, Images, Netzwerke und Volumes stehen untereinander statt in einer breiten Tabelle. Seitliches Scrollen ist nicht mehr nötig.
+
 ## 7.7.3 – 2027-01-01
 
 ### Neu

@@ -1,20 +1,20 @@
 {
   "name": "KiNAS",
-  "version": "7.7.3",
+  "version": "7.7.4",
   "channel": "stable",
-  "tag": "v7.7.3",
-  "date": 1798823988,
-  "notes": "### Neu\n- Medienzentrale: Neben dem Usenet-Anbieter und den Indexern trägst du ein, bis wann dein Abo läuft. Die Restzeit steht neben der Überschrift. 14 Tage vorher und nach dem Ablauf bekommst du eine Meldung.\n\n### Geändert\n- NEW Seerr: Bei Titeln, die schon da sind, steht jetzt in der Suche vor dem Abspielen, in welcher Qualität sie geladen sind. Unter „Ansehen“ siehst du die Auflösung bei Filmen gleich unter dem Bild und bei Serien nach dem Antippen, auch wenn die Folgen gemischt sind.\n- NEW Seerr am Fernseher: Der dicke weiße Rahmen ist weg. Der gewählte Film hat nur noch einen feinen Rand und die anderen werden etwas dunkler, gewählte Knöpfe sind hell gefüllt.\n- NEW Seerr: Das Menü oben ist schlichter, ohne Kästchen und Trennlinie. Ein feiner Strich zeigt, wo du bist.\n\n### Behoben\n- NEW Seerr: Nach einer Sprachsuche blieb die Tastatur offen. Sie schließt sich jetzt zwei Sekunden nach dem letzten Wort von selbst. Außerdem verschwand das Suchfeld manchmal, sobald das Mikrofon aufging.",
+  "tag": "v7.7.4",
+  "date": 1798833973,
+  "notes": "### Geändert\n- Docker am Handy und Tablet: Stacks, Container, Images, Netzwerke und Volumes stehen untereinander statt in einer breiten Tabelle. Seitliches Scrollen ist nicht mehr nötig.",
   "debian": {},
   "debian2": {
-    "13": "7.7.3"
+    "13": "7.7.4"
   },
   "os_upgrade": {},
   "dist": {
     "13": {
-      "version": "7.7.3",
+      "version": "7.7.4",
       "assets": {
-        "py313-x86_64": "kinas-7.7.3-deb13-py313-x86_64.tar.gz"
+        "py313-x86_64": "kinas-7.7.4-deb13-py313-x86_64.tar.gz"
       }
     }
   }
