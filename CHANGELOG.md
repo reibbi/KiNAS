@@ -3,6 +3,16 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 7.7.5 – 2027-01-01
+
+### Geändert
+- NEW Seerr am Fernseher: Ist ein Untertitel als Text und als Bild da, nimmt der Player den Text. In der Auswahl steht dabei, welche Spur ein Bild-Untertitel ist.
+- NEW Seerr am Fernseher: Die Knöpfe im Player zeigen Symbole, der Name steht am gewählten Knopf daneben.
+
+### Behoben
+- NEW Seerr am Fernseher: Größe, Farbe und Hintergrund der Untertitel wirken jetzt auch bei Bild-Untertiteln von Blu-ray, DVD und Fernsehen. Dafür braucht es die TV-App 1.9, sie bietet sich beim Öffnen selbst an.
+- NEW Seerr am Fernseher: „Automatisch“ zeigt bei einem Film in deiner Sprache nur noch die fremdsprachigen Stellen und keinen vollen Untertitel mehr.
+
 ## 7.7.4 – 2027-01-01
 
 ### Geändert
