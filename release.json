@@ -1,20 +1,20 @@
 {
   "name": "KiNAS",
-  "version": "7.7",
+  "version": "7.7.1",
   "channel": "stable",
-  "tag": "v7.7",
-  "date": 1798809478,
-  "notes": "### Neu\n- App-Center: „Heliotherm Web“ zeigt ältere Heliotherm-Wärmepumpen ohne Internet-Anschluss im Browser an. Du stellst dort Raum, Warmwasser, Heizkurve und Zeitprogramme ein und siehst COP und Verlauf. Nötig ist ein Wandler von RS232 auf LAN.\n\n### Geändert\n- Docker-Sicherung: Unter „Was wird gesichert?“ steht bei jedem Ordner auch, wie viel davon wirklich gesichert wird. Die Ordner der Medienzentrale sind jetzt alle bekannt und nicht mehr „geschätzt“.\n\n### Behoben\n- Docker-Sicherung: Die Funktionsprüfung meldete bei der Medienzentrale „Auswahl ist größer als die Grenze“, obwohl die Sicherung klein genug war. Sie zählte einzeln gesicherte Unterordner und den Zwischenspeicher mit.",
+  "tag": "v7.7.1",
+  "date": 1798814574,
+  "notes": "### Geändert\n- Oben links steht neben der Version, wie lange der Server schon läuft. Ein Tipp darauf zeigt, wann er gestartet ist.\n- Docker: Beim Arbeitsspeicher steht jetzt „höchstens“ vor der Obergrenze, damit sie nicht wie Verbrauch aussieht.",
   "debian": {},
   "debian2": {
-    "13": "7.7"
+    "13": "7.7.1"
   },
   "os_upgrade": {},
   "dist": {
     "13": {
-      "version": "7.7",
+      "version": "7.7.1",
       "assets": {
-        "py313-x86_64": "kinas-7.7-deb13-py313-x86_64.tar.gz"
+        "py313-x86_64": "kinas-7.7.1-deb13-py313-x86_64.tar.gz"
       }
     }
   }

@@ -3,6 +3,12 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 7.7.1 – 2027-01-01
+
+### Geändert
+- Oben links steht neben der Version, wie lange der Server schon läuft. Ein Tipp darauf zeigt, wann er gestartet ist.
+- Docker: Beim Arbeitsspeicher steht jetzt „höchstens“ vor der Obergrenze, damit sie nicht wie Verbrauch aussieht.
+
 ## 7.7 – 2027-01-01
 
 ### Neu
