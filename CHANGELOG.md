@@ -3,6 +3,18 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 7.6 – 2027-01-01
+
+### Neu
+- Sicherheitsberater: Mit „Ignorieren“ blendest du einen Punkt aus, der bei dir nicht passt, zum Beispiel weil schon der Router eine Firewall hat. Er zählt dann nicht mehr in der Bewertung. Unter „Alle Prüfungen“ holst du ihn zurück. Kritisches wie ein Virenfund wird immer gezeigt.
+
+### Geändert
+- Sicherheitsberater: Gelbe Punkte sagen jetzt, was nicht stimmt, zum Beispiel „Keine Firewall aktiv“. Bisher stand dort der gewünschte Zustand.
+- Das Dashboard erscheint sofort, und jede Karte füllt sich für sich. Bisher blieb die Seite leer, bis auch die langsamste Abfrage fertig war. Beim Zurückkehren steht gleich der letzte Stand da und wird dann aufgefrischt.
+
+### Behoben
+- Das Dashboard las bei jedem Öffnen alle Festplatten, um den RAID-Zustand zu zeigen. Schlafende Platten mussten dafür erst anlaufen. Der Zustand kommt jetzt direkt aus dem System, und die Platten schlafen weiter.
+
 ## 7.5 – 2027-01-01
 
 ### Neu
