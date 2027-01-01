@@ -3,6 +3,19 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 7.7.3 – 2027-01-01
+
+### Neu
+- Medienzentrale: Neben dem Usenet-Anbieter und den Indexern trägst du ein, bis wann dein Abo läuft. Die Restzeit steht neben der Überschrift. 14 Tage vorher und nach dem Ablauf bekommst du eine Meldung.
+
+### Geändert
+- NEW Seerr: Bei Titeln, die schon da sind, steht jetzt in der Suche vor dem Abspielen, in welcher Qualität sie geladen sind. Unter „Ansehen“ siehst du die Auflösung bei Filmen gleich unter dem Bild und bei Serien nach dem Antippen, auch wenn die Folgen gemischt sind.
+- NEW Seerr am Fernseher: Der dicke weiße Rahmen ist weg. Der gewählte Film hat nur noch einen feinen Rand und die anderen werden etwas dunkler, gewählte Knöpfe sind hell gefüllt.
+- NEW Seerr: Das Menü oben ist schlichter, ohne Kästchen und Trennlinie. Ein feiner Strich zeigt, wo du bist.
+
+### Behoben
+- NEW Seerr: Nach einer Sprachsuche blieb die Tastatur offen. Sie schließt sich jetzt zwei Sekunden nach dem letzten Wort von selbst. Außerdem verschwand das Suchfeld manchmal, sobald das Mikrofon aufging.
+
 ## 7.7.2 – 2027-01-01
 
 ### Neu
