@@ -3,6 +3,17 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 7.5 – 2027-01-01
+
+### Neu
+- Dateisysteme: Die Glocke bei jedem Dateisystem legt fest, ab welcher Belegung KiNAS warnt. Zur Wahl stehen die allgemeinen Grenzen, eigene Grenzen in Prozent oder gar keine Warnung. Eigene Grenzen bleiben auch nach dem Umbenennen erhalten.
+
+### Geändert
+- Die Balken für belegten Speicher färben sich jetzt genau an den Warngrenzen, auf dem Dashboard, unter „Dateisysteme“ und im Ressourcenmonitor.
+
+### Behoben
+- War die Verbindung beim Öffnen einer Seite kurz unterbrochen, zum Beispiel nach einem Update, erschien ein technischer Ladefehler, und die Seite ging bis zum Neuladen nicht mehr auf. KiNAS wartet jetzt auf die Verbindung und lädt von selbst neu.
+
 ## 7.4.3 – 2026-12-31
 
 ### Behoben

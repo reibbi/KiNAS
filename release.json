@@ -1,20 +1,20 @@
 {
   "name": "KiNAS",
-  "version": "7.4.3",
+  "version": "7.5",
   "channel": "stable",
-  "tag": "v7.4.3",
-  "date": 1798754471,
-  "notes": "### Behoben\n- NEW Seerr: Unter „Downloads“ fehlte bei manchen fertigen Titeln der Knopf „Ansehen“. NEW Seerr sucht sie jetzt selbst in der Bibliothek. Ist ein Titel dort wirklich noch nicht zu finden, steht das dabei.",
+  "tag": "v7.5",
+  "date": 1798787631,
+  "notes": "### Neu\n- Dateisysteme: Die Glocke bei jedem Dateisystem legt fest, ab welcher Belegung KiNAS warnt. Zur Wahl stehen die allgemeinen Grenzen, eigene Grenzen in Prozent oder gar keine Warnung. Eigene Grenzen bleiben auch nach dem Umbenennen erhalten.\n\n### Geändert\n- Die Balken für belegten Speicher färben sich jetzt genau an den Warngrenzen, auf dem Dashboard, unter „Dateisysteme“ und im Ressourcenmonitor.\n\n### Behoben\n- War die Verbindung beim Öffnen einer Seite kurz unterbrochen, zum Beispiel nach einem Update, erschien ein technischer Ladefehler, und die Seite ging bis zum Neuladen nicht mehr auf. KiNAS wartet jetzt auf die Verbindung und lädt von selbst neu.",
   "debian": {},
   "debian2": {
-    "13": "7.4.3"
+    "13": "7.5"
   },
   "os_upgrade": {},
   "dist": {
     "13": {
-      "version": "7.4.3",
+      "version": "7.5",
       "assets": {
-        "py313-x86_64": "kinas-7.4.3-deb13-py313-x86_64.tar.gz"
+        "py313-x86_64": "kinas-7.5-deb13-py313-x86_64.tar.gz"
       }
     }
   }
