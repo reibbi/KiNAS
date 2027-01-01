@@ -3,6 +3,17 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 7.7 – 2027-01-01
+
+### Neu
+- App-Center: „Heliotherm Web“ zeigt ältere Heliotherm-Wärmepumpen ohne Internet-Anschluss im Browser an. Du stellst dort Raum, Warmwasser, Heizkurve und Zeitprogramme ein und siehst COP und Verlauf. Nötig ist ein Wandler von RS232 auf LAN.
+
+### Geändert
+- Docker-Sicherung: Unter „Was wird gesichert?“ steht bei jedem Ordner auch, wie viel davon wirklich gesichert wird. Die Ordner der Medienzentrale sind jetzt alle bekannt und nicht mehr „geschätzt“.
+
+### Behoben
+- Docker-Sicherung: Die Funktionsprüfung meldete bei der Medienzentrale „Auswahl ist größer als die Grenze“, obwohl die Sicherung klein genug war. Sie zählte einzeln gesicherte Unterordner und den Zwischenspeicher mit.
+
 ## 7.6 – 2027-01-01
 
 ### Neu

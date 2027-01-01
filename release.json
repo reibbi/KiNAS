@@ -1,20 +1,20 @@
 {
   "name": "KiNAS",
-  "version": "7.6",
+  "version": "7.7",
   "channel": "stable",
-  "tag": "v7.6",
-  "date": 1798808729,
-  "notes": "### Neu\n- Sicherheitsberater: Mit „Ignorieren“ blendest du einen Punkt aus, der bei dir nicht passt, zum Beispiel weil schon der Router eine Firewall hat. Er zählt dann nicht mehr in der Bewertung. Unter „Alle Prüfungen“ holst du ihn zurück. Kritisches wie ein Virenfund wird immer gezeigt.\n\n### Geändert\n- Sicherheitsberater: Gelbe Punkte sagen jetzt, was nicht stimmt, zum Beispiel „Keine Firewall aktiv“. Bisher stand dort der gewünschte Zustand.\n- Das Dashboard erscheint sofort, und jede Karte füllt sich für sich. Bisher blieb die Seite leer, bis auch die langsamste Abfrage fertig war. Beim Zurückkehren steht gleich der letzte Stand da und wird dann aufgefrischt.\n\n### Behoben\n- Das Dashboard las bei jedem Öffnen alle Festplatten, um den RAID-Zustand zu zeigen. Schlafende Platten mussten dafür erst anlaufen. Der Zustand kommt jetzt direkt aus dem System, und die Platten schlafen weiter.",
+  "tag": "v7.7",
+  "date": 1798809478,
+  "notes": "### Neu\n- App-Center: „Heliotherm Web“ zeigt ältere Heliotherm-Wärmepumpen ohne Internet-Anschluss im Browser an. Du stellst dort Raum, Warmwasser, Heizkurve und Zeitprogramme ein und siehst COP und Verlauf. Nötig ist ein Wandler von RS232 auf LAN.\n\n### Geändert\n- Docker-Sicherung: Unter „Was wird gesichert?“ steht bei jedem Ordner auch, wie viel davon wirklich gesichert wird. Die Ordner der Medienzentrale sind jetzt alle bekannt und nicht mehr „geschätzt“.\n\n### Behoben\n- Docker-Sicherung: Die Funktionsprüfung meldete bei der Medienzentrale „Auswahl ist größer als die Grenze“, obwohl die Sicherung klein genug war. Sie zählte einzeln gesicherte Unterordner und den Zwischenspeicher mit.",
   "debian": {},
   "debian2": {
-    "13": "7.6"
+    "13": "7.7"
   },
   "os_upgrade": {},
   "dist": {
     "13": {
-      "version": "7.6",
+      "version": "7.7",
       "assets": {
-        "py313-x86_64": "kinas-7.6-deb13-py313-x86_64.tar.gz"
+        "py313-x86_64": "kinas-7.7-deb13-py313-x86_64.tar.gz"
       }
     }
   }
