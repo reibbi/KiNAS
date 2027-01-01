@@ -3,6 +3,18 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 7.8 – 2027-01-01
+
+### Neu
+- NEW Seerr: Bei Serien lassen sich einzelne Folgen auswählen. „Folgen“ neben der Staffel zeigt jede Folge mit Datum und Stand. Mit „Neue Folgen automatisch laden“ kommt dazu, was später erscheint. Das gilt für Administratoren, alle anderen wünschen wie bisher ganze Staffeln.
+- NEW Seerr: Ein Klick auf einen Darsteller zeigt seine bekanntesten Filme und Serien, gleich zum Wünschen. „Zurück“ führt wieder zum Film.
+- NEW Seerr: Administratoren stellen die Standard-Qualität unter „Einstellungen“ ein, am Fernseher, am Handy und am PC, getrennt für Filme und Serien.
+- Medienzentrale: Auch in KiNAS gibt es jetzt je eine Vorgabe für neue Filme und neue Serien. Es gilt, was zuletzt geändert wurde.
+
+### Geändert
+- NEW Seerr: Eine Sprachaufnahme im Suchfeld beginnt immer von vorne und hängt sich nicht mehr an den alten Text an. Am Fernseher ist der alte Text beim Öffnen des Feldes markiert, auch Tippen ersetzt ihn dann.
+- NEW Seerr am Fernseher: Nach der PIN erscheint das Logo mit einem drehenden Ring, bis alles geladen ist. Vorher stand noch einmal die Auswahl der Benutzer da und ließ sich anklicken.
+
 ## 7.7.5 – 2027-01-01
 
 ### Geändert
