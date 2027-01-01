@@ -1,20 +1,20 @@
 {
   "name": "KiNAS",
-  "version": "7.8",
+  "version": "7.8.1",
   "channel": "stable",
-  "tag": "v7.8",
-  "date": 1798841999,
-  "notes": "### Neu\n- NEW Seerr: Bei Serien lassen sich einzelne Folgen auswählen. „Folgen“ neben der Staffel zeigt jede Folge mit Datum und Stand. Mit „Neue Folgen automatisch laden“ kommt dazu, was später erscheint. Das gilt für Administratoren, alle anderen wünschen wie bisher ganze Staffeln.\n- NEW Seerr: Ein Klick auf einen Darsteller zeigt seine bekanntesten Filme und Serien, gleich zum Wünschen. „Zurück“ führt wieder zum Film.\n- NEW Seerr: Administratoren stellen die Standard-Qualität unter „Einstellungen“ ein, am Fernseher, am Handy und am PC, getrennt für Filme und Serien.\n- Medienzentrale: Auch in KiNAS gibt es jetzt je eine Vorgabe für neue Filme und neue Serien. Es gilt, was zuletzt geändert wurde.\n\n### Geändert\n- NEW Seerr: Eine Sprachaufnahme im Suchfeld beginnt immer von vorne und hängt sich nicht mehr an den alten Text an. Am Fernseher ist der alte Text beim Öffnen des Feldes markiert, auch Tippen ersetzt ihn dann.\n- NEW Seerr am Fernseher: Nach der PIN erscheint das Logo mit einem drehenden Ring, bis alles geladen ist. Vorher stand noch einmal die Auswahl der Benutzer da und ließ sich anklicken.",
+  "tag": "v7.8.1",
+  "date": 1798844673,
+  "notes": "### Geändert\n- NEW Seerr am Fernseher: Die App beendet sich erst, wenn du zweimal innerhalb von 2 Sekunden „Zurück“ drückst. Nach dem ersten Mal steht unten ein Hinweis.\n- NEW Seerr: Bei den Filmen eines Darstellers steht „Zurück“ jetzt links neben „Alles“ und ist mit dem Steuerkreuz leicht zu erreichen.\n- NEW Seerr am Fernseher: „Hoch“ führt von jedem Film zuerst zur Knopfreihe darüber und springt nicht mehr an ihr vorbei ins Suchfeld.\n- NEW Seerr am Fernseher: Auf der Titelseite zählen die Darsteller als eine Zeile. Mit „Hoch“ bist du von dort sofort beim Trailer, auch bei langen Texten.",
   "debian": {},
   "debian2": {
-    "13": "7.8"
+    "13": "7.8.1"
   },
   "os_upgrade": {},
   "dist": {
     "13": {
-      "version": "7.8",
+      "version": "7.8.1",
       "assets": {
-        "py313-x86_64": "kinas-7.8-deb13-py313-x86_64.tar.gz"
+        "py313-x86_64": "kinas-7.8.1-deb13-py313-x86_64.tar.gz"
       }
     }
   }

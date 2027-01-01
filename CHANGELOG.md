@@ -3,6 +3,14 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 7.8.1 – 2027-01-02
+
+### Geändert
+- NEW Seerr am Fernseher: Die App beendet sich erst, wenn du zweimal innerhalb von 2 Sekunden „Zurück“ drückst. Nach dem ersten Mal steht unten ein Hinweis.
+- NEW Seerr: Bei den Filmen eines Darstellers steht „Zurück“ jetzt links neben „Alles“ und ist mit dem Steuerkreuz leicht zu erreichen.
+- NEW Seerr am Fernseher: „Hoch“ führt von jedem Film zuerst zur Knopfreihe darüber und springt nicht mehr an ihr vorbei ins Suchfeld.
+- NEW Seerr am Fernseher: Auf der Titelseite zählen die Darsteller als eine Zeile. Mit „Hoch“ bist du von dort sofort beim Trailer, auch bei langen Texten.
+
 ## 7.8 – 2027-01-01
 
 ### Neu
