@@ -1,20 +1,20 @@
 {
   "name": "KiNAS",
-  "version": "7.8.1",
+  "version": "7.9",
   "channel": "stable",
-  "tag": "v7.8.1",
-  "date": 1798844673,
-  "notes": "### Geändert\n- NEW Seerr am Fernseher: Die App beendet sich erst, wenn du zweimal innerhalb von 2 Sekunden „Zurück“ drückst. Nach dem ersten Mal steht unten ein Hinweis.\n- NEW Seerr: Bei den Filmen eines Darstellers steht „Zurück“ jetzt links neben „Alles“ und ist mit dem Steuerkreuz leicht zu erreichen.\n- NEW Seerr am Fernseher: „Hoch“ führt von jedem Film zuerst zur Knopfreihe darüber und springt nicht mehr an ihr vorbei ins Suchfeld.\n- NEW Seerr am Fernseher: Auf der Titelseite zählen die Darsteller als eine Zeile. Mit „Hoch“ bist du von dort sofort beim Trailer, auch bei langen Texten.",
+  "tag": "v7.9",
+  "date": 1798905849,
+  "notes": "### Neu\n- NEW Seerr: Jeder wählt für sein Konto einen von 49 Avataren, auch Kinder. Zur Auswahl stehen Menschen, Motive, Tiere und Figuren. Er steht oben rechts und zeigt, wer gerade angemeldet ist, ebenso bei „Wer schaut?“ am Fernseher. Ohne Auswahl steht dort der Anfangsbuchstabe.\n\n### Geändert\n- NEW Seerr: Ein Druck auf den Avatar öffnet das eigene Profil, am Fernseher auch mit „Profil wechseln“. Für Administratoren steht dort „Benutzer und Limits“, bisher das Personen-Symbol.",
   "debian": {},
   "debian2": {
-    "13": "7.8.1"
+    "13": "7.9"
   },
   "os_upgrade": {},
   "dist": {
     "13": {
-      "version": "7.8.1",
+      "version": "7.9",
       "assets": {
-        "py313-x86_64": "kinas-7.8.1-deb13-py313-x86_64.tar.gz"
+        "py313-x86_64": "kinas-7.9-deb13-py313-x86_64.tar.gz"
       }
     }
   }

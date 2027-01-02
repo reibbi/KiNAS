@@ -3,6 +3,14 @@
 Je Version kurz: was neu ist, was sich geändert hat und was behoben wurde.
 Versionen vor 2.5.0 gab es nur intern; ab 2.5.0 auch als [Releases](../../releases) auf GitHub.
 
+## 7.9 – 2027-01-02
+
+### Neu
+- NEW Seerr: Jeder wählt für sein Konto einen von 49 Avataren, auch Kinder. Zur Auswahl stehen Menschen, Motive, Tiere und Figuren. Er steht oben rechts und zeigt, wer gerade angemeldet ist, ebenso bei „Wer schaut?“ am Fernseher. Ohne Auswahl steht dort der Anfangsbuchstabe.
+
+### Geändert
+- NEW Seerr: Ein Druck auf den Avatar öffnet das eigene Profil, am Fernseher auch mit „Profil wechseln“. Für Administratoren steht dort „Benutzer und Limits“, bisher das Personen-Symbol.
+
 ## 7.8.1 – 2027-01-02
 
 ### Geändert
